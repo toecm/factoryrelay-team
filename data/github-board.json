@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-04T05:25:20.400Z",
+  "syncedAt": "2026-12-04T05:26:58.351Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -568,13 +568,13 @@
       "status": "Deferred",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-11-27T08:43:31Z",
+      "updatedAt": "2026-12-04T05:26:45Z",
       "taskStatus": {
         "ENG7-T1": false,
         "ENG7-T2": false,
         "ENG7-T3": false
       },
-      "version": "eec4929fd79cbf9dbf30d1e4bb5d31dd528301833fa921b1d069c6fb30cbe7c2",
+      "version": "40ba5b6fcee6a87e2b1752ab2e3b226d7ed9fa26d9c8787abce61c2c9ba54299",
       "sprint": "Unscheduled",
       "milestoneNumber": null,
       "tasks": {
@@ -693,7 +693,7 @@
       "status": "Ready",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-11-27T08:43:26Z",
+      "updatedAt": "2026-12-04T05:26:43Z",
       "taskStatus": {
         "R08-T1": false,
         "R08-T2": false,
@@ -701,7 +701,7 @@
         "R08-T4": false,
         "R08-T5": false
       },
-      "version": "b656d853e6c3c8f997f92651d3ba847b9151096337861b083ff2a4170c278253",
+      "version": "e91f2ff425790cd582455a096486abf59557a4c13d2b6c5f88ed0af1beae521b",
       "sprint": "S5",
       "milestoneNumber": null,
       "tasks": {
@@ -795,13 +795,13 @@
       "status": "Ready",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-11-27T08:43:22Z",
+      "updatedAt": "2026-12-04T05:26:41Z",
       "taskStatus": {
         "ENG10-T1": false,
         "ENG10-T2": false,
         "ENG10-T3": false
       },
-      "version": "24775a77b396366bdcd0a161bb63e79987141bd41e0dcffdce2ae439c1f2064d",
+      "version": "7e6513e3c3758875c05ca6ba4f3a8b3845626df46ccefcc144a96aa4fc1a9fd2",
       "sprint": "S6",
       "milestoneNumber": null,
       "tasks": {
@@ -832,7 +832,7 @@
       "status": "Backlog",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-11-27T08:43:21Z",
+      "updatedAt": "2026-12-04T05:26:40Z",
       "taskStatus": {
         "R10-T1": false,
         "R10-T2": false,
@@ -840,7 +840,7 @@
         "R10-T4": false,
         "R10-T5": false
       },
-      "version": "91cdb6d771113e2a9acb65305a0230b76341c46a2fed1098e9e554cc1ffdb9a7",
+      "version": "40a99f3ab863e3c53509cd69ec9e0d3bad21e2fcea07be64f37832e346d5c4f7",
       "sprint": "S6",
       "milestoneNumber": null,
       "tasks": {
