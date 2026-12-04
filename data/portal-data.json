@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "project": "Factory Relay",
-  "asOf": "2026-11-27",
+  "asOf": "2026-12-04",
   "snapshot": {
-    "title": "27 November 2026 simple handover and PWA status refresh",
-    "sourceRevision": "017149f",
-    "applicationRevision": "017149f",
-    "note": "Three individual researchers; six illustrated scenarios; simple typed descriptions and replies. Account/team tools and optional staged assessment are off the main screen. Preserve stable task IDs and actual acceptance history.",
+    "title": "2026-12-04 sender-led handover and equipment-guide status refresh",
+    "sourceRevision": "f758653",
+    "applicationRevision": "f758653",
+    "note": "Sender-led/v2 six fresh cases with numbered offline equipment guides, persistent early-start sender slots, sender AI/correction and independent receiver stages. Existing IDs and actual task completion are preserved; owner SQL activation and human/device acceptance remain to be verified.",
     "forecastNote": "Sprint forecasts are reorderable planning aids, not new calendar commitments. Native GitHub milestones, their dates and existing assignments are preserved. Members self-select work against a single Sprint Goal. Deferred weight training, adapter activation, hardware and invention review are outside the current core study.",
     "documentNote": "Google Drive links and previews retain each file's sharing rules and contents. The portal/current board and local CSV/workbook exports are refreshed separately; compare older proposals with the dated Current status before using them as implementation evidence."
   },
@@ -18,7 +18,7 @@
     "proposedSprints": 6,
     "readyStories": 6
   },
-  "productGoal": "Study how three individual English-speaking researchers describe and understand smart-factory shift handovers through a simple scenario, explanation and reply flow. Keep optional without-AI, with-AI and exact-output sender-corrected assessment separate; treat it as ordered repeated exposure. Preserve natural originals, private drafts and explicit shared-team boundaries; support reliable PWA updates and offline continuity.",
+  "productGoal": "Study how three individual English-speaking researchers describe and understand six smart-factory handovers using neutral illustrated equipment guides and sender-only observations. Support staggered joining with stable assignments; preserve original, sender AI/correction and independently gated receiver responses. Treat stages as ordered repeated exposure; keep private checkpoints separate from team submissions.",
   "resources": [
     {
       "id": "workshop-guide",
@@ -127,10 +127,10 @@
     },
     {
       "id": "BASE02",
-      "item": "Simple scenario, explanation and reply screen",
+      "item": "Sender-led illustrated handovers",
       "status": "Implemented; team acceptance pending",
-      "evidence": "Source 5ab49ad: six illustrated scenario families, a natural-language composer, three-member reply schema and separate optional research evaluation page. Typed main participation requires no model download or private operator brief.",
-      "limit": "Three-browser fixtures and layouts pass; natural-user usability, industrial realism and participant benefit remain unmeasured."
+      "evidence": "Published game revision f758653: six fresh cases with offline numbered equipment diagrams/definitions, sender-only raw observations, guided original/AI/correction and independent receiver baseline/assisted/final responses. Real local AI requires its model download; original typed descriptions do not.",
+      "limit": "Engineering/browser fixture checks pass, including 320 px guides. Human novice comprehension, industrial realism and participant benefit remain unmeasured."
     },
     {
       "id": "BASE03",
@@ -151,7 +151,7 @@
       "item": "Hugging Face static app",
       "status": "Published; private Space",
       "evidence": "Static copy updated with the simple screen and PWA updater; optional model/runtime assets are served for browser-local inference.",
-      "limit": "The Space has no Google/team backend endpoint. Use the Vercel origin for shared accounts/messages; browser storage is separate across origins."
+      "limit": "The Space has no Google/team backend endpoint. The latest sender-led/early-start/illustration release is verified on Vercel, not on this historical static copy. Browser storage is separate across origins."
     },
     {
       "id": "BASE06",
@@ -162,24 +162,24 @@
     },
     {
       "id": "BASE07",
-      "item": "Google continuity and three-account sharing",
-      "status": "Sign-in configured; team activation pending",
-      "evidence": "Owner Google sign-in succeeded. Private encrypted checkpoint/device-lease and three-member shared-record code, SQL and browser fixtures are implemented.",
-      "limit": "Do not repeat the obsolete configured=false claim. Installing workshop.sql and proving live delivery with three real accounts, plus physical cross-device resume, still require team evidence."
+      "item": "Early-start team sharing and private continuity",
+      "status": "Implemented; owner activation and real-team acceptance pending",
+      "evidence": "Owner Google sign-in succeeded. Persistent sender slots allow a first member to start two cases while others join later. Updated workshop-v2.sql and PostgreSQL/browser fixtures preserve assignments, records and per-receiver gates.",
+      "limit": "User screenshot confirmed one member joined. Rerun current workshop-v2.sql for early start, then verify real-account delivery and physical-device resume. Shared submitted corrections are not E2E encrypted; private checkpoints are separate."
     },
     {
       "id": "BASE08",
       "item": "Team portal and research planning",
       "status": "Updated for current scope",
-      "evidence": "Current status, stable story/task definitions, course criteria and priority gates reflect the simple three-person workflow and separate staged evaluation.",
-      "limit": "Linked Google Drive documents are not silently rewritten by this refresh; earlier two-person, 18-variant and training-heavy proposals are historical until reviewed."
+      "evidence": "Current Status, How to Play and eleven existing Scrum story/task definitions reflect sender-led/v2, early start, six equipment guides and separate local/shared/private correction boundaries.",
+      "limit": "Assignments and checked work are preserved. Linked Google Drive document contents have not been rewritten. Older protocols and scenario packs are historical until reviewed."
     }
   ],
   "remainingCapabilities": [
-    "ENG3-T3: install the additive workshop SQL, join the three accounts and verify real team replies/device continuity.",
-    "ENG2-T2 / ENG4: accept the simple UI, installed-PWA recovery/update and offline retention on actual devices.",
+    "ENG3-T3: rerun current workshop-v2.sql; verify one real account starts, later members join without reassignment, and actual-device delivery/resume works.",
+    "ENG2-T2 / ENG4: accept equipment-guide readability, installed-PWA update, cached illustrations and offline retention on actual devices.",
     "R01 / R02: verify the literature and bound the individual-personalization contribution.",
-    "R03 / R04: approve the staged protocol, coding rubric and six scenario/illustration families.",
+    "R03 / R04: approve sender-led stages, human rubric, six new observations and neutral equipment illustrations; log earlier exposure/version differences.",
     "ENG9 / R08: validate analysis inputs and complete a feasible three-person asynchronous pilot.",
     "R06 / R09 / R10: collect the agreed held-out set, analyse individual outcomes and prepare course/paper artifacts."
   ],
@@ -319,15 +319,15 @@
       ],
       "gate": "Use available researcher devices; no fixed ASUS/desktop restriction. All real-device results remain to be recorded.",
       "acceptance": [
-        "Preserve the checked earlier checklist as historical evidence; it does not prove the new simple screen has passed physical acceptance.",
-        "Verify six scenarios, readable illustrations, one composer and messages; account/model/evaluation panels must not clutter the default page.",
-        "Test a previously installed PWA: use the recovery URL if needed, then verify a later visible update, local save and offline reopening.",
-        "Record OS, browser/profile and device for each real run. LAN certificates are optional earlier-exercise evidence, not a prerequisite for normal cloud team messages."
+        "Preserve historical checked tasks; prior-screen acceptance does not prove the new sender-led illustrated workflow passed real-device acceptance.",
+        "On actual phones and computers, verify all six equipment guides, readable numbered definitions, visible observation/composer controls, keyboard access and no horizontal overflow.",
+        "Check the installed PWA update/recovery path, cached illustrations, offline reopening, retained drafts and online team delivery after reconnect.",
+        "Record device/OS/browser and app version; test first-member start and later-member participation. Browser-sized fixtures do not replace physical-device acceptance."
       ],
       "tasks": [
-        "Prepare a one-page physical rehearsal checklist and test the certificate/address workflow without automation trust bypasses.",
-        "Run a real-device matrix for scenario reading, natural explanation, team Send/Reply, installed-PWA update/recovery and offline draft retention.",
-        "Fix observed readability, focus, storage, permissions or compatibility failures and rerun the affected acceptance checks."
+        "Review the existing physical rehearsal checklist as historical evidence and prepare sender-led illustrated-screen acceptance checks.",
+        "Test all six equipment diagrams/definitions and natural-description inputs on real phones/computers, plus installed update, offline cache and reconnect delivery.",
+        "Fix observed readability, focus, storage or compatibility failures and rerun the affected checks with device/version evidence."
       ],
       "deliverable": "Physical-device acceptance matrix, short user rehearsal checklist and defect evidence.",
       "risk": "Automated 320/390 px viewports are not physical-phone or OS-install acceptance.",
@@ -389,8 +389,8 @@
     },
     {
       "id": "R03",
-      "title": "Approve the three-researcher typed handover protocol",
-      "story": "As a team, we want a short reviewed protocol that separates natural conversation from later research assessment.",
+      "title": "Approve the sender-led individual handover protocol",
+      "story": "As a team, we want a reviewed asynchronous protocol that captures natural descriptions and each receiver's understanding before and after sender AI and sender correction.",
       "priority": "Core",
       "criteria": [
         "Effectiveness",
@@ -404,18 +404,18 @@
       ],
       "gate": "Start now; do not treat the implemented software protocol as prior human approval.",
       "acceptance": [
-        "Use three consenting individuals and asynchronous availability; no nationality/dialect label is required.",
-        "Main participation is scenario -> natural explanation -> teammate reply. Staged assessment is a separate Research evaluation page.",
-        "Each reviewer locks their own responses. A correction must link to that reviewer's actual AI output; absent AI is missing exposure.",
-        "Acknowledge repetition, visible scenario facts, team-accessible records and lack of cryptographic blinding; do not call this an independent randomized ablation.",
-        "Approve development/held-out separation and human coding before interpreting action matches as meaning accuracy."
+        "Three consenting individuals may join at different times. Stable server-side sender slots give each member two of six cases; a first member can start before the others join.",
+        "Protocol sender-led/v2 and pack factory-handover-2026-12-v2 use raw sender-only observations and shared neutral equipment guides, not composed handover paragraphs.",
+        "The sender submits immutable original wording, real local AI output and a separately confirmed correction. Each receiver independently locks baseline, assisted and final understanding before the next stage is released.",
+        "Record prior observation exposure and app/illustration version, case/sender confounding, ordered repetition and human feedback. This is not a randomized independent ablation.",
+        "Approve consent, human meaning coding, missing-AI handling and development/held-out separation. Six current cases are a formative pilot, not evidence of population dialect effectiveness."
       ],
       "tasks": [
-        "Agree the three-individual research questions, planned scenario coverage and primary meaning/action outcomes.",
-        "Calibrate a human meaning-preservation rubric and authored action/clarification coding using practice-only messages.",
-        "Specify ordered without-AI, with-AI and exact-output sender-corrected stages; freeze model/example settings and prevent evaluation-memory leakage.",
-        "Approve consent and the distinct shared-team versus encrypted-private data boundaries, device switching and missing-data rules.",
-        "Version-lock the reviewed protocol and obtain a go/no-go decision before collecting the evaluation set."
+        "Agree the three-individual research questions, six-case sender/receiver allocation, staggered availability and human meaning outcomes.",
+        "Calibrate a human meaning-preservation rubric using practice-only messages; define clarification and next-action coding.",
+        "Approve sender original -> sender AI -> sender-confirmed correction and independent receiver baseline -> assisted -> final gates; freeze model and example settings.",
+        "Approve shared-team versus encrypted-private data boundaries, correction consent, device continuity and missing/exposure rules.",
+        "Version-lock the scenario/illustration/protocol manifest and record a go/no-go decision before held-out collection."
       ],
       "deliverable": "Versioned protocol, consent/data-boundary sheet, coding rubric and go/no-go record.",
       "risk": "Three people and repeated messages cannot support population-dialect claims; practice and human feedback confound later stages.",
@@ -475,7 +475,7 @@
     },
     {
       "id": "ENG3",
-      "title": "Activate three-member sharing and verify private continuity",
+      "title": "Verify early-start team sharing and private continuity",
       "story": "As a researcher, I want submitted messages delivered to my team and my own private drafts recoverable on another device, with clear separate boundaries.",
       "priority": "Core",
       "criteria": [
@@ -488,20 +488,21 @@
         "ENG0",
         "ENG4"
       ],
-      "gate": "Blocked only on unverified workshop.sql/team activation and actual three-account acceptance; code and Google sign-in already exist.",
+      "gate": "Early-start code and database/browser fixture checks are published. Owner must rerun updated workshop-v2.sql; real-account delivery and physical continuity need acceptance evidence.",
       "acceptance": [
-        "Existing Google sign-in and the private continuity configuration are established; do not describe all cloud setup as absent.",
-        "The additive workshop.sql migration and an actual joined three-account team remain unverified until the owner/team supply evidence.",
-        "Shared submitted records use team access rules and are not encrypted with the private sync passphrase. Private drafts/checkpoints remain separate.",
-        "Verify actual team Send/Reply, no duplicate offline submissions, correct account authorship and private device takeover/conflict handling."
+        "Keep the existing Google sign-in and team. Run original workshop.sql only if missing, then the current workshop-v2.sql; no team recreation or private-sync reset is required for early start.",
+        "One member can describe two cases before others join. Persistent server slots reserve remaining cases; later joins, refreshes and migration reruns must not reassign earlier cases or records.",
+        "Authenticate team membership and immutable authorship. AI/correction visibility is gated independently for each receiver; do not expose later stages early.",
+        "Submitted corrections retain a local copy and sync to the team database when online; team records are not E2E encrypted. Private encrypted checkpoints remain separate.",
+        "Verify actual-account solo submission, second/third joins, staged delivery, offline retry and cross-device resume. Fixture checks do not prove physical acceptance."
       ],
       "tasks": [
-        "Review the three-member authenticated team schema, exact author/correction permissions and private encrypted checkpoint boundary.",
-        "Reproduce team-event immutability, independent reviewer stages, offline queueing, checkpoint/lease fencing and backup restoration checks.",
-        "Run workshop.sql in the existing Supabase project, create one team and invite the other two accounts; verify real shared replies and cross-device resume."
+        "Review persistent sender slots, membership authorization, exact AI/correction links and separate shared/private storage boundaries.",
+        "Reproduce one-member send, later lower-ID joins, stable allocations, migration rerun, immutable records, independent stage gates and offline retry fixtures.",
+        "Run the updated workshop-v2.sql in the existing project, start with one real account, then verify the other accounts joining the same team and actual-device delivery/resume."
       ],
-      "deliverable": "Reviewed data-boundary checklist, installed team migration and real three-account/device acceptance evidence.",
-      "risk": "Workshop sharing is blocked on the additive team setup; successful owner sign-in alone does not demonstrate delivery to teammates.",
+      "deliverable": "Installed early-start migration, stable-allocation/security review and actual-account/device acceptance record.",
+      "risk": "Owner migration and real-account acceptance remain unverified. Never recreate the team or reset private sync to address a missing roster RPC.",
       "order": 8,
       "sprint": "S2",
       "status": "Blocked",
@@ -516,8 +517,8 @@
     },
     {
       "id": "R04",
-      "title": "Review the six illustrated handover scenarios",
-      "story": "As a researcher, I want short plausible scenario descriptions and illustrations that let any teammate explain the same incident in their own words.",
+      "title": "Review the six new equipment guides and sender observations",
+      "story": "As a researcher unfamiliar with factory equipment, I want labelled illustrations and plain-language definitions so I can describe observations naturally without copying a prepared explanation.",
       "priority": "Core",
       "criteria": [
         "Literature",
@@ -531,20 +532,21 @@
       ],
       "gate": "Start content review now; human wording collection follows consent and the pilot plan.",
       "acceptance": [
-        "Use printer recovery, diagnostic-versus-production quantity, template version, unfinished inspection, asset reference and unaccepted quality ownership cases.",
-        "Local/regional wording is authored context, not evidence that regional differences were measured. No private operator brief is required in the main task.",
-        "Keep generated/authored fixtures separate from actual researcher messages and do not treat scenario count as participant count.",
-        "The number of repeated evaluation messages is agreed in R03; 18 earlier variants are not a mandatory participant workload."
+        "Review Robot cell R7, Thermal unit T3, Dock D4, Air station A2, Assembly station Q8 and Packaging zone Z6 in pack factory-handover-2026-12-v2; earlier printer cases remain historical.",
+        "Each case has a numbered equipment diagram and three plain-language definitions, including what a gripper is. Guides must be legible on phones and usable offline after caching.",
+        "Shared diagrams explain equipment, not incident readings, approval state or the expected action. Sender observation fields stay separate; receivers see full observations only after their final response.",
+        "Another reviewer checks industrial plausibility and avoids wording/answer priming. Log earlier case exposure and guide version; the authored catalog is inspectable and is not cryptographic blinding.",
+        "Agree the pilot/held-out workload and keep fictional fixtures separate from actual researcher records; scenario count is not participant count."
       ],
       "tasks": [
-        "Review all six current paragraph descriptions and matching illustrations for industrial plausibility and consistent operational facts.",
-        "Collect natural practice explanations/replies from the three individuals and record sender-reviewed meanings.",
-        "Agree a feasible frozen evaluation subset and coverage manifest; retain the 18 earlier paired-study variants as optional historical material.",
-        "Calibrate the meaning rubric and scenario action/consequence keys with another reviewer.",
-        "Version and approve the scenario manifest, access/consent decisions and remaining realism limits."
+        "Review all six new diagrams, numbered part definitions and raw observations for novice comprehension, industrial plausibility and absence of answer cues.",
+        "Collect natural practice descriptions and independent staged responses from the three individuals, preserving sender-confirmed meanings.",
+        "Agree a frozen pilot/held-out manifest and record prior case exposure and illustrated-UI version for each collection period.",
+        "Calibrate the human meaning rubric and plausible next actions with another reviewer; do not treat authored action rules as semantic accuracy.",
+        "Approve and version the six-case illustration/observation manifest, consent boundaries and remaining realism limits."
       ],
-      "deliverable": "Reviewed six-family scenario/illustration manifest and approved practice/held-out allocation.",
-      "risk": "Shared facts may make answers easier; engineering-authored consequence keys still need industrial review.",
+      "deliverable": "Reviewed six-case equipment/observation manifest, novice-comprehension feedback and approved practice/held-out allocation.",
+      "risk": "Equipment unfamiliarity and shared wording can influence descriptions. Fixed sender cases confound person and case; engineering drawings need independent realism review.",
       "order": 9,
       "sprint": "S3",
       "status": "Ready",
@@ -561,8 +563,8 @@
     },
     {
       "id": "ENG5",
-      "title": "Review the simple conversation screen and separate evaluation",
-      "story": "As a researcher, I want only a scenario, its illustration, one composer and messages on the main page, with optional assessment elsewhere.",
+      "title": "Review the guided sender-led handover and receiver stages",
+      "story": "As a researcher, I want a clear equipment guide, natural-description box and guided AI review, with incoming messages released only after my own response.",
       "priority": "Core",
       "criteria": [
         "Excellence / originality",
@@ -575,17 +577,18 @@
       ],
       "gate": "Published implementation is ready for another member's acceptance review.",
       "acceptance": [
-        "The main screen has no study-set selector, operator/private brief, AI form, export panel or earlier-exercise accordion.",
-        "Any of the three team members can reply to any contribution; drafts remain separate when changing scenarios or reply targets.",
-        "Research evaluation preserves original wording, actual unconfirmed AI and sender corrections as separate immutable events. A correction for one reviewer cannot unlock another reviewer's final response.",
-        "Use human beginner acceptance in addition to the passing browser workflow and layout checks."
+        "Six neutral equipment guides explain terms without incident facts; assigned senders open their observations and send original wording without AI rewriting.",
+        "After original submission, the sender AI panel opens. Real local model output and trace are preserved; sender edits/confirmation create a separate immutable correction.",
+        "Each receiver responds to the original, then the sender AI, then the sender correction. Only that receiver's prior response unlocks the next server-gated stage; full observations open after final.",
+        "Early start must retain two sender cases per member and reserve unfilled slots. Legacy records remain accessible separately, not pooled with the new pack.",
+        "Use human beginner acceptance as well as browser fixtures. Missing AI stays missing and does not count as assisted exposure."
       ],
       "tasks": [
-        "Review immutable original messages, reply references, authenticated authorship and each reviewer's independent stage records.",
-        "Accept the default Read -> explain -> Send/Reply flow at phone/computer sizes; keep setup, models and evaluation inside Settings or the separate research page.",
-        "Reproduce exact-output sender corrections, response locks, third-person replies, unavailable-AI handling and old-screen recovery regressions."
+        "Review original, sender AI, correction and each receiver's independent immutable stage links and author permissions.",
+        "Accept the equipment guide -> observations -> natural description -> guided sender AI/review flow on phone/computer, including first-member start.",
+        "Reproduce per-receiver read gates, final-response/debrief release, third-member delayed join, missing-AI recovery and retained legacy-record access."
       ],
-      "deliverable": "Teammate-reviewed simple-screen acceptance and staged-record regression evidence.",
+      "deliverable": "Teammate-reviewed sender-led UX acceptance and independent-stage regression evidence.",
       "risk": "A hidden settings panel should not become a prerequisite for merely reading or describing a scenario; actual shared delivery still requires team activation.",
       "order": 10,
       "sprint": "S3",
@@ -618,15 +621,16 @@
       ],
       "gate": "Export implementation exists; the independent analysis/validation deliverable is still open.",
       "acceptance": [
-        "Current workshop JSON supports the staged protocol; legacy paired-study CSV/JSON is separate and must not be pooled silently.",
-        "Missing assistance and clarification/abstention must be explicit in denominators; an unavailable-AI record is not a completed AI condition.",
-        "Exported action matches are authored rules, not semantic accuracy. Define and independently check any human meaning score rather than inventing SAER/WER results.",
-        "Protect participant text and private checkpoints; the public dataset remains authored fictional records only."
+        "Validate sender-led/v2 new-pack JSON separately from legacy records. Link each original, sender AI, sender correction and receiver baseline/assisted/final response.",
+        "Check per-receiver available exports, timestamps, observation-exposure flags, model/revision/examples and missing stages; no unavailable stage may be silently filled.",
+        "Record collection app/illustration version in the study manifest, especially trials before and after equipment-guide deployment; do not claim the event schema automatically records an unimplemented field.",
+        "No automatic semantic/action accuracy is claimed. Independently calibrate human meaning coding; repeated responses are dependent and not additional participants.",
+        "Exclude private checkpoints and confidential participant text from public exports/datasets. The public dataset remains authored fictional records."
       ],
       "tasks": [
-        "Review workshop JSON and earlier-study export schemas, source/reviewer/AI/correction links and consent/privacy fields.",
-        "Check phase, scenario, actor, model/prompt/example snapshots, missing-AI markers and private-versus-shared exclusions.",
-        "Build and cross-check a reproducible validator and human-coding worksheet with manually worked examples before analysing participant results."
+        "Review sender-led/v2 JSON source, sender-AI, correction and per-receiver stage links separately from legacy exports.",
+        "Check scenario/pack, actor, timestamps, stage missingness, prior exposure and model/example snapshots; define collection-version manifest entries.",
+        "Cross-check a reproducible validator and human-coding worksheet with manually worked examples before analysing participant results."
       ],
       "deliverable": "Schema/data dictionary, checked analysis validator and human coding workbook.",
       "risk": "Repeated observations from one sender/reviewer are dependent; missingness or action-only scoring can overstate benefit.",
@@ -659,10 +663,11 @@
       ],
       "gate": "Engineering implementation is ready for independent team review before study freeze.",
       "acceptance": [
-        "Only explicit earlier development approvals from the same sender/team may be retrieved; current-source and evaluation corrections are excluded.",
-        "Record the actual examples, model revision and prompt used. Optional retrieved examples change context, not model weights.",
-        "Sender review references the exact AI event/reviewer; historical frozen records are immutable and withdrawal handling must be documented.",
-        "A working retrieval mechanism is not proof that personalization improves understanding."
+        "Only explicit earlier development approvals from the same sender/team may be retrieved; current-source, later and evaluation corrections are excluded.",
+        "Record the actual examples, model revision and prompt used. Retrieval changes context, not model weights; current in-game correction does not fine-tune the model.",
+        "Sender confirmation references the exact sender AI event. Preserve original, AI and correction separately; document consent and frozen-record withdrawal handling.",
+        "Correction drafts stay local until submitted; sent corrections also enter the team database. Private checkpoint sync is separate and encrypted; shared team rows are not E2E encrypted.",
+        "A working retrieval mechanism does not establish personalization benefit."
       ],
       "tasks": [
         "Review sender consent and practice-only meaning approval, including conflicting or withdrawn examples.",
@@ -700,7 +705,7 @@
       ],
       "gate": "Deferred outside the current semester's controlled frozen-memory study.",
       "acceptance": [
-        "No LoRA adapter or post-evaluation weight update is part of the current no-AI/base/personalized comparison.",
+        "No LoRA adapter or post-evaluation weight update is part of the current original/AI/sender-corrected workflow. Correction memory changes retrieved context, not model weights.",
         "A future phase needs a new protocol, eligible hardware, enough consented training data and explicit training/retention gates.",
         "Archived training code or a queued job is not evidence of successful training, improved interpretation or phone support."
       ],
@@ -833,16 +838,16 @@
       ],
       "gate": "Begin after consent/protocol draft and scenario review; evaluation cases remain unused.",
       "acceptance": [
-        "No researcher must wait synchronously for another; they can move to another scenario.",
-        "The core rehearsal is read -> describe -> send -> reply, not completion of every optional mode or all 22 stories.",
+        "A first researcher can start assigned cases before teammates join. Later joins must preserve ownership; receivers progress asynchronously without needing all members online.",
+        "Rehearse equipment guide -> sender observations -> natural original -> sender AI/correction and each receiver baseline -> assisted -> final. Do not require all 22 stories or legacy modes.",
         "Record observed beginner difficulty and actual device/model failures; synthetic browser fixtures do not count as this pilot.",
         "Agree the feasible number of messages and review burden rather than imposing the earlier 18-variant plan."
       ],
       "tasks": [
         "Confirm all three individuals' consent, Google account/pseudonym mapping and review responsibilities.",
-        "Agree a short development-only workload and asynchronous response expectations; check the simple main instructions.",
+        "Agree a short practice-only workload, staggered joining and response expectations; check equipment terms and sender-led instructions with novices.",
         "Rehearse actual team Send/Reply, installed-app update, offline draft return and private cross-device resume.",
-        "Collect agreed practice descriptions/replies and sender reviews; use the separate evaluation page only for the planned assessment.",
+        "Collect approved practice descriptions and sender reviews, and rehearse the current sender-led stage gates; label any legacy evaluation separately.",
         "Record confusion, interpretation failures and fixes and make the held-out evaluation go/no-go decision."
       ],
       "deliverable": "Three-researcher pilot notes, usability defects, approved practice examples and go/no-go record.",
@@ -908,7 +913,7 @@
     },
     {
       "id": "ENG10",
-      "title": "Demonstrate the simple app, sharing and safe PWA updates",
+      "title": "Demonstrate illustrated handovers, early start and safe PWA updates",
       "story": "As a presenter, I want one short reproducible demo that shows the actual released flow and its remaining limits.",
       "priority": "Core",
       "criteria": [
@@ -929,11 +934,11 @@
       "acceptance": [
         "Use real joined team accounts if presenting shared delivery; label a local-only or synthetic fallback clearly.",
         "Show that updates preserve drafts and that offline messages cannot reach another device until uploaded.",
-        "Keep model/evaluation controls out of the beginner path; show optional research assessment separately.",
+        "Show the current guided sender AI/review and independently gated receiver responses after the natural original; identify legacy evaluation as historical rather than the default workflow.",
         "No physical machine control, guaranteed real-time inference or participant-effectiveness claim is implied."
       ],
       "tasks": [
-        "Run a physical demo of scenario -> natural explanation -> teammate reply, plus one installed-PWA update and saved-draft device switch.",
+        "Demonstrate an illustrated natural handover, first-member start, later teammate joins and gated AI/correction replies, plus installed update and saved-draft device switch.",
         "Fix acceptance-blocking defects and rerun only the affected paths.",
         "Package a short demo script, device/account matrix and achieved-versus-pending evidence table."
       ],
@@ -953,7 +958,7 @@
     },
     {
       "id": "R10",
-      "title": "Deliver reports and presentation for the released simple workflow",
+      "title": "Deliver reports and presentation for the sender-led workflow",
       "story": "As a team, we want course artifacts that distinguish the current app, verified evidence, human findings and future work.",
       "priority": "Core",
       "criteria": [
@@ -972,13 +977,13 @@
       ],
       "gate": "After literature and exploratory evaluation analysis; no acceptance/publication outcome is assumed.",
       "acceptance": [
-        "Describe three individual researchers, the simple default screen and the separate staged evaluation page.",
+        "Describe three individual researchers, six fresh illustrated cases, stable early-start assignments, sender-led AI/correction and independently gated receiver stages. Legacy evaluation is historical.",
         "Document shared team records versus encrypted private continuity, the PWA recovery link and safe update behavior.",
         "Label earlier two-person/18-variant documents as historical unless independently updated and approved.",
         "Report absent participant results as pending, not zero or simulated success."
       ],
       "tasks": [
-        "Draft the report/manuscript from verified literature, the current simple workflow and actual frozen research evidence.",
+        "Draft the report/manuscript from verified literature, the current illustrated sender-led workflow and actual frozen research evidence.",
         "Package reproduction instructions and only approved de-identified or authored artifacts; retain private team data outside public repositories.",
         "State achieved outcomes and conditional future work without patent, publication or effectiveness guarantees.",
         "Cross-review the report, manual, slides, portal and demo against the released build and recorded team acceptance.",
@@ -1271,8 +1276,8 @@
     {
       "id": "ENG2-T1",
       "storyId": "ENG2",
-      "title": "Prepare a one-page physical rehearsal checklist and test the certificate/address workflow without automation trust bypasses.",
-      "doneWhen": "Prior completed work and its existing evidence are retained; expanded acceptance is assigned to the remaining tasks.",
+      "title": "Review the existing physical rehearsal checklist as historical evidence and prepare sender-led illustrated-screen acceptance checks.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Done",
       "owner": "",
@@ -1283,8 +1288,8 @@
     {
       "id": "ENG2-T2",
       "storyId": "ENG2",
-      "title": "Run a real-device matrix for scenario reading, natural explanation, team Send/Reply, installed-PWA update/recovery and offline draft retention.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Test all six equipment diagrams/definitions and natural-description inputs on real phones/computers, plus installed update, offline cache and reconnect delivery.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Ready",
       "owner": "",
@@ -1295,8 +1300,8 @@
     {
       "id": "ENG2-T3",
       "storyId": "ENG2",
-      "title": "Fix observed readability, focus, storage, permissions or compatibility failures and rerun the affected acceptance checks.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Fix observed readability, focus, storage or compatibility failures and rerun the affected checks with device/version evidence.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Backlog",
       "owner": "",
@@ -1367,8 +1372,8 @@
     {
       "id": "R03-T1",
       "storyId": "R03",
-      "title": "Agree the three-individual research questions, planned scenario coverage and primary meaning/action outcomes.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Agree the three-individual research questions, six-case sender/receiver allocation, staggered availability and human meaning outcomes.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Ready",
       "owner": "",
@@ -1379,8 +1384,8 @@
     {
       "id": "R03-T2",
       "storyId": "R03",
-      "title": "Calibrate a human meaning-preservation rubric and authored action/clarification coding using practice-only messages.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Calibrate a human meaning-preservation rubric using practice-only messages; define clarification and next-action coding.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Ready",
       "owner": "",
@@ -1391,8 +1396,8 @@
     {
       "id": "R03-T3",
       "storyId": "R03",
-      "title": "Specify ordered without-AI, with-AI and exact-output sender-corrected stages; freeze model/example settings and prevent evaluation-memory leakage.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Approve sender original -> sender AI -> sender-confirmed correction and independent receiver baseline -> assisted -> final gates; freeze model and example settings.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Ready",
       "owner": "",
@@ -1403,8 +1408,8 @@
     {
       "id": "R03-T4",
       "storyId": "R03",
-      "title": "Approve consent and the distinct shared-team versus encrypted-private data boundaries, device switching and missing-data rules.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Approve shared-team versus encrypted-private data boundaries, correction consent, device continuity and missing/exposure rules.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Ready",
       "owner": "",
@@ -1415,8 +1420,8 @@
     {
       "id": "R03-T5",
       "storyId": "R03",
-      "title": "Version-lock the reviewed protocol and obtain a go/no-go decision before collecting the evaluation set.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Version-lock the scenario/illustration/protocol manifest and record a go/no-go decision before held-out collection.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Backlog",
       "owner": "",
@@ -1463,8 +1468,8 @@
     {
       "id": "ENG3-T1",
       "storyId": "ENG3",
-      "title": "Review the three-member authenticated team schema, exact author/correction permissions and private encrypted checkpoint boundary.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Review persistent sender slots, membership authorization, exact AI/correction links and separate shared/private storage boundaries.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Review",
       "owner": "",
@@ -1475,8 +1480,8 @@
     {
       "id": "ENG3-T2",
       "storyId": "ENG3",
-      "title": "Reproduce team-event immutability, independent reviewer stages, offline queueing, checkpoint/lease fencing and backup restoration checks.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Reproduce one-member send, later lower-ID joins, stable allocations, migration rerun, immutable records, independent stage gates and offline retry fixtures.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Review",
       "owner": "",
@@ -1487,20 +1492,20 @@
     {
       "id": "ENG3-T3",
       "storyId": "ENG3",
-      "title": "Run workshop.sql in the existing Supabase project, create one team and invite the other two accounts; verify real shared replies and cross-device resume.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Run the updated workshop-v2.sql in the existing project, start with one real account, then verify the other accounts joining the same team and actual-device delivery/resume.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Blocked",
       "owner": "",
       "reviewer": "",
       "evidence": "Pending the declared acceptance evidence.",
-      "blocker": "workshop.sql installation, joined three-account team and physical continuity acceptance not yet confirmed."
+      "blocker": "Updated workshop-v2.sql early-start activation and real-account/device acceptance not yet confirmed."
     },
     {
       "id": "R04-T1",
       "storyId": "R04",
-      "title": "Review all six current paragraph descriptions and matching illustrations for industrial plausibility and consistent operational facts.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Review all six new diagrams, numbered part definitions and raw observations for novice comprehension, industrial plausibility and absence of answer cues.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Review",
       "owner": "",
@@ -1511,8 +1516,8 @@
     {
       "id": "R04-T2",
       "storyId": "R04",
-      "title": "Collect natural practice explanations/replies from the three individuals and record sender-reviewed meanings.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Collect natural practice descriptions and independent staged responses from the three individuals, preserving sender-confirmed meanings.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Ready",
       "owner": "",
@@ -1523,8 +1528,8 @@
     {
       "id": "R04-T3",
       "storyId": "R04",
-      "title": "Agree a feasible frozen evaluation subset and coverage manifest; retain the 18 earlier paired-study variants as optional historical material.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Agree a frozen pilot/held-out manifest and record prior case exposure and illustrated-UI version for each collection period.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Ready",
       "owner": "",
@@ -1535,8 +1540,8 @@
     {
       "id": "R04-T4",
       "storyId": "R04",
-      "title": "Calibrate the meaning rubric and scenario action/consequence keys with another reviewer.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Calibrate the human meaning rubric and plausible next actions with another reviewer; do not treat authored action rules as semantic accuracy.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Ready",
       "owner": "",
@@ -1547,8 +1552,8 @@
     {
       "id": "R04-T5",
       "storyId": "R04",
-      "title": "Version and approve the scenario manifest, access/consent decisions and remaining realism limits.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Approve and version the six-case illustration/observation manifest, consent boundaries and remaining realism limits.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Backlog",
       "owner": "",
@@ -1559,8 +1564,8 @@
     {
       "id": "ENG5-T1",
       "storyId": "ENG5",
-      "title": "Review immutable original messages, reply references, authenticated authorship and each reviewer's independent stage records.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Review original, sender AI, correction and each receiver's independent immutable stage links and author permissions.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Review",
       "owner": "",
@@ -1571,8 +1576,8 @@
     {
       "id": "ENG5-T2",
       "storyId": "ENG5",
-      "title": "Accept the default Read -> explain -> Send/Reply flow at phone/computer sizes; keep setup, models and evaluation inside Settings or the separate research page.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Accept the equipment guide -> observations -> natural description -> guided sender AI/review flow on phone/computer, including first-member start.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Review",
       "owner": "",
@@ -1583,8 +1588,8 @@
     {
       "id": "ENG5-T3",
       "storyId": "ENG5",
-      "title": "Reproduce exact-output sender corrections, response locks, third-person replies, unavailable-AI handling and old-screen recovery regressions.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Reproduce per-receiver read gates, final-response/debrief release, third-member delayed join, missing-AI recovery and retained legacy-record access.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Review",
       "owner": "",
@@ -1595,8 +1600,8 @@
     {
       "id": "ENG9-T1",
       "storyId": "ENG9",
-      "title": "Review workshop JSON and earlier-study export schemas, source/reviewer/AI/correction links and consent/privacy fields.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Review sender-led/v2 JSON source, sender-AI, correction and per-receiver stage links separately from legacy exports.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Review",
       "owner": "",
@@ -1607,8 +1612,8 @@
     {
       "id": "ENG9-T2",
       "storyId": "ENG9",
-      "title": "Check phase, scenario, actor, model/prompt/example snapshots, missing-AI markers and private-versus-shared exclusions.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Check scenario/pack, actor, timestamps, stage missingness, prior exposure and model/example snapshots; define collection-version manifest entries.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Review",
       "owner": "",
@@ -1619,8 +1624,8 @@
     {
       "id": "ENG9-T3",
       "storyId": "ENG9",
-      "title": "Build and cross-check a reproducible validator and human-coding worksheet with manually worked examples before analysing participant results.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Cross-check a reproducible validator and human-coding worksheet with manually worked examples before analysing participant results.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Ready",
       "owner": "",
@@ -1632,7 +1637,7 @@
       "id": "ENG6-T1",
       "storyId": "ENG6",
       "title": "Review sender consent and practice-only meaning approval, including conflicting or withdrawn examples.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Review",
       "owner": "",
@@ -1644,7 +1649,7 @@
       "id": "ENG6-T2",
       "storyId": "ENG6",
       "title": "Review bounded same-sender/same-team retrieval and the exact prompt/example snapshot used for each interpretation.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Review",
       "owner": "",
@@ -1656,7 +1661,7 @@
       "id": "ENG6-T3",
       "storyId": "ENG6",
       "title": "Reproduce exclusion of current/later/evaluation meanings, other people's examples and conflicting approved wording; document frozen-record withdrawal handling.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Review",
       "owner": "",
@@ -1811,7 +1816,7 @@
     {
       "id": "R08-T2",
       "storyId": "R08",
-      "title": "Agree a short development-only workload and asynchronous response expectations; check the simple main instructions.",
+      "title": "Agree a short practice-only workload, staggered joining and response expectations; check equipment terms and sender-led instructions with novices.",
       "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
       "estimatedHours": null,
       "status": "Ready",
@@ -1835,7 +1840,7 @@
     {
       "id": "R08-T4",
       "storyId": "R08",
-      "title": "Collect agreed practice descriptions/replies and sender reviews; use the separate evaluation page only for the planned assessment.",
+      "title": "Collect approved practice descriptions and sender reviews, and rehearse the current sender-led stage gates; label any legacy evaluation separately.",
       "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
       "estimatedHours": null,
       "status": "Backlog",
@@ -1919,7 +1924,7 @@
     {
       "id": "ENG10-T1",
       "storyId": "ENG10",
-      "title": "Run a physical demo of scenario -> natural explanation -> teammate reply, plus one installed-PWA update and saved-draft device switch.",
+      "title": "Demonstrate an illustrated natural handover, first-member start, later teammate joins and gated AI/correction replies, plus installed update and saved-draft device switch.",
       "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
       "estimatedHours": null,
       "status": "Ready",
@@ -1955,7 +1960,7 @@
     {
       "id": "R10-T1",
       "storyId": "R10",
-      "title": "Draft the report/manuscript from verified literature, the current simple workflow and actual frozen research evidence.",
+      "title": "Draft the report/manuscript from verified literature, the current illustrated sender-led workflow and actual frozen research evidence.",
       "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
       "estimatedHours": null,
       "status": "Backlog",
