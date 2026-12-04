@@ -86,6 +86,7 @@ function recentUpdates(compact=false) {
     ['Individual memory','Only the same sender’s earlier approved practice examples can enter a frozen interpretation context. Current/evaluation meanings are excluded. Retrieval changes context, not model weights.'],
     ['PWA updater fixed','Installed apps check on launch, reconnect/resume and while visible. Update app appears on the main screen, saves a checkpoint before reload and preserves model storage. A recovery link bypasses older stuck caches.'],
     ['Private continuity','Google owner sign-in is configured. Your encrypted drafts/checkpoints are separate from submitted team records; actual device switching still needs team acceptance.'],
+    ['Private sync recovery (4 December)','Settings now offers Forgot passphrase / reset private sync with a downloaded backup, new passphrase and explicit confirmation. Owner must first install continuity-recovery.sql. It preserves local work and shared team records; it cannot recover old cloud-only work without the original key.'],
     ['Engineering evidence','136 core checks, real PostgreSQL policies, three-browser flows and PWA upgrade/offline tests pass. Live recovery and offline draft retention were verified. These are not human effectiveness results.'],
     ['Scrum refreshed','The 22 story IDs and 83 task IDs remain stable. Story wording, acceptance gates and next actions now match the simple three-person workflow; checked work and native assignments/reviewers/sprints are preserved.'],
   ];
