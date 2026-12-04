@@ -266,7 +266,7 @@
     },
     {
       "id": "ENG1",
-      "title": "Confirm individual-English scope and local AI feasibility",
+      "title": "Confirm individual-English scope and compare local model feasibility",
       "story": "As a researcher, I want the model and device limits recorded without requiring AI or a dialect label just to describe a scenario.",
       "priority": "Core",
       "criteria": [
@@ -279,15 +279,16 @@
       "dependencies": [],
       "gate": "Use INDIVIDUAL_STUDY.md, PWA.md and the current build as implementation evidence; physical devices still need measurement.",
       "acceptance": [
-        "Main participation needs only typed text and does not require a model download.",
-        "Document Qwen3-0.6B ONNX q8 and its pinned revision; the desktop smoke test is execution evidence, not meaning-quality evidence.",
-        "Record that one real interpretation took about 61 seconds; do not promise real-time or universal phone support.",
-        "Any optional reviewed voice remains on the research page and outside the basic typed pilot unless separately approved."
+        "Current main handovers retain Qwen3-0.6B q8 and all prior records. New model selection is practice-only at ?compare=1; changing a selection does not promote a new default.",
+        "Two chosen candidates receive identical frozen prompts without memory and without the sender intended-meaning sheet. Execution and anonymous A/B order are independently randomized.",
+        "Optional Qwen3-1.7B and SmolLM2-1.7B-Instruct q8 downloads are pinned and roughly 1.7 GB weights each. Full 1.7B inference remains experimental/unverified until target-device runs complete.",
+        "One actual current-model comparison-worker run returned usable JSON: about 15.7 seconds load and 118.1 seconds generation on the test machine; earlier roughly 61-second evidence is a different run, not an average.",
+        "No real-time, universal phone support, fine-tuning or model-quality improvement claim follows from execution success. Record failures and first-load costs separately."
       ],
       "tasks": [
-        "Review the three-individual English scope and the current simple-main/separate-evaluation model decision.",
-        "Review the real pinned Qwen runtime trace and repeat a small authored feasibility check; record speed, unsupported details and failures.",
-        "Record the actual researchers' device/browser, memory, download and inference limits; decide which configurations can run optional AI."
+        "Review individual-English scope and the separate practice-only model-selection method before main evaluation.",
+        "Run matched q8 practice comparisons for pinned Qwen3-0.6B, Qwen3-1.7B or SmolLM2-1.7B; record real outputs, invalid JSON, speed and failures without changing old handovers.",
+        "Record actual device/browser, RAM if known, first download/load and generation limits; decide whether a larger candidate merits further testing."
       ],
       "deliverable": "Reviewed scope/runtime decision and measured device capability matrix.",
       "risk": "A small local model may add unsupported details or run slowly. A working desktop trace does not validate individual or phone accuracy.",
@@ -408,12 +409,13 @@
         "Protocol sender-led/v2 and pack factory-handover-2026-12-v2 use raw sender-only observations and shared neutral equipment guides, not composed handover paragraphs.",
         "The sender submits immutable original wording, real local AI output and a separately confirmed correction. Each receiver independently locks baseline, assisted and final understanding before the next stage is released.",
         "Record prior observation exposure and app/illustration version, case/sender confounding, ordered repetition and human feedback. This is not a randomized independent ablation.",
-        "Approve consent, human meaning coding, missing-AI handling and development/held-out separation. Six current cases are a formative pilot, not evidence of population dialect effectiveness."
+        "Approve consent, human meaning coding, missing-AI handling and development/held-out separation. Six current cases are a formative pilot, not evidence of population dialect effectiveness.",
+        "Before main evaluation, approve the practice A/B rubric and decision rule; sender intent is frozen before generation, two different researchers rate anonymous outputs independently, and pilot inputs are excluded from later blind comprehension testing."
       ],
       "tasks": [
         "Agree the three-individual research questions, six-case sender/receiver allocation, staggered availability and human meaning outcomes.",
         "Calibrate a human meaning-preservation rubric using practice-only messages; define clarification and next-action coding.",
-        "Approve sender original -> sender AI -> sender-confirmed correction and independent receiver baseline -> assisted -> final gates; freeze model and example settings.",
+        "Approve sender-led stage gates and the separate blind A/B model-selection pilot; calibrate rubric, set decision rule before results, then freeze model/prompt/memory settings.",
         "Approve shared-team versus encrypted-private data boundaries, correction consent, device continuity and missing/exposure rules.",
         "Version-lock the scenario/illustration/protocol manifest and record a go/no-go decision before held-out collection."
       ],
@@ -625,12 +627,13 @@
         "Check per-receiver available exports, timestamps, observation-exposure flags, model/revision/examples and missing stages; no unavailable stage may be silently filled.",
         "Record collection app/illustration version in the study manifest, especially trials before and after equipment-guide deployment; do not claim the event schema automatically records an unimplemented field.",
         "No automatic semantic/action accuracy is claimed. Independently calibrate human meaning coding; repeated responses are dependent and not additional participants.",
-        "Exclude private checkpoints and confidential participant text from public exports/datasets. The public dataset remains authored fictional records."
+        "Exclude private checkpoints and confidential participant text from public exports/datasets. The public dataset remains authored fictional records.",
+        "Validate anonymous model-review packet allowlists, digest-bound locked ratings, duplicate/conflict handling, two-review reveal and private backup restore. These separate local files are not automatically team/checkpoint-synchronized or main comprehension outcomes."
       ],
       "tasks": [
         "Review sender-led/v2 JSON source, sender-AI, correction and per-receiver stage links separately from legacy exports.",
         "Check scenario/pack, actor, timestamps, stage missingness, prior exposure and model/example snapshots; define collection-version manifest entries.",
-        "Cross-check a reproducible validator and human-coding worksheet with manually worked examples before analysing participant results."
+        "Cross-check both main handover exports and separate model-pilot packets/ratings/analysis, deduplicated per-message timing/failure counts and private backup restoration before interpreting results."
       ],
       "deliverable": "Schema/data dictionary, checked analysis validator and human coding workbook.",
       "risk": "Repeated observations from one sender/reviewer are dependent; missingness or action-only scoring can overstate benefit.",
@@ -1240,7 +1243,7 @@
     {
       "id": "ENG1-T1",
       "storyId": "ENG1",
-      "title": "Review the three-individual English scope and the current simple-main/separate-evaluation model decision.",
+      "title": "Review individual-English scope and the separate practice-only model-selection method before main evaluation.",
       "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
       "estimatedHours": null,
       "status": "Review",
@@ -1252,7 +1255,7 @@
     {
       "id": "ENG1-T2",
       "storyId": "ENG1",
-      "title": "Review the real pinned Qwen runtime trace and repeat a small authored feasibility check; record speed, unsupported details and failures.",
+      "title": "Run matched q8 practice comparisons for pinned Qwen3-0.6B, Qwen3-1.7B or SmolLM2-1.7B; record real outputs, invalid JSON, speed and failures without changing old handovers.",
       "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
       "estimatedHours": null,
       "status": "Review",
@@ -1264,7 +1267,7 @@
     {
       "id": "ENG1-T3",
       "storyId": "ENG1",
-      "title": "Record the actual researchers' device/browser, memory, download and inference limits; decide which configurations can run optional AI.",
+      "title": "Record actual device/browser, RAM if known, first download/load and generation limits; decide whether a larger candidate merits further testing.",
       "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
       "estimatedHours": null,
       "status": "Ready",
@@ -1396,7 +1399,7 @@
     {
       "id": "R03-T3",
       "storyId": "R03",
-      "title": "Approve sender original -> sender AI -> sender-confirmed correction and independent receiver baseline -> assisted -> final gates; freeze model and example settings.",
+      "title": "Approve sender-led stage gates and the separate blind A/B model-selection pilot; calibrate rubric, set decision rule before results, then freeze model/prompt/memory settings.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Ready",
@@ -1624,7 +1627,7 @@
     {
       "id": "ENG9-T3",
       "storyId": "ENG9",
-      "title": "Cross-check a reproducible validator and human-coding worksheet with manually worked examples before analysing participant results.",
+      "title": "Cross-check both main handover exports and separate model-pilot packets/ratings/analysis, deduplicated per-message timing/failure counts and private backup restoration before interpreting results.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Ready",
