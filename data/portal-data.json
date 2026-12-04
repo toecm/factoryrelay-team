@@ -3,10 +3,10 @@
   "project": "Factory Relay",
   "asOf": "2026-12-04",
   "snapshot": {
-    "title": "2026-12-04 sender-led handover and equipment-guide status refresh",
+    "title": "2026-12-04 integrated two-model handover status refresh",
     "sourceRevision": "f758653",
     "applicationRevision": "f758653",
-    "note": "Sender-led/v2 six fresh cases with numbered offline equipment guides, persistent early-start sender slots, sender AI/correction and independent receiver stages. Existing IDs and actual task completion are preserved; owner SQL activation and human/device acceptance remain to be verified.",
+    "note": "Integrated v3: 18 briefs/six natural messages per researcher; fixed Qwen3-0.6B and SmolLM2-1.7B, pre-AI intent, matched random generation, two confirmations, anonymous rubric and automatic vote/error/failure/latency recording. V3 SQL/real-device acceptance remains pending; old records are historical.",
     "forecastNote": "Sprint forecasts are reorderable planning aids, not new calendar commitments. Native GitHub milestones, their dates and existing assignments are preserved. Members self-select work against a single Sprint Goal. Deferred weight training, adapter activation, hardware and invention review are outside the current core study.",
     "documentNote": "Google Drive links and previews retain each file's sharing rules and contents. The portal/current board and local CSV/workbook exports are refreshed separately; compare older proposals with the dated Current status before using them as implementation evidence."
   },
@@ -18,7 +18,7 @@
     "proposedSprints": 6,
     "readyStories": 6
   },
-  "productGoal": "Study how three individual English-speaking researchers describe and understand six smart-factory handovers using neutral illustrated equipment guides and sender-only observations. Support staggered joining with stable assignments; preserve original, sender AI/correction and independently gated receiver responses. Treat stages as ordered repeated exposure; keep private checkpoints separate from team submissions.",
+  "productGoal": "Study three individuals' natural descriptions and understanding of smart-factory handovers through an integrated 18-brief/two-model game. Freeze sender intent before matched Qwen/Smol inference, independently review anonymous A/B outputs and preserve separate corrections, missingness, device conditions and automatic descriptive results. Do not claim causal comprehension benefit or population dialect effectiveness from this pilot.",
   "resources": [
     {
       "id": "workshop-guide",
@@ -127,10 +127,10 @@
     },
     {
       "id": "BASE02",
-      "item": "Sender-led illustrated handovers",
+      "item": "Integrated two-model handover game",
       "status": "Implemented; team acceptance pending",
-      "evidence": "Published game revision f758653: six fresh cases with offline numbered equipment diagrams/definitions, sender-only raw observations, guided original/AI/correction and independent receiver baseline/assisted/final responses. Real local AI requires its model download; original typed descriptions do not.",
-      "limit": "Engineering/browser fixture checks pass, including 320 px guides. Human novice comprehension, industrial realism and participant benefit remain unmeasured."
+      "evidence": "Integrated v3: 18 briefs/six natural messages per researcher; fixed Qwen3-0.6B and SmolLM2-1.7B, pre-AI intent, matched random generation, two confirmations, anonymous rubric and automatic vote/error/failure/latency recording. V3 SQL/real-device acceptance remains pending; old records are historical.",
+      "limit": "Browser inference fixtures are simulated. Full larger-model execution and actual participant/device acceptance remain unverified."
     },
     {
       "id": "BASE03",
@@ -162,24 +162,24 @@
     },
     {
       "id": "BASE07",
-      "item": "Early-start team sharing and private continuity",
-      "status": "Implemented; owner activation and real-team acceptance pending",
-      "evidence": "Owner Google sign-in succeeded. Persistent sender slots allow a first member to start two cases while others join later. Updated workshop-v2.sql and PostgreSQL/browser fixtures preserve assignments, records and per-receiver gates.",
-      "limit": "User screenshot confirmed one member joined. Rerun current workshop-v2.sql for early start, then verify real-account delivery and physical-device resume. Shared submitted corrections are not E2E encrypted; private checkpoints are separate."
+      "item": "Integrated team sharing and private continuity",
+      "status": "Implemented; additive v3 activation/real acceptance pending",
+      "evidence": "V3 records/drafts join private continuity; team rows use independent model/rubric/correction gates. Same-device selection/restarts preserve attempted history.",
+      "limit": "Run workshop-v3.sql after current v2 setup in the existing project. Private mappings are sender-only, but submitted rows are not E2E encrypted."
     },
     {
       "id": "BASE08",
       "item": "Team portal and research planning",
       "status": "Updated for current scope",
-      "evidence": "Current Status, How to Play and eleven existing Scrum story/task definitions reflect sender-led/v2, early start, six equipment guides and separate local/shared/private correction boundaries.",
+      "evidence": "Portal and current story/task definitions reflect integrated 18-case, two-model workflow with automatic records; assignments/completion are preserved.",
       "limit": "Assignments and checked work are preserved. Linked Google Drive document contents have not been rewritten. Older protocols and scenario packs are historical until reviewed."
     }
   ],
   "remainingCapabilities": [
-    "ENG3-T3: rerun current workshop-v2.sql; verify one real account starts, later members join without reassignment, and actual-device delivery/resume works.",
+    "ENG3-T3: apply additive workshop-v3.sql and verify real staged team delivery, later joins and device continuation.",
     "ENG2-T2 / ENG4: accept equipment-guide readability, installed-PWA update, cached illustrations and offline retention on actual devices.",
     "R01 / R02: verify the literature and bound the individual-personalization contribution.",
-    "R03 / R04: approve sender-led stages, human rubric, six new observations and neutral equipment illustrations; log earlier exposure/version differences.",
+    "R03 / R04 / R08: approve 18 briefs, workload, anonymous rubric/NA handling and pilot protocol; then collect natural messages/reviews.",
     "ENG9 / R08: validate analysis inputs and complete a feasible three-person asynchronous pilot.",
     "R06 / R09 / R10: collect the agreed held-out set, analyse individual outcomes and prepare course/paper artifacts."
   ],
@@ -266,7 +266,7 @@
     },
     {
       "id": "ENG1",
-      "title": "Confirm individual-English scope and compare local model feasibility",
+      "title": "Verify the two local models under matched handover conditions",
       "story": "As a researcher, I want the model and device limits recorded without requiring AI or a dialect label just to describe a scenario.",
       "priority": "Core",
       "criteria": [
@@ -279,16 +279,15 @@
       "dependencies": [],
       "gate": "Use INDIVIDUAL_STUDY.md, PWA.md and the current build as implementation evidence; physical devices still need measurement.",
       "acceptance": [
-        "Current main handovers retain Qwen3-0.6B q8 and all prior records. New model selection is practice-only at ?compare=1; changing a selection does not promote a new default.",
-        "Two chosen candidates receive identical frozen prompts without memory and without the sender intended-meaning sheet. Execution and anonymous A/B order are independently randomized.",
-        "Optional Qwen3-1.7B and SmolLM2-1.7B-Instruct q8 downloads are pinned and roughly 1.7 GB weights each. Full 1.7B inference remains experimental/unverified until target-device runs complete.",
-        "One actual current-model comparison-worker run returned usable JSON: about 15.7 seconds load and 118.1 seconds generation on the test machine; earlier roughly 61-second evidence is a different run, not an average.",
-        "No real-time, universal phone support, fine-tuning or model-quality improvement claim follows from execution success. Record failures and first-load costs separately."
+        "Active models are pinned Qwen3-0.6B q8 and SmolLM2-1.7B-Instruct q8; Qwen3-1.7B is retired. Historical records remain unchanged.",
+        "Both models receive the identical frozen original/minimal context, without sender intended meaning or memory. Execution order and A/B presentation order are randomized separately.",
+        "Use fixed CPU/WASM one-thread q8 settings and the same selected browser/device for each pair. Retain earlier attempts on device restart; log load, generation, visibility and failure metadata.",
+        "The 1.71 GB larger model remains experimental until completed target-device runs. No real-time, phone-support or meaning-benefit claim follows from runtime success."
       ],
       "tasks": [
-        "Review individual-English scope and the separate practice-only model-selection method before main evaluation.",
-        "Run matched q8 practice comparisons for pinned Qwen3-0.6B, Qwen3-1.7B or SmolLM2-1.7B; record real outputs, invalid JSON, speed and failures without changing old handovers.",
-        "Record actual device/browser, RAM if known, first download/load and generation limits; decide whether a larger candidate merits further testing."
+        "Review the integrated two-model protocol, 18-case allocation and matched input/settings controls.",
+        "Verify actual Qwen3-0.6B/SmolLM2-1.7B execution on target devices; retain raw output, format/runtime failures and separate load/generation times.",
+        "Review same-device pair selection, device-switch restarts, cache/visibility conditions and actual hardware limits before feasibility claims."
       ],
       "deliverable": "Reviewed scope/runtime decision and measured device capability matrix.",
       "risk": "A small local model may add unsupported details or run slowly. A working desktop trace does not validate individual or phone accuracy.",
@@ -320,15 +319,15 @@
       ],
       "gate": "Use available researcher devices; no fixed ASUS/desktop restriction. All real-device results remain to be recorded.",
       "acceptance": [
-        "Preserve historical checked tasks; prior-screen acceptance does not prove the new sender-led illustrated workflow passed real-device acceptance.",
-        "On actual phones and computers, verify all six equipment guides, readable numbered definitions, visible observation/composer controls, keyboard access and no horizontal overflow.",
-        "Check the installed PWA update/recovery path, cached illustrations, offline reopening, retained drafts and online team delivery after reconnect.",
-        "Record device/OS/browser and app version; test first-member start and later-member participation. Browser-sized fixtures do not replace physical-device acceptance."
+        "Preserve historical checked tasks; they do not prove the new 18-case/two-model UI passed actual-device acceptance.",
+        "Verify equipment guides, natural composer, pre-AI intent, desktop side-by-side/phone-stacked outputs, two corrections, anonymous rubric and result panel.",
+        "Check installed-PWA update/recovery, offline retained drafts/events, matched device continuation and reconnect delivery on actual researcher devices.",
+        "Record device/OS/browser and app version; distinguish automated viewport fixtures from physical acceptance."
       ],
       "tasks": [
-        "Review the existing physical rehearsal checklist as historical evidence and prepare sender-led illustrated-screen acceptance checks.",
-        "Test all six equipment diagrams/definitions and natural-description inputs on real phones/computers, plus installed update, offline cache and reconnect delivery.",
-        "Fix observed readability, focus, storage or compatibility failures and rerun the affected checks with device/version evidence."
+        "Review the historical checklist and prepare integrated two-model/18-case acceptance checks.",
+        "Test complete sender and receiver flows, stacked/side-by-side boxes, rubric, installed update, offline drafts and reconnect delivery on actual devices.",
+        "Fix observed readability, focus, storage, memory or compatibility failures and rerun affected device/version checks."
       ],
       "deliverable": "Physical-device acceptance matrix, short user rehearsal checklist and defect evidence.",
       "risk": "Automated 320/390 px viewports are not physical-phone or OS-install acceptance.",
@@ -390,7 +389,7 @@
     },
     {
       "id": "R03",
-      "title": "Approve the sender-led individual handover protocol",
+      "title": "Approve the integrated two-model handover protocol",
       "story": "As a team, we want a reviewed asynchronous protocol that captures natural descriptions and each receiver's understanding before and after sender AI and sender correction.",
       "priority": "Core",
       "criteria": [
@@ -405,19 +404,18 @@
       ],
       "gate": "Start now; do not treat the implemented software protocol as prior human approval.",
       "acceptance": [
-        "Three consenting individuals may join at different times. Stable server-side sender slots give each member two of six cases; a first member can start before the others join.",
-        "Protocol sender-led/v2 and pack factory-handover-2026-12-v2 use raw sender-only observations and shared neutral equipment guides, not composed handover paragraphs.",
-        "The sender submits immutable original wording, real local AI output and a separately confirmed correction. Each receiver independently locks baseline, assisted and final understanding before the next stage is released.",
-        "Record prior observation exposure and app/illustration version, case/sender confounding, ordered repetition and human feedback. This is not a randomized independent ablation.",
-        "Approve consent, human meaning coding, missing-AI handling and development/held-out separation. Six current cases are a formative pilot, not evidence of population dialect effectiveness.",
-        "Before main evaluation, approve the practice A/B rubric and decision rule; sender intent is frozen before generation, two different researchers rate anonymous outputs independently, and pilot inputs are excluded from later blind comprehension testing."
+        "Three consenting individuals each author six natural messages from 18 briefs across six families. The workload is practical, not a statistical minimum.",
+        "Record original wording first, then intended meaning before AI. Models receive the same frozen original/context without intent or memory; randomize execution and A/B order independently.",
+        "Lock both initial attempts before separate sender corrections. Each receiver responds to original, rates anonymous A/B independently, then sees both confirmations and records final understanding.",
+        "Approve 0/1/2 rubric anchors, explicit human error flags, preference/reason and NA quality handling for missing AI. No automatic semantic truth or SAER/WER is claimed.",
+        "Side-by-side ratings assess output quality, not isolated model comprehension effects. Acknowledge three co-researchers, fixed cases, repeated views, device/cache conditions and familiarity; use fresh inputs for later comprehension work."
       ],
       "tasks": [
-        "Agree the three-individual research questions, six-case sender/receiver allocation, staggered availability and human meaning outcomes.",
-        "Calibrate a human meaning-preservation rubric using practice-only messages; define clarification and next-action coding.",
-        "Approve sender-led stage gates and the separate blind A/B model-selection pilot; calibrate rubric, set decision rule before results, then freeze model/prompt/memory settings.",
-        "Approve shared-team versus encrypted-private data boundaries, correction consent, device continuity and missing/exposure rules.",
-        "Version-lock the scenario/illustration/protocol manifest and record a go/no-go decision before held-out collection."
+        "Agree the three-person research questions, six descriptions and 12 incoming reviews per person, and primary meaning/output-quality outcomes.",
+        "Calibrate rubric anchors and human error categories on practice; distinguish missing AI from a meaning error.",
+        "Approve frozen prompts/settings, random order, two initial outputs before corrections and independent baseline/rubric/final gates.",
+        "Approve consent, sender-only metadata, shared versus encrypted-private records, offline/device behavior and missing-data rules.",
+        "Version-lock the 18-case protocol and decide go/no-go before any later held-out comprehension study."
       ],
       "deliverable": "Versioned protocol, consent/data-boundary sheet, coding rubric and go/no-go record.",
       "risk": "Three people and repeated messages cannot support population-dialect claims; practice and human feedback confound later stages.",
@@ -477,7 +475,7 @@
     },
     {
       "id": "ENG3",
-      "title": "Verify early-start team sharing and private continuity",
+      "title": "Activate integrated two-model sharing and continuity",
       "story": "As a researcher, I want submitted messages delivered to my team and my own private drafts recoverable on another device, with clear separate boundaries.",
       "priority": "Core",
       "criteria": [
@@ -490,18 +488,18 @@
         "ENG0",
         "ENG4"
       ],
-      "gate": "Early-start code and database/browser fixture checks are published. Owner must rerun updated workshop-v2.sql; real-account delivery and physical continuity need acceptance evidence.",
+      "gate": "Owner must run additive workshop-v3.sql after current v2 setup; actual-account and physical-device acceptance remain to be evidenced.",
       "acceptance": [
-        "Keep the existing Google sign-in and team. Run original workshop.sql only if missing, then the current workshop-v2.sql; no team recreation or private-sync reset is required for early start.",
-        "One member can describe two cases before others join. Persistent server slots reserve remaining cases; later joins, refreshes and migration reruns must not reassign earlier cases or records.",
-        "Authenticate team membership and immutable authorship. AI/correction visibility is gated independently for each receiver; do not expose later stages early.",
-        "Submitted corrections retain a local copy and sync to the team database when online; team records are not E2E encrypted. Private encrypted checkpoints remain separate.",
-        "Verify actual-account solo submission, second/third joins, staged delivery, offline retry and cross-device resume. Fixture checks do not prove physical acceptance."
+        "Keep the existing team, account configuration and passphrase. Run additive workshop-v3.sql after current v2 setup; preserve old rows.",
+        "One member can begin six cases before the others join. Stable slots assign six incidents each and independent account IDs prevent self/duplicate reviews.",
+        "Sender intent/mapping/attempt traces are sender-only. Each receiver baseline unlocks anonymous A/B; their rating and both confirmations unlock corrections.",
+        "New events/drafts participate in private continuity. Selected pair outputs use the same browser/device; device identity itself is not checkpoint-transferred.",
+        "Shared team rows are membership protected, not E2E encrypted. Prove real staged delivery, pending/offline behavior and actual-device continuation."
       ],
       "tasks": [
-        "Review persistent sender slots, membership authorization, exact AI/correction links and separate shared/private storage boundaries.",
-        "Reproduce one-member send, later lower-ID joins, stable allocations, migration rerun, immutable records, independent stage gates and offline retry fixtures.",
-        "Run the updated workshop-v2.sql in the existing project, start with one real account, then verify the other accounts joining the same team and actual-device delivery/resume."
+        "Review the additive v3 schema, private sender metadata, independent read gates and separate encrypted checkpoint boundary.",
+        "Reproduce immutable events, prompt/settings enforcement, same-device selection/restart, missing-output handling, idempotence and aggregate parity.",
+        "Install workshop-v3.sql in the existing project; verify solo start, later joins, actual anonymous review/correction delivery and device continuation."
       ],
       "deliverable": "Installed early-start migration, stable-allocation/security review and actual-account/device acceptance record.",
       "risk": "Owner migration and real-account acceptance remain unverified. Never recreate the team or reset private sync to address a missing roster RPC.",
@@ -519,7 +517,7 @@
     },
     {
       "id": "R04",
-      "title": "Review the six new equipment guides and sender observations",
+      "title": "Review the 18 illustrated case briefs and natural descriptions",
       "story": "As a researcher unfamiliar with factory equipment, I want labelled illustrations and plain-language definitions so I can describe observations naturally without copying a prepared explanation.",
       "priority": "Core",
       "criteria": [
@@ -534,18 +532,18 @@
       ],
       "gate": "Start content review now; human wording collection follows consent and the pilot plan.",
       "acceptance": [
-        "Review Robot cell R7, Thermal unit T3, Dock D4, Air station A2, Assembly station Q8 and Packaging zone Z6 in pack factory-handover-2026-12-v2; earlier printer cases remain historical.",
-        "Each case has a numbered equipment diagram and three plain-language definitions, including what a gripper is. Guides must be legible on phones and usable offline after caching.",
-        "Shared diagrams explain equipment, not incident readings, approval state or the expected action. Sender observation fields stay separate; receivers see full observations only after their final response.",
-        "Another reviewer checks industrial plausibility and avoids wording/answer priming. Log earlier case exposure and guide version; the authored catalog is inspectable and is not cryptographic blinding.",
-        "Agree the pilot/held-out workload and keep fictional fixtures separate from actual researcher records; scenario count is not participant count."
+        "Eighteen new briefs span six equipment families with three distinct incidents each; each sender gets six cases including ready and unresolved states.",
+        "Equipment diagrams/definitions explain terms without incident answers. Raw observations remain sender-side until the receiver finishes.",
+        "The 18 messages are researcher-authored natural descriptions, not generated handover paragraphs. Sender intent is recorded before model generation.",
+        "Keep old six-case and earlier comparison records separate. Log prior exposure and version/family familiarity; authored operational boundaries require human review.",
+        "Agree the practical workload and review burden; scenario/message/review counts are not participant counts."
       ],
       "tasks": [
-        "Review all six new diagrams, numbered part definitions and raw observations for novice comprehension, industrial plausibility and absence of answer cues.",
-        "Collect natural practice descriptions and independent staged responses from the three individuals, preserving sender-confirmed meanings.",
-        "Agree a frozen pilot/held-out manifest and record prior case exposure and illustrated-UI version for each collection period.",
-        "Calibrate the human meaning rubric and plausible next actions with another reviewer; do not treat authored action rules as semantic accuracy.",
-        "Approve and version the six-case illustration/observation manifest, consent boundaries and remaining realism limits."
+        "Review all 18 raw briefs, six diagrams and novice definitions for industrial plausibility, balanced statuses and absence of answer cues.",
+        "Collect six natural originals and pre-AI intended meanings per researcher; retain both initial model outputs and separate sender confirmations.",
+        "Freeze the 18-case manifest, individual allocation, earlier exposure/version record and future fresh-input plan.",
+        "Calibrate human meaning/error judgments and authored operational boundaries with another reviewer.",
+        "Approve scenario/illustration manifest, consent boundaries and realism limitations."
       ],
       "deliverable": "Reviewed six-case equipment/observation manifest, novice-comprehension feedback and approved practice/held-out allocation.",
       "risk": "Equipment unfamiliarity and shared wording can influence descriptions. Fixed sender cases confound person and case; engineering drawings need independent realism review.",
@@ -565,8 +563,8 @@
     },
     {
       "id": "ENG5",
-      "title": "Review the guided sender-led handover and receiver stages",
-      "story": "As a researcher, I want a clear equipment guide, natural-description box and guided AI review, with incoming messages released only after my own response.",
+      "title": "Accept the integrated two-box handover and anonymous rubric UX",
+      "story": "As a researcher, I want to describe a factory case naturally, see two matched interpretations in the game, correct each and review anonymous outputs from teammates.",
       "priority": "Core",
       "criteria": [
         "Excellence / originality",
@@ -579,16 +577,16 @@
       ],
       "gate": "Published implementation is ready for another member's acceptance review.",
       "acceptance": [
-        "Six neutral equipment guides explain terms without incident facts; assigned senders open their observations and send original wording without AI rewriting.",
-        "After original submission, the sender AI panel opens. Real local model output and trace are preserved; sender edits/confirmation create a separate immutable correction.",
-        "Each receiver responds to the original, then the sender AI, then the sender correction. Only that receiver's prior response unlocks the next server-gated stage; full observations open after final.",
-        "Early start must retain two sender cases per member and reserve unfilled slots. Legacy records remain accessible separately, not pooled with the new pack.",
-        "Use human beginner acceptance as well as browser fixtures. Missing AI stays missing and does not count as assisted exposure."
+        "The active comparison is inside the normal game; no separate comparison form, model picker or manual review-file workflow is required.",
+        "Sender records original then pre-AI intent. Both randomized sequential attempts lock before correction; desktop boxes are side by side and phone boxes stack.",
+        "Each receiver answers original first, independently locks A/B rubric/preference and then receives both sender confirmations plus final-response input.",
+        "Private mapping/trace data and other reviewers judgments remain hidden. Missing AI has NA scores and explicit failure state.",
+        "Preserve historical records and Your turn/waiting navigation; combine browser fixtures with human novice acceptance."
       ],
       "tasks": [
-        "Review original, sender AI, correction and each receiver's independent immutable stage links and author permissions.",
-        "Accept the equipment guide -> observations -> natural description -> guided sender AI/review flow on phone/computer, including first-member start.",
-        "Reproduce per-receiver read gates, final-response/debrief release, third-member delayed join, missing-AI recovery and retained legacy-record access."
+        "Review original/intent/attempt/pair/correction/baseline/rating/final references, immutability and authenticated stage permissions.",
+        "Accept the main natural-description -> pre-AI meaning -> two outputs/corrections and anonymous incoming rubric on actual phone/computer.",
+        "Reproduce missing-output, independent-gate, device continuation, background summary and historical-record regressions."
       ],
       "deliverable": "Teammate-reviewed sender-led UX acceptance and independent-stage regression evidence.",
       "risk": "A hidden settings panel should not become a prerequisite for merely reading or describing a scenario; actual shared delivery still requires team activation.",
@@ -606,7 +604,7 @@
     },
     {
       "id": "ENG9",
-      "title": "Validate workshop exports and human-coded analysis inputs",
+      "title": "Validate automatic rubric, error and latency records",
       "story": "As an analyst, I want source-linked per-reviewer records so missing AI, practice exposure and human clarification are not misreported as model benefit.",
       "priority": "Core",
       "criteria": [
@@ -623,17 +621,16 @@
       ],
       "gate": "Export implementation exists; the independent analysis/validation deliverable is still open.",
       "acceptance": [
-        "Validate sender-led/v2 new-pack JSON separately from legacy records. Link each original, sender AI, sender correction and receiver baseline/assisted/final response.",
-        "Check per-receiver available exports, timestamps, observation-exposure flags, model/revision/examples and missing stages; no unavailable stage may be silently filled.",
-        "Record collection app/illustration version in the study manifest, especially trials before and after equipment-guide deployment; do not claim the event schema automatically records an unimplemented field.",
-        "No automatic semantic/action accuracy is claimed. Independently calibrate human meaning coding; repeated responses are dependent and not additional participants.",
-        "Exclude private checkpoints and confidential participant text from public exports/datasets. The public dataset remains authored fictional records.",
-        "Validate anonymous model-review packet allowlists, digest-bound locked ratings, duplicate/conflict handling, two-review reveal and private backup restore. These separate local files are not automatically team/checkpoint-synchronized or main comprehension outcomes."
+        "Validate v3 source/intent/attempt/pair/correction and each receiver baseline/rating/final linkage separately from older protocols.",
+        "Automatic summaries count preference wins/losses/ties/both-unacceptable votes, human error categories, quality denominators, failed attempts and selected latency without duplicate sync counts.",
+        "Each case enters actual-model summaries only after both other accounts lock reviews. Timing is once per case/model, not per reviewer; errors are reviewer flags rather than distinct error spans.",
+        "Missing AI has null/NA quality scores and no invented semantic errors. Preserve raw output, failure stage, device/visibility/cache conditions, retries and discarded attempts.",
+        "New records use shared-team sync and existing private continuity; exports remain private. Nothing automatically enters the public dataset."
       ],
       "tasks": [
-        "Review sender-led/v2 JSON source, sender-AI, correction and per-receiver stage links separately from legacy exports.",
-        "Check scenario/pack, actor, timestamps, stage missingness, prior exposure and model/example snapshots; define collection-version manifest entries.",
-        "Cross-check both main handover exports and separate model-pilot packets/ratings/analysis, deduplicated per-message timing/failure counts and private backup restoration before interpreting results."
+        "Review v3 event/export data dictionary and independent source/attempt/rubric/correction links, preserving historical protocols.",
+        "Validate private identity gates, human error categories, missing/NA denominators, actual-device metadata and deduplicated latency.",
+        "Cross-check backend aggregates against manually worked examples, failed attempts, device restarts and idempotent synchronization before participant analysis."
       ],
       "deliverable": "Schema/data dictionary, checked analysis validator and human coding workbook.",
       "risk": "Repeated observations from one sender/reviewer are dependent; missingness or action-only scoring can overstate benefit.",
@@ -664,13 +661,12 @@
         "ENG5",
         "R03"
       ],
-      "gate": "Engineering implementation is ready for independent team review before study freeze.",
+      "gate": "Current matched two-model practice uses no correction memory. Review historical mechanisms and future personalization separately; do not block the current pilot.",
       "acceptance": [
-        "Only explicit earlier development approvals from the same sender/team may be retrieved; current-source, later and evaluation corrections are excluded.",
-        "Record the actual examples, model revision and prompt used. Retrieval changes context, not model weights; current in-game correction does not fine-tune the model.",
-        "Sender confirmation references the exact sender AI event. Preserve original, AI and correction separately; document consent and frozen-record withdrawal handling.",
-        "Correction drafts stay local until submitted; sent corrections also enter the team database. Private checkpoint sync is separate and encrypted; shared team rows are not E2E encrypted.",
-        "A working retrieval mechanism does not establish personalization benefit."
+        "Current v3 model inputs exclude memory and sender intended meaning/corrections, so both models see the same original/context.",
+        "Separate sender confirmations remain preserved per A/B output. They do not alter the other initial output or fine-tune weights.",
+        "Historical approved-memory code/data remain archived; enabling future personalization requires a separately frozen protocol and eligible approved examples.",
+        "Submitted rows use team access rules; private checkpoints are separate. Successful retrieval/training is not inferred from stored corrections."
       ],
       "tasks": [
         "Review sender consent and practice-only meaning approval, including conflicting or withdrawn examples.",
@@ -822,7 +818,7 @@
     },
     {
       "id": "R08",
-      "title": "Pilot the simple handover flow with three researchers",
+      "title": "Pilot 18 integrated handovers with three researchers",
       "story": "As a team, we want a short asynchronous rehearsal that checks whether beginners can describe and reply without research-control overhead.",
       "priority": "Core",
       "criteria": [
@@ -841,17 +837,17 @@
       ],
       "gate": "Begin after consent/protocol draft and scenario review; evaluation cases remain unused.",
       "acceptance": [
-        "A first researcher can start assigned cases before teammates join. Later joins must preserve ownership; receivers progress asynchronously without needing all members online.",
-        "Rehearse equipment guide -> sender observations -> natural original -> sender AI/correction and each receiver baseline -> assisted -> final. Do not require all 22 stories or legacy modes.",
-        "Record observed beginner difficulty and actual device/model failures; synthetic browser fixtures do not count as this pilot.",
-        "Agree the feasible number of messages and review burden rather than imposing the earlier 18-variant plan."
+        "Each participant authors six originals and reviews 12 incoming cases asynchronously. They need not be online together.",
+        "Rehearse natural description, pre-AI intent, both matched outputs, two confirmations, original response, anonymous rubric and final response.",
+        "Record actual beginner difficulty and model/device/download failures; synthetic fixtures are not this human pilot.",
+        "Use descriptive paired quality results with repeat-exposure limitations and fresh messages for any later comprehension evaluation."
       ],
       "tasks": [
-        "Confirm all three individuals' consent, Google account/pseudonym mapping and review responsibilities.",
-        "Agree a short practice-only workload, staggered joining and response expectations; check equipment terms and sender-led instructions with novices.",
-        "Rehearse actual team Send/Reply, installed-app update, offline draft return and private cross-device resume.",
-        "Collect approved practice descriptions and sender reviews, and rehearse the current sender-led stage gates; label any legacy evaluation separately.",
-        "Record confusion, interpretation failures and fixes and make the held-out evaluation go/no-go decision."
+        "Confirm consent, actual account/pseudonym mapping and independent review responsibilities for all three people.",
+        "Agree six messages per sender/12 incoming reviews each, asynchronous expectations, rubric anchors and device readiness.",
+        "Rehearse real shared delivery, two-model generation, update/offline retention and same-account device continuation.",
+        "Collect the planned originals, pre-AI intentions, raw outputs, two corrections and independent reviews without early discussion.",
+        "Review confusion/failures/disagreements and make the later-study go/no-go decision."
       ],
       "deliverable": "Three-researcher pilot notes, usability defects, approved practice examples and go/no-go record.",
       "risk": "Researchers are also evaluators; convenience sampling, shared expectations and small sample size limit inference.",
@@ -916,7 +912,7 @@
     },
     {
       "id": "ENG10",
-      "title": "Demonstrate illustrated handovers, early start and safe PWA updates",
+      "title": "Demonstrate integrated handovers and automatic results",
       "story": "As a presenter, I want one short reproducible demo that shows the actual released flow and its remaining limits.",
       "priority": "Core",
       "criteria": [
@@ -935,15 +931,15 @@
       ],
       "gate": "Local/PWA engineering checks pass; physical acceptance and live account setup remain pending.",
       "acceptance": [
-        "Use real joined team accounts if presenting shared delivery; label a local-only or synthetic fallback clearly.",
-        "Show that updates preserve drafts and that offline messages cannot reach another device until uploaded.",
-        "Show the current guided sender AI/review and independently gated receiver responses after the natural original; identify legacy evaluation as historical rather than the default workflow.",
-        "No physical machine control, guaranteed real-time inference or participant-effectiveness claim is implied."
+        "Use actual joined accounts for shared delivery; label any simulated-model or local-only fallback clearly.",
+        "Show natural description, pre-AI intent, matched two-model generation/corrections, anonymous rubric, final response and automatic result summaries.",
+        "Show PWA draft preservation/offline limits and same-device matched output handling after a device switch.",
+        "No physical machine control, guaranteed real-time inference, large-model phone support or participant-effectiveness claim follows."
       ],
       "tasks": [
-        "Demonstrate an illustrated natural handover, first-member start, later teammate joins and gated AI/correction replies, plus installed update and saved-draft device switch.",
-        "Fix acceptance-blocking defects and rerun only the affected paths.",
-        "Package a short demo script, device/account matrix and achieved-versus-pending evidence table."
+        "Demonstrate the full integrated sender/receiver workflow, automatic metrics, installed update and retained device-switch history.",
+        "Fix acceptance-blocking defects and rerun affected paths only.",
+        "Package a concise demo/runbook with achieved, experimental and owner-setup-pending evidence."
       ],
       "deliverable": "Accepted physical demo and concise runbook with evidence links.",
       "risk": "A polished scripted demo does not replace independent researcher acceptance or held-out evaluation.",
@@ -961,7 +957,7 @@
     },
     {
       "id": "R10",
-      "title": "Deliver reports and presentation for the sender-led workflow",
+      "title": "Deliver reports for the integrated two-model workflow",
       "story": "As a team, we want course artifacts that distinguish the current app, verified evidence, human findings and future work.",
       "priority": "Core",
       "criteria": [
@@ -980,10 +976,10 @@
       ],
       "gate": "After literature and exploratory evaluation analysis; no acceptance/publication outcome is assumed.",
       "acceptance": [
-        "Describe three individual researchers, six fresh illustrated cases, stable early-start assignments, sender-led AI/correction and independently gated receiver stages. Legacy evaluation is historical.",
-        "Document shared team records versus encrypted private continuity, the PWA recovery link and safe update behavior.",
-        "Label earlier two-person/18-variant documents as historical unless independently updated and approved.",
-        "Report absent participant results as pending, not zero or simulated success."
+        "Describe 18 briefs/six natural messages per researcher, pre-AI intention, matched fixed models, randomized order, separate confirmations and independent rubric gates.",
+        "Explain automatic preference/error/failure/latency records, missing quality denominators, private/share boundaries and the required additive v3 setup.",
+        "Label old separate-comparison/six-case videos and documents historical. Linked Drive file contents are not silently rewritten by website updates.",
+        "Report absent human results as pending, and distinguish output quality from causal comprehension benefit and future personalization."
       ],
       "tasks": [
         "Draft the report/manuscript from verified literature, the current illustrated sender-led workflow and actual frozen research evidence.",
@@ -1243,7 +1239,7 @@
     {
       "id": "ENG1-T1",
       "storyId": "ENG1",
-      "title": "Review individual-English scope and the separate practice-only model-selection method before main evaluation.",
+      "title": "Review the integrated two-model protocol, 18-case allocation and matched input/settings controls.",
       "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
       "estimatedHours": null,
       "status": "Review",
@@ -1255,7 +1251,7 @@
     {
       "id": "ENG1-T2",
       "storyId": "ENG1",
-      "title": "Run matched q8 practice comparisons for pinned Qwen3-0.6B, Qwen3-1.7B or SmolLM2-1.7B; record real outputs, invalid JSON, speed and failures without changing old handovers.",
+      "title": "Verify actual Qwen3-0.6B/SmolLM2-1.7B execution on target devices; retain raw output, format/runtime failures and separate load/generation times.",
       "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
       "estimatedHours": null,
       "status": "Review",
@@ -1267,7 +1263,7 @@
     {
       "id": "ENG1-T3",
       "storyId": "ENG1",
-      "title": "Record actual device/browser, RAM if known, first download/load and generation limits; decide whether a larger candidate merits further testing.",
+      "title": "Review same-device pair selection, device-switch restarts, cache/visibility conditions and actual hardware limits before feasibility claims.",
       "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
       "estimatedHours": null,
       "status": "Ready",
@@ -1279,7 +1275,7 @@
     {
       "id": "ENG2-T1",
       "storyId": "ENG2",
-      "title": "Review the existing physical rehearsal checklist as historical evidence and prepare sender-led illustrated-screen acceptance checks.",
+      "title": "Review the historical checklist and prepare integrated two-model/18-case acceptance checks.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Done",
@@ -1291,7 +1287,7 @@
     {
       "id": "ENG2-T2",
       "storyId": "ENG2",
-      "title": "Test all six equipment diagrams/definitions and natural-description inputs on real phones/computers, plus installed update, offline cache and reconnect delivery.",
+      "title": "Test complete sender and receiver flows, stacked/side-by-side boxes, rubric, installed update, offline drafts and reconnect delivery on actual devices.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Ready",
@@ -1303,7 +1299,7 @@
     {
       "id": "ENG2-T3",
       "storyId": "ENG2",
-      "title": "Fix observed readability, focus, storage or compatibility failures and rerun the affected checks with device/version evidence.",
+      "title": "Fix observed readability, focus, storage, memory or compatibility failures and rerun affected device/version checks.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Backlog",
@@ -1375,7 +1371,7 @@
     {
       "id": "R03-T1",
       "storyId": "R03",
-      "title": "Agree the three-individual research questions, six-case sender/receiver allocation, staggered availability and human meaning outcomes.",
+      "title": "Agree the three-person research questions, six descriptions and 12 incoming reviews per person, and primary meaning/output-quality outcomes.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Ready",
@@ -1387,7 +1383,7 @@
     {
       "id": "R03-T2",
       "storyId": "R03",
-      "title": "Calibrate a human meaning-preservation rubric using practice-only messages; define clarification and next-action coding.",
+      "title": "Calibrate rubric anchors and human error categories on practice; distinguish missing AI from a meaning error.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Ready",
@@ -1399,7 +1395,7 @@
     {
       "id": "R03-T3",
       "storyId": "R03",
-      "title": "Approve sender-led stage gates and the separate blind A/B model-selection pilot; calibrate rubric, set decision rule before results, then freeze model/prompt/memory settings.",
+      "title": "Approve frozen prompts/settings, random order, two initial outputs before corrections and independent baseline/rubric/final gates.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Ready",
@@ -1411,7 +1407,7 @@
     {
       "id": "R03-T4",
       "storyId": "R03",
-      "title": "Approve shared-team versus encrypted-private data boundaries, correction consent, device continuity and missing/exposure rules.",
+      "title": "Approve consent, sender-only metadata, shared versus encrypted-private records, offline/device behavior and missing-data rules.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Ready",
@@ -1423,7 +1419,7 @@
     {
       "id": "R03-T5",
       "storyId": "R03",
-      "title": "Version-lock the scenario/illustration/protocol manifest and record a go/no-go decision before held-out collection.",
+      "title": "Version-lock the 18-case protocol and decide go/no-go before any later held-out comprehension study.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Backlog",
@@ -1471,7 +1467,7 @@
     {
       "id": "ENG3-T1",
       "storyId": "ENG3",
-      "title": "Review persistent sender slots, membership authorization, exact AI/correction links and separate shared/private storage boundaries.",
+      "title": "Review the additive v3 schema, private sender metadata, independent read gates and separate encrypted checkpoint boundary.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Review",
@@ -1483,7 +1479,7 @@
     {
       "id": "ENG3-T2",
       "storyId": "ENG3",
-      "title": "Reproduce one-member send, later lower-ID joins, stable allocations, migration rerun, immutable records, independent stage gates and offline retry fixtures.",
+      "title": "Reproduce immutable events, prompt/settings enforcement, same-device selection/restart, missing-output handling, idempotence and aggregate parity.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Review",
@@ -1495,19 +1491,19 @@
     {
       "id": "ENG3-T3",
       "storyId": "ENG3",
-      "title": "Run the updated workshop-v2.sql in the existing project, start with one real account, then verify the other accounts joining the same team and actual-device delivery/resume.",
+      "title": "Install workshop-v3.sql in the existing project; verify solo start, later joins, actual anonymous review/correction delivery and device continuation.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Blocked",
       "owner": "",
       "reviewer": "",
       "evidence": "Pending the declared acceptance evidence.",
-      "blocker": "Updated workshop-v2.sql early-start activation and real-account/device acceptance not yet confirmed."
+      "blocker": "Additive workshop-v3.sql activation and actual-account/device acceptance remain unconfirmed."
     },
     {
       "id": "R04-T1",
       "storyId": "R04",
-      "title": "Review all six new diagrams, numbered part definitions and raw observations for novice comprehension, industrial plausibility and absence of answer cues.",
+      "title": "Review all 18 raw briefs, six diagrams and novice definitions for industrial plausibility, balanced statuses and absence of answer cues.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Review",
@@ -1519,7 +1515,7 @@
     {
       "id": "R04-T2",
       "storyId": "R04",
-      "title": "Collect natural practice descriptions and independent staged responses from the three individuals, preserving sender-confirmed meanings.",
+      "title": "Collect six natural originals and pre-AI intended meanings per researcher; retain both initial model outputs and separate sender confirmations.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Ready",
@@ -1531,7 +1527,7 @@
     {
       "id": "R04-T3",
       "storyId": "R04",
-      "title": "Agree a frozen pilot/held-out manifest and record prior case exposure and illustrated-UI version for each collection period.",
+      "title": "Freeze the 18-case manifest, individual allocation, earlier exposure/version record and future fresh-input plan.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Ready",
@@ -1543,7 +1539,7 @@
     {
       "id": "R04-T4",
       "storyId": "R04",
-      "title": "Calibrate the human meaning rubric and plausible next actions with another reviewer; do not treat authored action rules as semantic accuracy.",
+      "title": "Calibrate human meaning/error judgments and authored operational boundaries with another reviewer.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Ready",
@@ -1555,7 +1551,7 @@
     {
       "id": "R04-T5",
       "storyId": "R04",
-      "title": "Approve and version the six-case illustration/observation manifest, consent boundaries and remaining realism limits.",
+      "title": "Approve scenario/illustration manifest, consent boundaries and realism limitations.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Backlog",
@@ -1567,7 +1563,7 @@
     {
       "id": "ENG5-T1",
       "storyId": "ENG5",
-      "title": "Review original, sender AI, correction and each receiver's independent immutable stage links and author permissions.",
+      "title": "Review original/intent/attempt/pair/correction/baseline/rating/final references, immutability and authenticated stage permissions.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Review",
@@ -1579,7 +1575,7 @@
     {
       "id": "ENG5-T2",
       "storyId": "ENG5",
-      "title": "Accept the equipment guide -> observations -> natural description -> guided sender AI/review flow on phone/computer, including first-member start.",
+      "title": "Accept the main natural-description -> pre-AI meaning -> two outputs/corrections and anonymous incoming rubric on actual phone/computer.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Review",
@@ -1591,7 +1587,7 @@
     {
       "id": "ENG5-T3",
       "storyId": "ENG5",
-      "title": "Reproduce per-receiver read gates, final-response/debrief release, third-member delayed join, missing-AI recovery and retained legacy-record access.",
+      "title": "Reproduce missing-output, independent-gate, device continuation, background summary and historical-record regressions.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Review",
@@ -1603,7 +1599,7 @@
     {
       "id": "ENG9-T1",
       "storyId": "ENG9",
-      "title": "Review sender-led/v2 JSON source, sender-AI, correction and per-receiver stage links separately from legacy exports.",
+      "title": "Review v3 event/export data dictionary and independent source/attempt/rubric/correction links, preserving historical protocols.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Review",
@@ -1615,7 +1611,7 @@
     {
       "id": "ENG9-T2",
       "storyId": "ENG9",
-      "title": "Check scenario/pack, actor, timestamps, stage missingness, prior exposure and model/example snapshots; define collection-version manifest entries.",
+      "title": "Validate private identity gates, human error categories, missing/NA denominators, actual-device metadata and deduplicated latency.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Review",
@@ -1627,7 +1623,7 @@
     {
       "id": "ENG9-T3",
       "storyId": "ENG9",
-      "title": "Cross-check both main handover exports and separate model-pilot packets/ratings/analysis, deduplicated per-message timing/failure counts and private backup restoration before interpreting results.",
+      "title": "Cross-check backend aggregates against manually worked examples, failed attempts, device restarts and idempotent synchronization before participant analysis.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Ready",
@@ -1807,7 +1803,7 @@
     {
       "id": "R08-T1",
       "storyId": "R08",
-      "title": "Confirm all three individuals' consent, Google account/pseudonym mapping and review responsibilities.",
+      "title": "Confirm consent, actual account/pseudonym mapping and independent review responsibilities for all three people.",
       "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
       "estimatedHours": null,
       "status": "Ready",
@@ -1819,7 +1815,7 @@
     {
       "id": "R08-T2",
       "storyId": "R08",
-      "title": "Agree a short practice-only workload, staggered joining and response expectations; check equipment terms and sender-led instructions with novices.",
+      "title": "Agree six messages per sender/12 incoming reviews each, asynchronous expectations, rubric anchors and device readiness.",
       "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
       "estimatedHours": null,
       "status": "Ready",
@@ -1831,7 +1827,7 @@
     {
       "id": "R08-T3",
       "storyId": "R08",
-      "title": "Rehearse actual team Send/Reply, installed-app update, offline draft return and private cross-device resume.",
+      "title": "Rehearse real shared delivery, two-model generation, update/offline retention and same-account device continuation.",
       "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
       "estimatedHours": null,
       "status": "Ready",
@@ -1843,7 +1839,7 @@
     {
       "id": "R08-T4",
       "storyId": "R08",
-      "title": "Collect approved practice descriptions and sender reviews, and rehearse the current sender-led stage gates; label any legacy evaluation separately.",
+      "title": "Collect the planned originals, pre-AI intentions, raw outputs, two corrections and independent reviews without early discussion.",
       "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
       "estimatedHours": null,
       "status": "Backlog",
@@ -1855,7 +1851,7 @@
     {
       "id": "R08-T5",
       "storyId": "R08",
-      "title": "Record confusion, interpretation failures and fixes and make the held-out evaluation go/no-go decision.",
+      "title": "Review confusion/failures/disagreements and make the later-study go/no-go decision.",
       "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
       "estimatedHours": null,
       "status": "Backlog",
@@ -1927,7 +1923,7 @@
     {
       "id": "ENG10-T1",
       "storyId": "ENG10",
-      "title": "Demonstrate an illustrated natural handover, first-member start, later teammate joins and gated AI/correction replies, plus installed update and saved-draft device switch.",
+      "title": "Demonstrate the full integrated sender/receiver workflow, automatic metrics, installed update and retained device-switch history.",
       "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
       "estimatedHours": null,
       "status": "Ready",
@@ -1939,7 +1935,7 @@
     {
       "id": "ENG10-T2",
       "storyId": "ENG10",
-      "title": "Fix acceptance-blocking defects and rerun only the affected paths.",
+      "title": "Fix acceptance-blocking defects and rerun affected paths only.",
       "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
       "estimatedHours": null,
       "status": "Backlog",
@@ -1951,7 +1947,7 @@
     {
       "id": "ENG10-T3",
       "storyId": "ENG10",
-      "title": "Package a short demo script, device/account matrix and achieved-versus-pending evidence table.",
+      "title": "Package a concise demo/runbook with achieved, experimental and owner-setup-pending evidence.",
       "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
       "estimatedHours": null,
       "status": "Backlog",
