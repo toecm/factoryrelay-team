@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-11-27T08:43:59.355Z",
+  "syncedAt": "2026-12-04T05:25:20.400Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -173,13 +173,13 @@
       "status": "Ready",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-11-27T08:43:49Z",
+      "updatedAt": "2026-12-04T05:25:14Z",
       "taskStatus": {
         "ENG2-T1": true,
         "ENG2-T2": false,
         "ENG2-T3": false
       },
-      "version": "c1ae69d314afb7ed6292fc48d3696ed0df3d4284c622c71215d852bc62f019ec",
+      "version": "02f5eefc57a6d59405ea124adbb1e5dbb6d9851aea2b2af8d2b42a1c9c07fef0",
       "sprint": "S1",
       "milestoneNumber": null,
       "tasks": {
@@ -273,7 +273,7 @@
       "status": "Ready",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-11-27T08:43:45Z",
+      "updatedAt": "2026-12-04T05:25:13Z",
       "taskStatus": {
         "R03-T1": false,
         "R03-T2": false,
@@ -281,7 +281,7 @@
         "R03-T4": false,
         "R03-T5": false
       },
-      "version": "678ecce0c4b493ffd70c4910d1fea46c5b1303a204eb4028d405bb3c849bf0ce",
+      "version": "01d727ec44902db8e4e34ae26cab364e1930aa0bdfef6e1987b93e386beca89b",
       "sprint": "S2",
       "milestoneNumber": null,
       "tasks": {
@@ -369,13 +369,13 @@
       "status": "Blocked",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-11-27T08:43:42Z",
+      "updatedAt": "2026-12-04T05:25:11Z",
       "taskStatus": {
         "ENG3-T1": false,
         "ENG3-T2": false,
         "ENG3-T3": false
       },
-      "version": "26d956bc56d0afe7274a5d52b981175745d2aedd82c7d291cbbe5910205bf495",
+      "version": "1e513c81972d42b2e050b1a2491ab102066487fd962c0a4ca5de4f440dabe549",
       "sprint": "S2",
       "milestoneNumber": null,
       "tasks": {
@@ -406,7 +406,7 @@
       "status": "Ready",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-11-27T08:43:40Z",
+      "updatedAt": "2026-12-04T05:25:09Z",
       "taskStatus": {
         "R04-T1": false,
         "R04-T2": false,
@@ -414,7 +414,7 @@
         "R04-T4": false,
         "R04-T5": false
       },
-      "version": "c3f7652b6efb336c3566d88fd7bfe7e28fd786b24f1a25caed611a49d3f9228f",
+      "version": "301c341c196ebd301876dea4330b4ff0423eb6b5f811fd5430ad16fed5ffda02",
       "sprint": "S3",
       "milestoneNumber": null,
       "tasks": {
@@ -457,13 +457,13 @@
       "status": "Review",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-11-27T08:43:38Z",
+      "updatedAt": "2026-12-04T05:25:07Z",
       "taskStatus": {
         "ENG5-T1": false,
         "ENG5-T2": false,
         "ENG5-T3": false
       },
-      "version": "84f5495dac87f39822c82aa9e8a6a8f9703374a0ac4174559f81f2c5ab7ab839",
+      "version": "e1630d3f50ce0f9ead126be468070d4dfdc986cc94521ce5fb3cab1acc49516a",
       "sprint": "S3",
       "milestoneNumber": null,
       "tasks": {
@@ -494,13 +494,13 @@
       "status": "In progress",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-11-27T08:43:35Z",
+      "updatedAt": "2026-12-04T05:25:06Z",
       "taskStatus": {
         "ENG9-T1": false,
         "ENG9-T2": false,
         "ENG9-T3": false
       },
-      "version": "4015c8df81172b448ea526b924a9e3aa6ef3c946302226b2db49df911ceaf2a4",
+      "version": "dfb1aaed1189c93d6a59ed25b43830e2ab62828546a7fa4dafa621e1afc9adef",
       "sprint": "S3",
       "milestoneNumber": null,
       "tasks": {
@@ -531,13 +531,13 @@
       "status": "Review",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-11-27T08:43:33Z",
+      "updatedAt": "2026-12-04T05:25:04Z",
       "taskStatus": {
         "ENG6-T1": false,
         "ENG6-T2": false,
         "ENG6-T3": false
       },
-      "version": "ed61e2e1fce656924c44778579534e1882751e2762e2cc131d1e673e8799bcf2",
+      "version": "e3c09dfaa7cd251f5dadf768706e0d9b8f4ba55751919223dd85dda858be255f",
       "sprint": "S4",
       "milestoneNumber": null,
       "tasks": {
