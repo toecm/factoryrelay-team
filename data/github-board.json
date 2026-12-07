@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-07T14:45:55.463Z",
+  "syncedAt": "2026-12-07T14:48:05.708Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -529,33 +529,41 @@
       "number": 12,
       "url": "https://github.com/toecm/factoryrelay/issues/12",
       "status": "Review",
-      "assignees": [],
-      "reviewer": null,
-      "updatedAt": "2026-12-07T05:22:49Z",
+      "assignees": [
+        "toecm"
+      ],
+      "reviewer": "Engrsamim7",
+      "updatedAt": "2026-12-07T14:47:58Z",
       "taskStatus": {
         "ENG6-T1": false,
         "ENG6-T2": false,
         "ENG6-T3": false
       },
-      "version": "25b83e55228214994a5ec99bc5512978d56a6f70967d8f6b8ed02d2beaff786c",
+      "version": "074ed5c230f0a06c9891c89d84acb1a0ffc009a859ed21b6644ae7fd25e6abb3",
       "sprint": "S4",
-      "milestoneNumber": null,
+      "milestoneNumber": 3,
       "tasks": {
         "ENG6-T1": {
           "status": "Review",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S4",
           "reviewer": null
         },
         "ENG6-T2": {
           "status": "Review",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S4",
           "reviewer": null
         },
         "ENG6-T3": {
           "status": "Review",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S4",
           "reviewer": null
         }
@@ -1007,6 +1015,16 @@
       "endDate": null,
       "number": 2,
       "version": "c0d25e1ff830b772b0aa529145133c28e2701bd50beb1c1009b5ecb99921baee",
+      "state": "open"
+    },
+    {
+      "id": "S4",
+      "startDate": null,
+      "goal": "Complete development-only pilot work and review frozen sender profiles.",
+      "title": "Development pilot and profile freeze",
+      "endDate": null,
+      "number": 3,
+      "version": "7aee2b66f44a486da9790faf1f77e6fdee3756e55a5efab1ec316f1dc328514b",
       "state": "open"
     }
   ]
