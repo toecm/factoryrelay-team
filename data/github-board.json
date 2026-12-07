@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-07T15:02:16.970Z",
+  "syncedAt": "2026-12-07T15:03:42.890Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -671,10 +671,10 @@
       "id": "R06",
       "number": 15,
       "url": "https://github.com/toecm/factoryrelay/issues/15",
-      "status": "Ready",
+      "status": "Review",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-12-07T05:22:45Z",
+      "updatedAt": "2026-12-07T15:03:38Z",
       "taskStatus": {
         "R06-T1": false,
         "R06-T2": false,
@@ -682,7 +682,7 @@
         "R06-T4": false,
         "R06-T5": false
       },
-      "version": "9fbe845286d9dfeb95baf503d03d7ecb58da44b1d65b334fb888b5e7cb72b9e4",
+      "version": "3b8985bfe6827fd08dfad9b41b2a83382a89f9663cdf6b44c80a4bec8229826a",
       "sprint": "S5",
       "milestoneNumber": null,
       "tasks": {
@@ -722,10 +722,10 @@
       "id": "R08",
       "number": 16,
       "url": "https://github.com/toecm/factoryrelay/issues/16",
-      "status": "Ready",
+      "status": "Review",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-12-07T05:22:43Z",
+      "updatedAt": "2026-12-07T15:03:28Z",
       "taskStatus": {
         "R08-T1": false,
         "R08-T2": false,
@@ -733,7 +733,7 @@
         "R08-T4": false,
         "R08-T5": false
       },
-      "version": "a4b147ea80cff4235c518da850f64e4e1dcb7762c95dcafa2755565de55f180c",
+      "version": "7a4795c2a54845414a0c27aa7c8b1e34d45c07f9073dfb42577181ea6a076995",
       "sprint": "S5",
       "milestoneNumber": null,
       "tasks": {
