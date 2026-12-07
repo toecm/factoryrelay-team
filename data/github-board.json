@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-07T15:08:16.698Z",
+  "syncedAt": "2026-12-07T15:08:51.761Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -869,33 +869,41 @@
       "number": 18,
       "url": "https://github.com/toecm/factoryrelay/issues/18",
       "status": "In progress",
-      "assignees": [],
+      "assignees": [
+        "toecm"
+      ],
       "reviewer": null,
-      "updatedAt": "2026-12-07T15:06:31Z",
+      "updatedAt": "2026-12-07T15:08:39Z",
       "taskStatus": {
         "ENG10-T1": false,
         "ENG10-T2": false,
         "ENG10-T3": false
       },
-      "version": "23c3f3b2d4008d666c2633162c4cb7d0c75c6c4b8ffb4ea42b81a674c2ed1ae8",
+      "version": "f1e60fb0cc36339050f7f4dae32ac32c20f7b1f35465a9adf65dee99143646e9",
       "sprint": "S6",
       "milestoneNumber": 6,
       "tasks": {
         "ENG10-T1": {
           "status": "Ready",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S6",
           "reviewer": null
         },
         "ENG10-T2": {
           "status": "Backlog",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S6",
           "reviewer": null
         },
         "ENG10-T3": {
           "status": "Backlog",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S6",
           "reviewer": null
         }
