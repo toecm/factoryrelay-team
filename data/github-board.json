@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-07T15:05:45.672Z",
+  "syncedAt": "2026-12-07T15:06:48.025Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -844,18 +844,18 @@
       "id": "ENG10",
       "number": 18,
       "url": "https://github.com/toecm/factoryrelay/issues/18",
-      "status": "Review",
+      "status": "In progress",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-12-07T15:00:23Z",
+      "updatedAt": "2026-12-07T15:06:31Z",
       "taskStatus": {
         "ENG10-T1": false,
         "ENG10-T2": false,
         "ENG10-T3": false
       },
-      "version": "fb7cfad2a52464f8fe9539d6b592a6fa30957deb1059740a2b4aa2bc87610b10",
+      "version": "23c3f3b2d4008d666c2633162c4cb7d0c75c6c4b8ffb4ea42b81a674c2ed1ae8",
       "sprint": "S6",
-      "milestoneNumber": null,
+      "milestoneNumber": 6,
       "tasks": {
         "ENG10-T1": {
           "status": "Ready",
@@ -1089,6 +1089,16 @@
       "endDate": null,
       "number": 5,
       "version": "9e38cc66a7c7e7ed78208cf6b59c1ca4194a21a31c6257c9f57eaea3adf4459b",
+      "state": "open"
+    },
+    {
+      "id": "S6",
+      "startDate": null,
+      "goal": "Analyse individual outcomes and deliver the actual offline/device demonstration and qualified report.",
+      "title": "Analysis and course delivery",
+      "endDate": null,
+      "number": 6,
+      "version": "bbd1f20764cf78ef06bed429e519e7c9ef4bb3d80c80de5f0e470685523a0428",
       "state": "open"
     }
   ]
