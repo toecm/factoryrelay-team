@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-07T15:06:48.025Z",
+  "syncedAt": "2026-12-07T15:07:33.439Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -278,10 +278,12 @@
       "id": "R03",
       "number": 6,
       "url": "https://github.com/toecm/factoryrelay/issues/6",
-      "status": "Ready",
-      "assignees": [],
+      "status": "In progress",
+      "assignees": [
+        "toecm"
+      ],
       "reviewer": null,
-      "updatedAt": "2026-12-07T05:22:58Z",
+      "updatedAt": "2026-12-07T15:07:22Z",
       "taskStatus": {
         "R03-T1": false,
         "R03-T2": false,
@@ -289,37 +291,47 @@
         "R03-T4": false,
         "R03-T5": false
       },
-      "version": "ee21c93b9d2ef41d829adbd0ae7adfbe0e32e06d4b35d88d3328312a5bf88ecd",
+      "version": "8caffd717a878396884b8aae2d64aa1d77ff30ff91b4f717b703f350587f685f",
       "sprint": "S2",
-      "milestoneNumber": null,
+      "milestoneNumber": 2,
       "tasks": {
         "R03-T1": {
           "status": "Ready",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S2",
           "reviewer": null
         },
         "R03-T2": {
           "status": "Ready",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S2",
           "reviewer": null
         },
         "R03-T3": {
           "status": "Ready",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S2",
           "reviewer": null
         },
         "R03-T4": {
           "status": "Ready",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S2",
           "reviewer": null
         },
         "R03-T5": {
           "status": "Backlog",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S2",
           "reviewer": null
         }
@@ -1058,7 +1070,7 @@
       "title": "Review scenarios, protocol and the short pilot",
       "endDate": null,
       "number": 2,
-      "version": "da3630d5080493433bca2df71628ab6320b499ab46f0e4945cecd26481ac07c7",
+      "version": "0d7908b00964ae4a2e54499133aafe47a1a02f3cd6959927dc0e7dd3b17a9728",
       "state": "open"
     },
     {
