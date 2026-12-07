@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "title": "Factory Relay help and frequently asked questions",
   "items": [
     {
@@ -112,8 +112,8 @@
       "id": "counts",
       "category": "Playing and reviewing",
       "question": "How many evaluations should each researcher complete?",
-      "answer": "With all three members joined, each has six sender cases and twelve incoming handovers. Each incoming handover needs an original-only response, one A/B rubric and a final response. The team plans 36 A/B reviews, not 36 participants. Use the signed-in Team progress panel for actual saved counts; waiting and completed A/B ratings are distinct from final responses.",
-      "link": ""
+      "answer": "With all three members joined, each has six sender cases and twelve incoming handovers. Each incoming handover needs an original-only response, one A/B rubric and a final response. The team plans 36 A/B reviews, not 36 participants. Use the signed-in Team progress panel for actual saved counts; waiting and completed A/B ratings are distinct from final responses. If progress is unavailable, an older setup may lack explicit server-role read access. The owner can run workshop-v4-progress-access.sql once in the existing Supabase SQL Editor; it changes no contributions or public/researcher permissions.",
+      "link": "https://github.com/toecm/factoryrelay/blob/main/supabase/workshop-v4-progress-access.sql"
     },
     {
       "id": "ai-rewrite",
