@@ -1,0 +1,8 @@
+﻿Measure,Qwen3-0.6B,Google Gemini 3.5 Flash-Lite,Denominator_or_note
+Selected usable outputs,PENDING,PENDING,Selected attempts / eligible source cases.
+Win / loss / tie / both-unacceptable votes,PENDING,PENDING,Both-reviewer-closed cases and availability stratum.
+Critical-error flags,PENDING,PENDING,Assessable output/reviewer panels; not unique errors.
+Four rubric score distributions,PENDING,PENDING,Valid 0/1/2 panels per criterion.
+Generation median and range (s),PENDING,PENDING,Unique selected attempts; per-device/cache strata.
+Load/download median and range (s),PENDING,PENDING,Unique attempts with recorded loading; cold/warm separated.
+Attempt failures and retries,PENDING,PENDING,"All attempts, with failure stage and case count."

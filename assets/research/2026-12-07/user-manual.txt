@@ -1,0 +1,28 @@
+Factory Relay User Manual - Hybrid v4
+
+What this version does
+Describe an illustrated fictional smart-factory incident in your own English. Local Qwen and online Google Gemini interpret the same original/context. Preserve original, intended meaning, initial AI and separate confirmations. This is a communication study, not live machine control.
+
+Install, sign in and continue
+Open https://factoryrelay.vercel.app/ in a supported browser or install its PWA. Use the same Google/email account, existing team and private sync passphrase on each device. Sign-in does not provide Gemini API access; the owner configures it separately. Saved on this device means local storage; synchronization succeeded means uploaded. Another device retrieves only the last successful checkpoint. Remember unlock keys only on trusted browsers.
+
+Describe your assigned case
+Choose one of your six cases, read the equipment guide and observations, and describe naturally without a prepared paragraph. Save your original unchanged. Report if you already know this case; v4 reuses earlier v3 material. Researchers can participate asynchronously.
+
+Record intended meaning before AI
+Save what you meant before generating either output. The models do not receive this intended answer or correction memory. Explicit Google consent permits sending the original and minimal context. Use only fictional non-confidential material: free-tier content may be used for Google product improvement.
+
+Generate and confirm
+Only local Qwen downloads, about 627 MB plus runtime. Prepare it if needed, keep the app open and generate the initial pair. Gemini requires internet and quota; there is no browser Gemini download. Lock both initial outputs before confirming or correcting each independently. Initial outputs remain unchanged. Local and cloud execution and latency are different.
+
+Review incoming handovers
+First read an original and lock your unaided understanding. Then rate anonymous A/B outputs: meaning preserved, useful explanation, unsupported additions and clarification quality. Choose A, B, tie or both unacceptable with a reason. Each of the other two researchers reviews independently. After your review is locked and both sender confirmations exist, read them and record final understanding. Work on another case while waiting.
+
+Offline work, devices and failures
+Offline drafts and supported Qwen activity remain local; Google and shared delivery wait for internet. Model files stay per browser and do not sync. Before a pair locks, switching devices can require new local Qwen generation; an existing valid cloud receipt can be reused. Do not clear storage or delete your team to recover a download. Keep failures; unavailable output is not a measured meaning error. Owner setup, quota and connection messages need their own fixes.
+
+Old contributions and help
+Earlier two-local-model contributions remain at https://factoryrelay.vercel.app/?localPairArchive=1 . They are not automatically converted into v4. Local-only records still require the original device or a private backup. Do not pool protocol results. Open How to Play in the game or Current status on the team site for both updated narrated videos, captions and transcripts. API keys and passphrases must never be shared.
+
+Current acceptance status
+Owner SQL migration and Vercel deployment were confirmed on 7 December 2026; config reports configured:true. An actual Google response, three-account delivery and physical-device acceptance remain to be tested. No participant effectiveness results are available in this guide.

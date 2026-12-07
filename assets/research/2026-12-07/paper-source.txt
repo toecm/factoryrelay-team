@@ -1,0 +1,401 @@
+1. Title, authors and affiliation
+=================================
+
+Factory Relay: A Local-First Framework for Evaluating AI Interpretation of Individual English in Smart-Factory Shift Handovers
+
+Factory Relay PBL Research Team
+Kumoh National Institute of Technology (KIT), Gumi, Republic of Korea
+
+Author names, author order, department, corresponding author and supervisor details: [TEAM TO CONFIRM]. No individual authorship order is inferred from account names. Draft date: 7 December 2026. Implementation snapshot: Git commit 0cbc457; protocol hybrid-handover/v4; scenario pack factory-hybrid-18-v4.
+
+Abstract
+========
+
+Smart-factory handovers require people to distinguish equipment status, data freshness, unfinished checks and operational authorization. Shared English does not guarantee shared interpretation, and fluent AI rewriting can obscure rather than resolve an uncertain meaning. This paper presents Factory Relay, a local-first progressive web application and exploratory evaluation protocol for individual English handover messages. Eighteen illustrated case briefs are allocated across three co-researchers. Each sender writes naturally and records intended meaning before local Qwen and online Gemini generate interpretations under matched logical input, with explicitly different execution controls. Model order and anonymous A/B mapping are randomized; both initial outputs are locked before separate sender confirmations. Each of the other two researchers first records unaided understanding, then independently rates anonymous outputs, and finally responds after sender correction. An authenticated event service enforces staged disclosure and derives descriptive preferences, error flags and latency summaries. The contribution is an auditable integration of meaning provenance, local/cloud execution provenance and asynchronous review, rather than a new foundation model. Implementation tests are available, but participant effectiveness results remain pending. The planned pilot cannot establish population-level dialect performance, financial savings or a causal model-specific comprehension benefit.
+
+Keywords: smart manufacturing; shift handover; individual language variation; local language models; human evaluation; progressive web application; asynchronous collaboration.
+
+2. Contents
+===========
+
+3. Background and validity
+4. Problem statement
+6. Purpose and contribution
+7. Proposed method and system architecture
+8. Factory Relay technical model and proposed novelty
+9. Numerical results and planned reporting
+10. Analysis and limitations
+11. Conclusion and future work
+12. Appendix and references
+
+Numbering follows the requested presentation outline; item 5 was not supplied. This is a systems-and-methods draft for later empirical completion, not a completed effectiveness paper.
+
+3. Background (Validity)
+========================
+
+3.1. Why this is a smart-factory problem
+========================================
+
+Cyber-physical manufacturing integrates physical processes with computational information [1]. A handover therefore concerns both what equipment has done and what incoming personnel may reasonably infer from its records. Factory Relay uses fictional robotic assembly, thermal processing, automated transport, connected utilities, traceable assembly and condition-monitored packaging. These link communication to manufacturing state without requiring a live machine connection. A closed gate, green indicator or alarm-free display can be operationally important while still being insufficient evidence of readiness.
+
+Shift handover is an established industrial human-factors topic. Lardner describes a refinery intervention grounded in structured communication and industrial experience [2]. Its process-industry setting supports the relevance of handover, not a finding about our software. Manufacturing text-design research also shows negotiation between standardized instructions and situated spoken language [3]. This motivates retaining operators’ own wording and examining its interpretation rather than automatically treating standardized prose as the correct answer.
+
+3.2. Shared language still requires shared understanding
+========================================================
+
+Grounding theory treats understanding as coordinated work between interlocutors [4]. Email experiments demonstrate that senders can overestimate how successfully they convey tone [5]. Neither source is a controlled smart-factory study of identical dialect users; together they motivate measuring recipient understanding instead of assuming success from grammatical fluency. Individuals can use different references, ellipsis and assumptions even when both communicate in English. The present unit of study is the individual and message, not a nationality or assigned dialect group.
+
+Cross-dialectal NLP research supplies a related robustness concern: Multi-VALUE evaluates systematic English variation [6]. It does not establish the error rate of our selected models or the linguistic identity of our three researchers. Accordingly, Factory Relay does not require dialect identification and does not claim a representative dialect benchmark. Typed English is the primary evaluation input; speech recognition and multilingual translation require separate future protocols.
+
+3.3. Why plausible interpretation is not enough
+===============================================
+
+Error-based human evaluation and comparative judgment provide relevant methodological precedents [7,8]. Their machine-translation settings differ from same-language industrial interpretation. We adapt the idea of explicit criteria and side-by-side comparison; we do not reproduce a validated MQM study. A near-copy can be adequate when a source is already clear. Conversely, an explanation can sound helpful while adding an approval, changing a time or removing uncertainty. The evaluation must distinguish faithful restraint, useful explanation and unsupported inference.
+
+3.4. Industrial cost: a bounded claim
+=====================================
+
+A misunderstood handover can plausibly cause repeated checks, delayed work, wrong-version processing or premature action. These are operational cost pathways, not quantified losses from Factory Relay. The industrial sources establish relevance to coordination and safety; this draft does not attach a universal currency estimate or infer that every manufacturing error is caused by communication [2,3]. Demonstrating avoided scrap, downtime or incidents would require a separately instrumented industrial deployment.
+
+Table 1. Literature positioning and evidence boundaries.
+
+Work | Relevant contribution | Boundary for Factory Relay
+
+Lee et al. [1] | Cyber-physical manufacturing architecture | Does not evaluate human handover interpretation.
+
+Lardner [2] | Structured industrial shift communication | Refinery evidence; no Factory Relay effectiveness result.
+
+Carlsson & Svensson Harari [3] | Situated manufacturing text design | Does not establish a numerical error rate for our models.
+
+Clark & Brennan [4]; Kruger et al. [5] | Grounding and sender–receiver perspective | General communication evidence, not identical-dialect factory trials.
+
+Ziems et al. [6] | English-variation robustness resources | Group-level benchmark motivation; current study is individual-focused.
+
+Freitag et al. [7]; Song et al. [8] | Error-aware and comparative human evaluation | Our short rubric is an adaptation, not validated MQM or SAER.
+
+Qwen3 [9]; Gemini [10] | Local open model and hosted provider model | Published benchmarks do not predict our local operational-message results.
+
+4. Problem Statement (Exactly What?)
+====================================
+
+The immediate problem is not converting English into another language. It is identifying when a local model preserves, clarifies or distorts an individual’s intended operational meaning, and allowing recipients to inspect that distinction before relying on a polished interpretation. The system must preserve original wording, initial AI output and sender confirmation as separate evidence. Asynchronous participation and device changes must not silently replace records or reveal later-stage information prematurely.
+
+For message x in permitted context c, a sender records intended meaning y before generation. Two fixed models produce interpretations z1 and z2 from x and c only. Reviewers assess z1 and z2 against the original and y after first recording their unaided understanding. The central question is whether either output offers useful explanation without introducing a critical change. A separate question concerns whether that benefit, if observed, warrants greater local resource cost.
+
+Table 2. Research questions and planned evidence.
+
+Question | Evidence | Interpretation limit
+
+RQ1: Which model better preserves intended operational meaning? | Anonymous ratings, preferences, critical-error flags and reasons. | Descriptive repeated observations from three co-researchers.
+
+RQ2: Does either model add useful clarification rather than cosmetic rewriting? | Usefulness and clarification scores; qualitative examples. | No automatic reward for longer or more different output.
+
+RQ3: Is additional resource cost accompanied by useful quality? | Paired quality results, load/generation time, failure rate and device metadata. | Model family/training differ; not a causal parameter-count study.
+
+RQ4: How does recorded understanding change after AI and human confirmation? | Unaided baseline, A/B review, final understanding. | Current AI stage collects a rubric, not a second free-text comprehension response; no independent three-arm ablation.
+
+6. Purpose & Contribution (Insights)
+====================================
+
+The purpose is to make interpretation quality inspectable in a small, reproducible smart-factory handover study. Factory Relay contributes (C1) an implemented scenario-based PWA linking language to industrial state; (C2) a traceable protocol that records intent before AI, freezes both initial outputs and separates human corrections; and (C3) an asynchronous, authenticated review and aggregation mechanism that can operate around interrupted participation and cross-device continuation. The empirical contribution—evidence about quality, failure modes and resource trade-offs—remains to be produced.
+
+The proposed insight is that fluent rewriting and meaningful communication assistance are different outcomes. The application makes faithful near-copying, clarification of a genuine gap and invented operational authority separately observable. These are candidate systems and methodological contributions, not claims of being the first implementation, patentability or a newly trained model. Novelty must be reassessed against broader prior art and actual evaluation results.
+
+7. Overview of the Proposed Method
+==================================
+
+7.1. Study design and materials
+===============================
+
+Three co-researchers each receive six case briefs, one from each equipment family. Across the team there are eighteen distinct incidents. Briefs contain observations and an equipment illustration, not a polished handover paragraph. A researcher writes the message in their own manner. Fixed slots keep assignments stable when members join later; all three need not be online together. Authored scenario conditions support task-specific coding but are not evidence of real industrial incidents.
+
+The planned complete dataset contains 18 originals, 18 pre-AI intent records, 36 selected model outputs or explicit failures, 36 sender confirmations, 36 pairwise review records, 72 output-level rubric panels, 36 unaided receiver responses and 36 final responses. Each researcher authors six messages and reviews twelve incoming messages. Retries add attempt records, not additional independent messages or participants. This is a feasible formative workload rather than a statistically justified sample-size minimum.
+
+Table 3. Scenario families and communication distinctions.
+
+Family | Cases | Target distinction
+
+Robotic assembly | 3 | Tool identity, installed hardware, signed checks and readiness.
+
+Thermal processing | 3 | Current values, stability duration, stale displays and release.
+
+Automated material transport | 3 | Pallet identity, path clearance, approval and completed movement.
+
+Connected utilities | 3 | Telemetry freshness, displayed pressure and verified current state.
+
+Traceable assembly | 3 | Tool/program identity, recorded checks and completion status.
+
+Condition-monitored packaging | 3 | Sensor/lot evidence, unresolved conditions and release status.
+
+7.2. Sender methodology
+=======================
+
+The sender views observations and locks a natural original, then saves intended meaning before AI. Explicit consent permits Google to receive only the source message and minimal case context. Both models use the same logical prompt without intended meaning or correction memory. The system freezes settings and random A/B mapping. Scheduling order is randomized, but offline cloud work can wait while local Qwen completes; actual order and timestamps are retained. Both initial outputs lock before either separate sender confirmation. No automatic provider substitution is permitted.
+
+Figure 1. Sender workflow. Intended meaning is a human evaluation reference, not model input. [assets/sender.png]
+
+7.3. Online event-service methodology
+=====================================
+
+Supabase authenticates account and team membership, stores immutable shared events and applies per-reviewer access rules. The original is available first. A reviewer’s baseline response unlocks the anonymous pair and intended-meaning reference. Their locked rubric, together with both saved sender confirmations, unlocks corrections. One reviewer’s completion does not unlock stages for the other. Aggregate model identities and results are released only after both other reviewers have rated that case. Server validation constrains submitted protocol metadata; client-side inference is not cryptographically attested.
+
+Figure 2. Authenticated service workflow and separate private-checkpoint channel. [assets/server.png]
+
+7.4. Reviewer methodology
+=========================
+
+Each recipient first records what they understand from the original alone. They then view anonymous outputs A and B, consult the sender’s pre-AI intent if needed and score both outputs independently. They select A better, B better, tie or both unacceptable and provide a reason. After that rating is locked and both sender confirmations exist, they see the corrected meanings and record final understanding. Ratings must be completed before discussion with the other reviewer to reduce social influence. Sender identity may be apparent from writing; only model identity is intentionally blinded.
+
+Figure 3. Independent receiver workflow. The intermediate AI stage records comparative judgment. [assets/reviewer.png]
+
+7.5. Connections among the three components
+===========================================
+
+The sender device runs Qwen locally. A server-only Vercel API verifies the Supabase session, team and source ownership, then retrieves the frozen prompt from protected records and calls Google. No intended meaning or correction is sent. Supabase stores immutable events and applies independent reviewer gates. Offline drafts and supported local generation remain available, but Gemini and shared delivery require internet. Encrypted private checkpoints are a separate channel, not disconnected peer-to-peer exchange.
+
+Figure 4. Three-part architecture. Local inference, shared team records and encrypted private continuity are distinct channels. [assets/architecture.png]
+
+8. Details of the Factory Relay Model (Cores, Novelty)
+======================================================
+
+8.1. A system model, not a newly trained language model
+=======================================================
+
+Factory Relay orchestrates pretrained Qwen3 [9,11] and Google Gemini 3.5 Flash-Lite [10,12]. Qwen uses a pinned ONNX deployment; Gemini uses stable API alias gemini-3.5-flash-lite and records the returned modelVersion per attempt. A stable alias is not a downloadable weight hash. The service blocks subsequent returned-version drift within a team. The contribution is application/protocol provenance, not a new model, weight training or demonstrated learned personalization. SmolLM2 remains in the earlier v3 archive, not current generation.
+
+Table 4. Frozen model and inference configuration.
+
+Item | Qwen3-0.6B | Google Gemini 3.5 Flash-Lite
+
+Execution | Local browser CPU/WASM | Online Google API via Vercel
+
+Artifact / alias | Qwen ONNX revision 79346d370dfae34801d26993fda9ae2372900fd0 | gemini-3.5-flash-lite; actual returned version recorded
+
+Device weights | 626,820,231 bytes (~627 MB) | No browser weight download
+
+Input | Same original + minimal context; no intent/memory | Same logical original + context; no intent/memory
+
+Decoding | q8; 1 thread; input cap 2,048; greedy | Provider-managed sampling; JSON; MINIMAL thinking
+
+Output ceiling | 256 tokens | 256 tokens
+
+Timing | Local load + generation; cache/device | Client round-trip + backend call wall time; cacheHit
+
+Logical message, minimal context, exclusion of intended meaning/memory and a 256-token output ceiling are shared. Hardware, tokenization, decoding and network conditions are not equal. Qwen uses q8 CPU/WASM, one thread, a 2,048-token input cap and greedy decoding. Gemini uses provider-managed sampling, JSON response mode and MINIMAL thinking. Record prompt/settings, actual provider version, local device/cache conditions, cloud round-trip and backend call wall time. Neither parameter-count effects nor equal-compute model superiority can be inferred.
+
+8.2. Immutable provenance and stage control
+===========================================
+
+The event schema links original, intent, attempt, pair, correction, baseline, rating and final records through a source identifier, case, actor, team and protocol version. Attempts preserve raw output, normalized output or explicit failure, model revision, device metadata and timing. Corrections are append-only records for A and B. Idempotent synchronization prevents repeated network delivery from becoming duplicate votes. The selected pair references recorded attempts rather than an overwritten latest text field.
+
+If a sender changes devices before locking a pair, selected local Qwen output must be generated on the current device; a valid recorded Gemini response may be reused with cacheHit provenance. Earlier attempts remain recorded. A locked pair is not regenerated. Only Qwen weights download per browser and are not part of private checkpoints. Cloud reservations cap new calls at three per source and sixty per UTC day across enabled teams. Setup, offline and quota waiting are explicit, with no fabricated interpretation or silent paid/provider fallback.
+
+8.3. Rubric, missingness and automatic summaries
+================================================
+
+Table 5. Implemented human-rating rubric.
+
+Criterion | Operational question | Coding
+
+Meaning preserved | Are IDs, times, negation, conditions and uncertainty maintained? | 0 poor/serious; 1 partial/mixed; 2 meets criterion.
+
+Useful explanation | Is a relationship/reference clearer where needed? | Same 0–2 scale; do not reward verbosity.
+
+No unsupported additions | Are invented facts, intentions, approvals or instructions absent? | Same 0–2 scale; record critical meaning errors separately.
+
+Clarification quality | Is a question relevant and still unanswered? | Same 0–2 scale; calibrate cases where no question is needed.
+
+Overall preference | Which output is more useful and faithful? | A / B / tie / both unacceptable, with reason.
+
+Available outputs receive four ordinal scores, a critical-error flag and selected error categories. Serious problems require a category. Categories cover identifiers, time/quantity, negation, condition/sequence, uncertainty, unsupported facts, invented approval, invented intent, unnecessary questions, missing questions and other errors. These are reviewer-selected flags, not automatically detected truth or counts of unique spans. Missing/unusable output receives null quality scores and no invented semantic error; it cannot win or tie. A usable output may be preferred to a failed one, so report such availability-driven preferences separately from quality comparisons where both outputs are usable.
+
+For model m, let Wm, Lm, Tm and Um denote win, loss, tie and both-unacceptable votes among included reviews. Report all four counts with their denominators. A descriptive half-tie preference index may be calculated after export as (Wm + 0.5Tm)/(Wm + Lm + Tm), excluding Um and declaring availability handling. It is not a significance test and is not the portal’s automatic summary. Report failure counts for all attempts separately from selected-pair quality. Generation timing is counted once per selected model attempt per case, not once per reviewer.
+
+8.4. Privacy and hybrid operation
+=================================
+
+Drafts and queued events stay locally until synchronization. Optional encrypted account checkpoints permit cross-device continuation after successful upload. Team rows are membership protected but not end-to-end encrypted. With explicit consent, Google receives the original and minimal context; private intent, corrections and memory are excluded. Free-tier content may be used for product improvement [12]; use fictional, non-confidential scenarios. Neither public datasets nor participant publication are automatic. Offline local work is distinct from online team delivery and cloud inference.
+
+The additive workshop-v4-hybrid.sql migration preserves older study records in separate tables. On 7 December the owner supplied a successful SQL execution screenshot; the deployed config endpoint reported configured:true for gemini-3.5-flash-lite. These establish migration execution and environment-variable presence, not a valid live Google response. Automated Google responses were mocked; actual three-account generation/review and physical-device acceptance remain pending. Existing sign-in, teams and passphrases are retained. No PLC, SCADA or real equipment is controlled.
+
+8.5. Proposed novelty and its test
+==================================
+
+Local inference, cloud inference, human correction and pairwise evaluation have precedents. The candidate contribution is their integration into an intent-first, asynchronous industrial-message protocol with source-bound cloud receipts, immutable initial outputs, independent review gates and explicit missingness. A defensible paper must show useful observed trade-offs beyond fluency. This is not an exhaustive prior-art search or evidence of first-of-kind invention, successful personalization or reduced factory losses.
+
+9. Numerical Results (Trends & Reasons)
+=======================================
+
+9.1. Evidence available at this draft
+=====================================
+
+No participant dataset was imported, scored or analyzed for this document. All empirical outcome fields below remain pending, including whether any model is preferred. Earlier screenshots and browser-test outputs are engineering fixtures and cannot be substituted for researcher evaluations. The following numbers describe design capacity or recorded software verification only.
+
+Table 6. Verified implementation and planned workload.
+
+Item | Value | Evidence class
+
+Application/database tests | 182 passed; 0 failed | Recorded local test run for commit 0cbc457.
+
+Portal automated tests | 138 passed; 0 failed | Recorded local portal test run; not usability evidence.
+
+Illustrated case briefs | 18 across 6 families | Implemented materials; not completed participant messages.
+
+Planned researchers / originals | 3 / 18 | Design target, not enrollment/completion result.
+
+Planned selected outputs | 36 or explicit failures | 2 models × 18 source messages.
+
+Planned A/B review records | 36 | 2 independent reviewers × 18 messages.
+
+Planned output-rating panels | 72 | 2 outputs × 36 pairwise reviews.
+
+Actual complete v4 empirical dataset | Not analyzed / pending | No completion count inferred from planned totals.
+
+Earlier local-Qwen smoke timing and SmolLM2 phone download failures are historical engineering observations, not v4 comparison results. The model/deployment change was motivated by reported phone loading failures, not measured superiority of Gemini. No participant export or live Gemini response was analyzed for this revision.
+
+9.2. Tables to complete after evaluation
+========================================
+
+Table 7. Primary comparative results — replace pending cells only after validated export.
+
+Measure | Qwen3-0.6B | Google Gemini 3.5 Flash-Lite | Required denominator
+
+Selected usable outputs | PENDING | PENDING | Selected attempts / eligible source cases.
+
+Win / loss / tie / both-unacceptable votes | PENDING | PENDING | Both-reviewer-closed cases and availability stratum.
+
+Critical-error flags | PENDING | PENDING | Assessable output/reviewer panels; not unique errors.
+
+Four rubric score distributions | PENDING | PENDING | Valid 0/1/2 panels per criterion.
+
+Generation median and range (s) | PENDING | PENDING | Unique selected attempts; per-device/cache strata.
+
+Load/download median and range (s) | PENDING | PENDING | Unique attempts with recorded loading; cold/warm separated.
+
+Attempt failures and retries | PENDING | PENDING | All attempts, with failure stage and case count.
+
+Table 8. Understanding, agreement and qualitative results — analysis pending.
+
+Outcome | Planned reporting | Current status
+
+Baseline/final operational meaning | Code IDs, status, uncertainty and prerequisites using reviewed case-specific keys. | Coding key and independent adjudication must be agreed before analysis.
+
+Between-reviewer agreement | Raw agreement on preference and critical-error flags; show disagreements. | PENDING; limited shared cases and changing reviewer pairs.
+
+Error patterns | Case-linked flags plus de-identified illustrative excerpts. | PENDING; do not infer dialect causes.
+
+Utility/resource trade-off | Joint display of quality, critical flags, failures and time. | PENDING; no single universal optimum assumed.
+
+Potential explanations must follow observed patterns. For example, similar quality with higher latency would favor the smaller model for this task; better clarification with critical additions would indicate a safety–usefulness trade-off; faithful near-copies would suggest limited need for rewriting in those originals. These are conditional interpretations, not measured trends. Do not generate illustrative numerical bars and label them as findings.
+
+10. Analysis: Importance and Limits
+===================================
+
+10.1. Why the contribution could matter
+=======================================
+
+Factory Relay creates a trace from source wording to model output, sender confirmation and recipient judgment. That trace can reveal whether a model actually resolves an operational relationship or merely smooths grammar. For industrial design, preserving an unresolved state can be more useful than producing a confident completion instruction. For edge deployment, quality must be considered alongside download burden, waiting time and failures. The resulting evidence could guide a proportionate assistance interface rather than automatic substitution of the original.
+
+10.2. Limits to inference
+=========================
+
+First, three co-researchers are a convenience sample and system builders, with familiarity and expectancy effects. Repeated reviews are not independent participants, and fixed sender/case assignments confound individual and incident. Eighteen cases cannot establish a population-level effect, dialect fairness or representative factory performance. Equipment illustrations reduce unfamiliarity but do not replace operational expertise. A domain specialist should review case validity and critical-error definitions.
+
+Second, reviewers encounter the original, both AI outputs, an intent reference and later human corrections in a fixed progression. Randomized model order and A/B identity do not randomize assistance conditions. The intermediate AI stage is a rating, not a separately captured free-text comprehension response. Consequently the current design is not a clean without-AI/with-AI/corrected-AI causal ablation. Any baseline-to-final change includes repetition, reference exposure and sender feedback. A subsequent study needs separate held-out items, counterbalanced condition allocation and stage-appropriate comprehension measures.
+
+Third, intended meaning can omit observations or contain a mistaken operational belief. Sender confirmation establishes claimed intent, not machine truth or permission. Final coding should separate fidelity to sender intent from consistency with the case observations. Reviewers may recognize model style despite hidden identities. Inspectable client scenario data makes observation masking procedural, and reported exposure should be retained rather than silently excluded.
+
+Fourth, model family, training, architecture, tokenization and deployment differ. Local greedy decoding and provider-managed sampling are not matched. Internet and Google quotas affect availability; local cache, scheduling and hardware affect Qwen. Cloud round-trip includes network and backend work and is not directly equivalent to local generation time or pure provider compute. Report availability strata, all attempts, cache hits and actual versions. Do not code an unavailable response as a semantic error.
+
+Finally, the pilot does not establish real factory savings, a real-time service, physical-phone model support, secure device attestation, learned personalization or safe machine control. Software-test success verifies selected invariants, not human comprehension. Ethics review or an institutional exemption, informed consent, withdrawal handling and publication permissions must be confirmed before formal human-data collection or release. Co-researcher participation does not itself establish exemption.
+
+11. Conclusion & Future Works
+=============================
+
+Factory Relay implements a reproducible way to investigate individual English interpretation in simulated smart-factory handovers. Its present contribution is the linked system and protocol: natural originals, pre-AI intent, input-matched local/cloud models, locked initial outputs, independent anonymous ratings, separate human confirmations and traceable asynchronous records. Empirical benefit remains an open question. The next deliverable is a transparently reported formative pilot, including negative findings and runtime failures.
+
+Immediate work is to verify one real Gemini response and then the complete three-account path, record actual versions and device/network conditions, calibrate the rubric on separate practice items, and freeze the amended protocol. The v4 briefs reuse v3 material: report prior exposure and do not treat them as unseen. Do not pool v3/v4 outputs or silently substitute models. Later work can recruit external operators, counterbalance assistance conditions and evaluate scoped memory against a frozen no-memory baseline. Audio, adapter training and hardware control require separate protocols.
+
+12. Appendix
+============
+
+A. Reproducibility and claim register
+=====================================
+
+Table A1. Snapshot and evidence map.
+
+Artifact / claim | Source or status
+
+Implementation | Commit 0cbc457; src/DualHandover.jsx, handoverStudyCore.js, hybridStudy.js, dualCloud.js.
+
+Model settings | src/comparisonModels.js; comparison.worker.js; server/gemini-api.mjs; settings in hybridStudy.js.
+
+Shared events and gates | supabase/workshop-v4-hybrid.sql; requires current workshop.sql + workshop-v2.sql.
+
+Continuity | src/continuityStore.js; encrypted private checkpoints, separate shared rows.
+
+Verification | research/google-full-tests.log; research/portal-tests.log; research/google-browser.log.
+
+Current method | GEMINI_SETUP.md and CURRENT_STATUS.md; source version recorded above.
+
+Empirical completion | No participant export examined; results pending.
+
+First-of-kind / patent / savings | Not established; no such claim in this draft.
+
+B. Evaluation checklist before collection
+=========================================
+
+Confirm authorship, ethics/consent and scenario validity. Retain the owner-confirmed SQL/deployment evidence; verify live Google credentials with a fictional test and complete three-account staged delivery. Review free-tier data use and exposure reporting. Calibrate criteria separately; freeze aliases/actual versions, prompt and provider-specific settings. Declare quota/missingness and local/cloud timing denominators before comparison. Record prior v3 exposure; preserve archived contributions.
+
+C. Planned analysis and update procedure
+========================================
+
+Export immutable records and preserve a read-only copy. Audit case counts, source links, intent-before-attempt timestamps, local revision, actual cloud version, device selection and provider receipts, missing outputs and duplicate IDs. Report original-level, attempt-level and review-level denominators separately. Summarize ordinal scores as distributions and medians rather than an unvalidated combined score. Present case-level preferences alongside reviewer disagreement and availability strata. Inspect negative cases and reasons before claiming usefulness. With only three participants, emphasize descriptive uncertainty and avoid treating 36 reviews as independent experimental subjects. Any exploratory interval or resampling must state its clustering assumptions and cannot support broad population claims.
+
+To assess understanding after collection, two coders should independently apply a prereviewed case-specific key to baseline and final responses, without viewing model identity where feasible. Separate intent fidelity from factual/authorization consistency. This annotation is proposed additional analysis, not an existing automatic SAER feature. Keep all departures from the original plan in a dated amendment. Replace PENDING values, update the abstract/conclusion and regenerate this paper and deck; do not replace missing results with zero. Review tables and plots against the source export before external submission.
+
+D. Data, software and writing transparency
+==========================================
+
+The app is available at https://factoryrelay.vercel.app/ and the team portal at https://toecm.github.io/factoryrelay-team/. Source repository: https://github.com/toecm/factoryrelay (access depends on repository permissions). The public dataset location is https://huggingface.co/datasets/toecm/factoryrelay; this draft does not claim that it contains the new 18-case pack or participant records. Shared research data should be released only with consent and de-identification. No raw participant messages were used to create these documents. This draft and presentation were prepared with AI assistance and require author verification of literature, claims and venue-specific disclosure requirements.
+
+E. References
+=============
+
+Protocol amendment, 7 December 2026: v4 reuses the 18 v3 briefs. Prior exposure must be reported; v3 and v4 outcomes are separate cohorts of protocol records, not independent unseen trials. A Google stable alias is not a frozen weight artifact. Actual generation success and human effectiveness remain unverified in this draft.
+
+[1] Lee, J., Bagheri, B., & Kao, H.-A. (2015). A Cyber-Physical Systems architecture for Industry 4.0-based manufacturing systems. Manufacturing Letters, 3, 18–23.
+https://doi.org/10.1016/j.mfglet.2014.12.001
+
+[2] Lardner, R. (1999). Safe communication at shift handover: Setting and implementing standards. The Keil Centre; paper hosted by the UK Health and Safety Executive.
+https://www.hse.gov.uk/humanfactors/assets/docs/standards.pdf
+
+[3] Carlsson, A.-L., & Svensson Harari, N. (2023). The complexity of situated text design: A negotiation between standardization and spoken language in a manufacturing company. Frontiers in Communication, 8, 1062733.
+https://doi.org/10.3389/fcomm.2023.1062733
+
+[4] Clark, H. H., & Brennan, S. E. (1991). Grounding in communication. In Perspectives on socially shared cognition (pp. 127–149). American Psychological Association.
+https://doi.org/10.1037/10096-006
+
+[5] Kruger, J., Epley, N., Parker, J., & Ng, Z.-W. (2005). Egocentrism over e-mail: Can we communicate as well as we think? Journal of Personality and Social Psychology, 89(6), 925–936.
+https://doi.org/10.1037/0022-3514.89.6.925
+
+[6] Ziems, C., Held, W., Yang, J., Dhamala, J., Gupta, R., & Yang, D. (2023). Multi-VALUE: A framework for cross-dialectal English NLP. Proceedings of ACL, 744–768.
+https://aclanthology.org/2023.acl-long.44/
+
+[7] Freitag, M., Foster, G., Grangier, D., Ratnakar, V., Tan, Q., & Macherey, W. (2021). Experts, errors, and context: A large-scale study of human evaluation for machine translation. Transactions of the Association for Computational Linguistics, 9, 1460–1474.
+https://aclanthology.org/2021.tacl-1.87/
+
+[8] Song, Y., Riley, P., Deutsch, D., & Freitag, M. (2025). Enhancing human evaluation in machine translation with comparative judgement. Proceedings of ACL, 20536–20551.
+https://aclanthology.org/2025.acl-long.1002/
+
+[9] Yang, A., et al. (2025). Qwen3 technical report. arXiv:2505.09388.
+https://arxiv.org/abs/2505.09388
+
+[10] Google. Gemini 3.5 Flash-Lite model documentation. Accessed 7 December 2026.
+https://ai.google.dev/gemini-api/docs/models/gemini-3.5-flash-lite
+
+[11] ONNX Community. Qwen3-0.6B-ONNX, deployment artifact, revision 79346d370dfae34801d26993fda9ae2372900fd0. Accessed 7 December 2026.
+https://huggingface.co/onnx-community/Qwen3-0.6B-ONNX/tree/79346d370dfae34801d26993fda9ae2372900fd0
+
+[12] Google. Gemini Developer API pricing and data-use conditions. Accessed 7 December 2026.
+https://ai.google.dev/gemini-api/docs/pricing

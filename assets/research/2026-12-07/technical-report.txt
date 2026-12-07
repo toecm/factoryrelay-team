@@ -1,0 +1,31 @@
+Factory Relay Technical Report - Hybrid v4
+
+Scope and status
+Snapshot: implementation 0cbc457, hybrid-handover/v4, factory-hybrid-18-v4, 7 December 2026. Three co-researchers each author six originals and review twelve others. Planned totals are 18 originals, 36 pairwise reviews and 72 output-rating panels, not completed results. No participant export was inspected for this report.
+
+Architecture
+Researcher browser/PWA: local event store, drafts, Qwen inference and review UI. Supabase: authentication, membership, immutable events and reviewer-specific gates. Vercel: authenticates a Supabase token, checks source ownership and requests a source-bound cloud reservation. Google: receives only the frozen original/context and returns a versioned response. Other two researcher devices independently contribute baseline, rubric and final understanding. Encrypted private checkpoint synchronization is separate from shared team records.
+
+Inference controls
+Qwen3-0.6B q8 uses ONNX revision 79346d370dfae34801d26993fda9ae2372900fd0, CPU/WASM, one thread, input cap 2,048 and output cap 256, greedy. Gemini alias gemini-3.5-flash-lite uses JSON mode, MINIMAL thinking and output ceiling 256; sampling and hardware are provider managed. Same logical prompt excludes intended answer and memory. Actual returned Google version and request receipt are stored; team version drift is blocked. Do not claim equal compute, sampling or parameter-count attribution.
+
+Protocol and stages
+Original -> pre-AI intended meaning/consent -> two initial outputs -> locked pair -> separate sender confirmations. Each receiver independently progresses original-only understanding -> anonymous A/B rubric plus intent reference -> sender corrections -> final understanding. Model identity aggregates release after both other reviewers rate. The intermediate stage is a rubric, not a separately recorded comprehension response: this is not a clean causal three-arm ablation.
+
+Cloud security and privacy
+Server-only GEMINI_API_KEY and GEMINI_SUPABASE_SERVICE_ROLE_KEY never enter browser bundles. Source-bound requests send IDs/consent, not arbitrary prompts. Service-only reservations verify source owner, team allowlist and consent. Cache prevents repeat successful generation; three new calls per source and sixty per UTC day constrain use, without a billing guarantee. Raw/parsed output receipts bind saved attempts. Team rows are membership protected, not E2E encrypted. Google free-tier data use requires explicit consent and fictional non-confidential inputs.
+
+Continuity, offline behavior and history
+Private encrypted checkpoints merge separate v4 and legacy stores. Only Qwen weights download per browser. Offline local work queues; Gemini and shared team delivery require internet. Before pair lock, selected local output follows current-device rules while valid cloud output can be reused with cacheHit. Earlier v3 records are archived without conversion or pooling. Local-only history requires local storage or backup. V4 reuses briefs; prior exposure must be retained.
+
+Metrics and evidence
+Automatic summaries count wins/losses/ties/both-unacceptable, human-selected error categories and explicit availability. Failed output gets NA quality, not a semantic error. Timings are deduplicated per selected case/model. Local load/generation, cloud client round-trip, backend API-call wall time and cache hits are different measures. Engineering record: 182 app/database and 138 portal tests passed; browser checks used simulated Google responses. These are not participant quality or usability findings.
+
+Deployment and pending work
+Owner reported successful additive workshop-v4-hybrid.sql execution and Vercel redeployment; public config returned configured:true. This verifies environment-variable presence, not valid credentials or successful live Gemini generation. Next: real fictional Google call, independent three-account delivery, physical devices, offline/reconnect behavior and rubric calibration. Existing Scrum task completion remains unchanged.
+
+Contribution and limits
+Candidate contribution: intent-first, immutable local/cloud provenance and asynchronous industrial-message review with explicit missingness. No first-of-kind or patent claim is established. Three builders, repeated exposure, reused cases and unequal model deployments limit inference. No learned personalization, weight training, offline D2D, SCADA/PLC control, factory savings or universal phone support is demonstrated.
+
+References and reproducibility
+Google model: https://ai.google.dev/gemini-api/docs/models/gemini-3.5-flash-lite ; pricing/data use: https://ai.google.dev/gemini-api/docs/pricing . Academic grounding and full references are in the dated paper. Method: GEMINI_SETUP.md; source: hybridStudy.js, handoverStudyCore.js, DualHandover.jsx, server/gemini-api.mjs and supabase/workshop-v4-hybrid.sql. All examples in tutorials are schematic, not participant records.

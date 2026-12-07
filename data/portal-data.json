@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "project": "Factory Relay",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-07",
   "snapshot": {
-    "title": "2026-12-04 integrated two-model handover status refresh",
-    "sourceRevision": "f758653",
-    "applicationRevision": "f758653",
-    "note": "Integrated v3: 18 briefs/six natural messages per researcher; fixed Qwen3-0.6B and SmolLM2-1.7B, pre-AI intent, matched random generation, two confirmations, anonymous rubric and automatic vote/error/failure/latency recording. V3 SQL/real-device acceptance remains pending; old records are historical.",
+    "title": "2026-12-07 local Qwen + Google Gemini study refresh",
+    "sourceRevision": "0cbc457",
+    "applicationRevision": "0cbc457",
+    "note": "Hybrid v4 uses local Qwen3-0.6B and online Google Gemini 3.5 Flash-Lite, pre-AI intent, explicit Google consent, separate confirmations and independent anonymous review. Owner confirmed successful SQL migration and deployment on 7 December; live config reports configured:true. Actual Gemini generation, three-account acceptance and empirical effectiveness remain pending. Older records are retained separately; reused briefs require prior-exposure reporting.",
     "forecastNote": "Sprint forecasts are reorderable planning aids, not new calendar commitments. Native GitHub milestones, their dates and existing assignments are preserved. Members self-select work against a single Sprint Goal. Deferred weight training, adapter activation, hardware and invention review are outside the current core study.",
     "documentNote": "Google Drive links and previews retain each file's sharing rules and contents. The portal/current board and local CSV/workbook exports are refreshed separately; compare older proposals with the dated Current status before using them as implementation evidence."
   },
@@ -18,8 +18,16 @@
     "proposedSprints": 6,
     "readyStories": 6
   },
-  "productGoal": "Study three individuals' natural descriptions and understanding of smart-factory handovers through an integrated 18-brief/two-model game. Freeze sender intent before matched Qwen/Smol inference, independently review anonymous A/B outputs and preserve separate corrections, missingness, device conditions and automatic descriptive results. Do not claim causal comprehension benefit or population dialect effectiveness from this pilot.",
+  "productGoal": "Evaluate individual English meaning in simulated smart-factory handovers using local Qwen and online Gemini with the same logical message/context, pre-AI intent and independent anonymous reviews. Record unequal execution, version, quota, cache and failure conditions. Preserve older protocols separately; do not claim causal comprehension or population dialect benefits.",
   "resources": [
+    {
+      "id": "hybrid-research-pack",
+      "title": "Current hybrid paper, slides and guides",
+      "url": "https://toecm.github.io/factoryrelay-team/assets/research/2026-12-07/Factory_Relay_Hybrid_Research_Pack.zip",
+      "kind": "Research documents",
+      "visibility": "Public",
+      "note": "7 December v4 draft; empirical results pending. Includes Word/PDF paper, editable slides, manuals and planning snapshots; no participant data."
+    },
     {
       "id": "workshop-guide",
       "title": "Current workflow and three-member setup",
@@ -58,7 +66,7 @@
       "url": "https://factoryrelay.vercel.app/",
       "kind": "Game",
       "visibility": "Public",
-      "note": "Simple scenario/illustration, typed explanation and messages. Google sign-in is configured; real three-account sharing needs the additive workshop SQL and team acceptance. PWA updater fix is published."
+      "note": "Local Qwen + online Gemini study. Owner SQL/deployment confirmed; real generation and three-account acceptance pending. Old contributions remain archived."
     },
     {
       "id": "github",
@@ -129,7 +137,7 @@
       "id": "BASE02",
       "item": "Integrated two-model handover game",
       "status": "Implemented; team acceptance pending",
-      "evidence": "Integrated v3: 18 briefs/six natural messages per researcher; fixed Qwen3-0.6B and SmolLM2-1.7B, pre-AI intent, matched random generation, two confirmations, anonymous rubric and automatic vote/error/failure/latency recording. V3 SQL/real-device acceptance remains pending; old records are historical.",
+      "evidence": "Hybrid v4 uses local Qwen3-0.6B and online Google Gemini 3.5 Flash-Lite, pre-AI intent, explicit Google consent, separate confirmations and independent anonymous review. Owner confirmed successful SQL migration and deployment on 7 December; live config reports configured:true. Actual Gemini generation, three-account acceptance and empirical effectiveness remain pending. Older records are retained separately; reused briefs require prior-exposure reporting.",
       "limit": "Browser inference fixtures are simulated. Full larger-model execution and actual participant/device acceptance remain unverified."
     },
     {
@@ -163,9 +171,9 @@
     {
       "id": "BASE07",
       "item": "Integrated team sharing and private continuity",
-      "status": "Implemented; additive v3 activation/real acceptance pending",
-      "evidence": "V3 records/drafts join private continuity; team rows use independent model/rubric/correction gates. Same-device selection/restarts preserve attempted history.",
-      "limit": "Run workshop-v3.sql after current v2 setup in the existing project. Private mappings are sender-only, but submitted rows are not E2E encrypted."
+      "status": "Owner setup confirmed; live generation/three-account acceptance pending",
+      "evidence": "Hybrid v4 uses local Qwen3-0.6B and online Google Gemini 3.5 Flash-Lite, pre-AI intent, explicit Google consent, separate confirmations and independent anonymous review. Owner confirmed successful SQL migration and deployment on 7 December; live config reports configured:true. Actual Gemini generation, three-account acceptance and empirical effectiveness remain pending. Older records are retained separately; reused briefs require prior-exposure reporting.",
+      "limit": "Owner confirmed migration and deployment. Verify actual Google response and independent stage delivery; preserve old rows and private backup boundaries."
     },
     {
       "id": "BASE08",
@@ -176,7 +184,7 @@
     }
   ],
   "remainingCapabilities": [
-    "ENG3-T3: apply additive workshop-v3.sql and verify real staged team delivery, later joins and device continuation.",
+    "ENG3-T3: apply additive workshop-v4-hybrid.sql and verify real staged team delivery, later joins and device continuation.",
     "ENG2-T2 / ENG4: accept equipment-guide readability, installed-PWA update, cached illustrations and offline retention on actual devices.",
     "R01 / R02: verify the literature and bound the individual-personalization contribution.",
     "R03 / R04 / R08: approve 18 briefs, workload, anonymous rubric/NA handling and pilot protocol; then collect natural messages/reviews.",
@@ -266,7 +274,7 @@
     },
     {
       "id": "ENG1",
-      "title": "Verify the two local models under matched handover conditions",
+      "title": "Verify local Qwen and online Gemini under documented conditions",
       "story": "As a researcher, I want the model and device limits recorded without requiring AI or a dialect label just to describe a scenario.",
       "priority": "Core",
       "criteria": [
@@ -279,15 +287,16 @@
       "dependencies": [],
       "gate": "Use INDIVIDUAL_STUDY.md, PWA.md and the current build as implementation evidence; physical devices still need measurement.",
       "acceptance": [
-        "Active models are pinned Qwen3-0.6B q8 and SmolLM2-1.7B-Instruct q8; Qwen3-1.7B is retired. Historical records remain unchanged.",
-        "Both models receive the identical frozen original/minimal context, without sender intended meaning or memory. Execution order and A/B presentation order are randomized separately.",
-        "Use fixed CPU/WASM one-thread q8 settings and the same selected browser/device for each pair. Retain earlier attempts on device restart; log load, generation, visibility and failure metadata.",
-        "The 1.71 GB larger model remains experimental until completed target-device runs. No real-time, phone-support or meaning-benefit claim follows from runtime success."
+        "Qwen3-0.6B uses a pinned local q8 artifact; Gemini uses gemini-3.5-flash-lite with the actual returned version recorded. Older contributions remain separate.",
+        "Both models receive the same logical frozen original/minimal context, without intended meaning or memory. A/B identity is randomized; actual execution order is logged.",
+        "Local Qwen uses CPU/WASM one-thread greedy decoding; Google sampling/hardware are provider-managed. Do not claim equal compute, decoding or directly equivalent latency.",
+        "Verify real outputs on researcher devices, local cache/device-switch handling and online cloud availability before any feasibility claim.",
+        "Google consent, free-tier data use, provider version and separate timing conditions are recorded; no silent fallback."
       ],
       "tasks": [
-        "Review the integrated two-model protocol, 18-case allocation and matched input/settings controls.",
-        "Verify actual Qwen3-0.6B/SmolLM2-1.7B execution on target devices; retain raw output, format/runtime failures and separate load/generation times.",
-        "Review same-device pair selection, device-switch restarts, cache/visibility conditions and actual hardware limits before feasibility claims."
+        "Review v4 inputs, local/cloud execution differences, consent and protocol amendment.",
+        "Verify actual local Qwen and online Gemini on intended researcher devices.",
+        "Review local-device output selection and reusable cloud receipts after device switches."
       ],
       "deliverable": "Reviewed scope/runtime decision and measured device capability matrix.",
       "risk": "A small local model may add unsupported details or run slowly. A working desktop trace does not validate individual or phone accuracy.",
@@ -408,7 +417,8 @@
         "Record original wording first, then intended meaning before AI. Models receive the same frozen original/context without intent or memory; randomize execution and A/B order independently.",
         "Lock both initial attempts before separate sender corrections. Each receiver responds to original, rates anonymous A/B independently, then sees both confirmations and records final understanding.",
         "Approve 0/1/2 rubric anchors, explicit human error flags, preference/reason and NA quality handling for missing AI. No automatic semantic truth or SAER/WER is claimed.",
-        "Side-by-side ratings assess output quality, not isolated model comprehension effects. Acknowledge three co-researchers, fixed cases, repeated views, device/cache conditions and familiarity; use fresh inputs for later comprehension work."
+        "Side-by-side ratings assess output quality, not isolated model comprehension effects. Acknowledge three co-researchers, fixed cases, repeated views, device/cache conditions and familiarity; use fresh inputs for later comprehension work.",
+        "The v4 amendment declares reused v3 briefs and prior exposure; do not pool protocols or call provider sampling matched to local greedy decoding."
       ],
       "tasks": [
         "Agree the three-person research questions, six descriptions and 12 incoming reviews per person, and primary meaning/output-quality outcomes.",
@@ -488,21 +498,21 @@
         "ENG0",
         "ENG4"
       ],
-      "gate": "Owner must run additive workshop-v3.sql after current v2 setup; actual-account and physical-device acceptance remain to be evidenced.",
+      "gate": "Owner confirmed v4 migration and configured:true on 7 December. Live generation, permissions and three-account acceptance must still be demonstrated.",
       "acceptance": [
-        "Keep the existing team, account configuration and passphrase. Run additive workshop-v3.sql after current v2 setup; preserve old rows.",
+        "Keep the existing team, account configuration and passphrase. Run additive workshop-v4-hybrid.sql after current v2 setup; preserve old rows.",
         "One member can begin six cases before the others join. Stable slots assign six incidents each and independent account IDs prevent self/duplicate reviews.",
         "Sender intent/mapping/attempt traces are sender-only. Each receiver baseline unlocks anonymous A/B; their rating and both confirmations unlock corrections.",
-        "New events/drafts participate in private continuity. Selected pair outputs use the same browser/device; device identity itself is not checkpoint-transferred.",
+        "V4 drafts/events use private continuity. Selected local Qwen output follows the current device; a valid cloud response may be reused with cacheHit provenance. Locked pairs remain unchanged.",
         "Shared team rows are membership protected, not E2E encrypted. Prove real staged delivery, pending/offline behavior and actual-device continuation."
       ],
       "tasks": [
-        "Review the additive v3 schema, private sender metadata, independent read gates and separate encrypted checkpoint boundary.",
-        "Reproduce immutable events, prompt/settings enforcement, same-device selection/restart, missing-output handling, idempotence and aggregate parity.",
-        "Install workshop-v3.sql in the existing project; verify solo start, later joins, actual anonymous review/correction delivery and device continuation."
+        "Review the additive v4 schema, private sender metadata, independent read gates and separate encrypted checkpoint boundary.",
+        "Verify owner-confirmed v4 SQL and server configuration without exposing secrets.",
+        "Verify live Gemini generation, solo start, later joins and independent three-account stage delivery."
       ],
       "deliverable": "Installed early-start migration, stable-allocation/security review and actual-account/device acceptance record.",
-      "risk": "Owner migration and real-account acceptance remain unverified. Never recreate the team or reset private sync to address a missing roster RPC.",
+      "risk": "Owner SQL migration and deployment are confirmed; live Gemini response and real-account acceptance remain unverified. Never recreate the team or reset private sync to address a missing roster RPC.",
       "order": 8,
       "sprint": "S2",
       "status": "Blocked",
@@ -564,7 +574,7 @@
     {
       "id": "ENG5",
       "title": "Accept the integrated two-box handover and anonymous rubric UX",
-      "story": "As a researcher, I want to describe a factory case naturally, see two matched interpretations in the game, correct each and review anonymous outputs from teammates.",
+      "story": "As a researcher, I want to describe a factory case naturally, see two input-matched interpretations in the game, correct each and review anonymous outputs from teammates.",
       "priority": "Core",
       "criteria": [
         "Excellence / originality",
@@ -621,14 +631,14 @@
       ],
       "gate": "Export implementation exists; the independent analysis/validation deliverable is still open.",
       "acceptance": [
-        "Validate v3 source/intent/attempt/pair/correction and each receiver baseline/rating/final linkage separately from older protocols.",
+        "Validate v4 source/intent/attempt/pair/correction and each receiver baseline/rating/final linkage separately from older protocols.",
         "Automatic summaries count preference wins/losses/ties/both-unacceptable votes, human error categories, quality denominators, failed attempts and selected latency without duplicate sync counts.",
         "Each case enters actual-model summaries only after both other accounts lock reviews. Timing is once per case/model, not per reviewer; errors are reviewer flags rather than distinct error spans.",
         "Missing AI has null/NA quality scores and no invented semantic errors. Preserve raw output, failure stage, device/visibility/cache conditions, retries and discarded attempts.",
         "New records use shared-team sync and existing private continuity; exports remain private. Nothing automatically enters the public dataset."
       ],
       "tasks": [
-        "Review v3 event/export data dictionary and independent source/attempt/rubric/correction links, preserving historical protocols.",
+        "Review v4 event/export data dictionary and independent source/attempt/rubric/correction links, preserving historical protocols.",
         "Validate private identity gates, human error categories, missing/NA denominators, actual-device metadata and deduplicated latency.",
         "Cross-check backend aggregates against manually worked examples, failed attempts, device restarts and idempotent synchronization before participant analysis."
       ],
@@ -663,7 +673,7 @@
       ],
       "gate": "Current matched two-model practice uses no correction memory. Review historical mechanisms and future personalization separately; do not block the current pilot.",
       "acceptance": [
-        "Current v3 model inputs exclude memory and sender intended meaning/corrections, so both models see the same original/context.",
+        "Current v4 model inputs exclude memory and sender intended meaning/corrections, so both models see the same original/context.",
         "Separate sender confirmations remain preserved per A/B output. They do not alter the other initial output or fine-tune weights.",
         "Historical approved-memory code/data remain archived; enabling future personalization requires a separately frozen protocol and eligible approved examples.",
         "Submitted rows use team access rules; private checkpoints are separate. Successful retrieval/training is not inferred from stored corrections."
@@ -838,7 +848,7 @@
       "gate": "Begin after consent/protocol draft and scenario review; evaluation cases remain unused.",
       "acceptance": [
         "Each participant authors six originals and reviews 12 incoming cases asynchronously. They need not be online together.",
-        "Rehearse natural description, pre-AI intent, both matched outputs, two confirmations, original response, anonymous rubric and final response.",
+        "Rehearse natural description, pre-AI intent, both input-matched outputs, two confirmations, original response, anonymous rubric and final response.",
         "Record actual beginner difficulty and model/device/download failures; synthetic fixtures are not this human pilot.",
         "Use descriptive paired quality results with repeat-exposure limitations and fresh messages for any later comprehension evaluation."
       ],
@@ -933,7 +943,7 @@
       "acceptance": [
         "Use actual joined accounts for shared delivery; label any simulated-model or local-only fallback clearly.",
         "Show natural description, pre-AI intent, matched two-model generation/corrections, anonymous rubric, final response and automatic result summaries.",
-        "Show PWA draft preservation/offline limits and same-device matched output handling after a device switch.",
+        "Show PWA draft preservation/offline limits and local-device output and cloud-receipt handling after a device switch.",
         "No physical machine control, guaranteed real-time inference, large-model phone support or participant-effectiveness claim follows."
       ],
       "tasks": [
@@ -976,8 +986,8 @@
       ],
       "gate": "After literature and exploratory evaluation analysis; no acceptance/publication outcome is assumed.",
       "acceptance": [
-        "Describe 18 briefs/six natural messages per researcher, pre-AI intention, matched fixed models, randomized order, separate confirmations and independent rubric gates.",
-        "Explain automatic preference/error/failure/latency records, missing quality denominators, private/share boundaries and the required additive v3 setup.",
+        "Describe 18 briefs/six natural messages per researcher, pre-AI intention, fixed local/cloud choices, randomized order, separate confirmations and independent rubric gates.",
+        "Explain automatic preference/error/failure/latency records, missing quality denominators, private/share boundaries and the required additive v4 setup.",
         "Label old separate-comparison/six-case videos and documents historical. Linked Drive file contents are not silently rewritten by website updates.",
         "Report absent human results as pending, and distinguish output quality from causal comprehension benefit and future personalization."
       ],
@@ -988,7 +998,7 @@
         "Cross-review the report, manual, slides, portal and demo against the released build and recorded team acceptance.",
         "Present findings and a prioritized next-phase plan mapped to the professor's course criteria."
       ],
-      "deliverable": "Current technical report/manual, course slides, reproduction package and qualified manuscript draft.",
+      "deliverable": "Updated v4 paper, slides, user guide, narrated tutorials and claim/evidence register; empirical results remain pending.",
       "risk": "Historical linked documents may retain obsolete scope; do not imply that changing portal metadata edited their Google Drive contents.",
       "order": 19,
       "sprint": "S6",
@@ -1239,8 +1249,8 @@
     {
       "id": "ENG1-T1",
       "storyId": "ENG1",
-      "title": "Review the integrated two-model protocol, 18-case allocation and matched input/settings controls.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Review v4 inputs, local/cloud execution differences, consent and protocol amendment.",
+      "doneWhen": "Record local Qwen revision, Gemini alias/actual version, prompt/settings and prior v3 exposure; do not claim identical compute or decoding.",
       "estimatedHours": null,
       "status": "Review",
       "owner": "toecm",
@@ -1251,8 +1261,8 @@
     {
       "id": "ENG1-T2",
       "storyId": "ENG1",
-      "title": "Verify actual Qwen3-0.6B/SmolLM2-1.7B execution on target devices; retain raw output, format/runtime failures and separate load/generation times.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Verify actual local Qwen and online Gemini on intended researcher devices.",
+      "doneWhen": "Save evidence of one real response from each, with device/cache/network, actual Google version and latency; do not use mocked output as acceptance.",
       "estimatedHours": null,
       "status": "Review",
       "owner": "toecm",
@@ -1263,8 +1273,8 @@
     {
       "id": "ENG1-T3",
       "storyId": "ENG1",
-      "title": "Review same-device pair selection, device-switch restarts, cache/visibility conditions and actual hardware limits before feasibility claims.",
-      "doneWhen": "Current parent acceptance plus independent evidence; engineering implementation alone is not team acceptance.",
+      "title": "Review local-device output selection and reusable cloud receipts after device switches.",
+      "doneWhen": "Retain old attempts; regenerate selected local Qwen on the new device when needed, retain valid cloud response with cacheHit, and do not alter a locked pair.",
       "estimatedHours": null,
       "status": "Ready",
       "owner": "toecm",
@@ -1467,7 +1477,7 @@
     {
       "id": "ENG3-T1",
       "storyId": "ENG3",
-      "title": "Review the additive v3 schema, private sender metadata, independent read gates and separate encrypted checkpoint boundary.",
+      "title": "Review the additive v4 schema, private sender metadata, independent read gates and separate encrypted checkpoint boundary.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Review",
@@ -1479,8 +1489,8 @@
     {
       "id": "ENG3-T2",
       "storyId": "ENG3",
-      "title": "Reproduce immutable events, prompt/settings enforcement, same-device selection/restart, missing-output handling, idempotence and aggregate parity.",
-      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
+      "title": "Verify owner-confirmed v4 SQL and server configuration without exposing secrets.",
+      "doneWhen": "Retain migration success and configured:true evidence; keep actual generation and three-account acceptance separate.",
       "estimatedHours": null,
       "status": "Review",
       "owner": "",
@@ -1491,14 +1501,14 @@
     {
       "id": "ENG3-T3",
       "storyId": "ENG3",
-      "title": "Install workshop-v3.sql in the existing project; verify solo start, later joins, actual anonymous review/correction delivery and device continuation.",
-      "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
+      "title": "Verify live Gemini generation, solo start, later joins and independent three-account stage delivery.",
+      "doneWhen": "Exercise original, pre-AI intent/consent, both outputs, confirmations and two independent reviews; test offline pending and reconnect without deleting history.",
       "estimatedHours": null,
       "status": "Blocked",
       "owner": "",
       "reviewer": "",
       "evidence": "Pending the declared acceptance evidence.",
-      "blocker": "Additive workshop-v3.sql activation and actual-account/device acceptance remain unconfirmed."
+      "blocker": "Live Gemini generation and three-account/device acceptance still need evidence; owner SQL/deployment setup is confirmed."
     },
     {
       "id": "R04-T1",
@@ -1599,7 +1609,7 @@
     {
       "id": "ENG9-T1",
       "storyId": "ENG9",
-      "title": "Review v3 event/export data dictionary and independent source/attempt/rubric/correction links, preserving historical protocols.",
+      "title": "Review v4 event/export data dictionary and independent source/attempt/rubric/correction links, preserving historical protocols.",
       "doneWhen": "Current sender-led parent acceptance plus independent review/device evidence; implementation alone does not complete this task.",
       "estimatedHours": null,
       "status": "Review",
@@ -2151,7 +2161,7 @@
         "ENG3",
         "ENG4"
       ],
-      "demo": "Show private checkpoint versus shared team boundaries, the configured Google sign-in and the remaining workshop activation gate.",
+      "demo": "Show private checkpoint versus shared team boundaries and owner-confirmed configuration; verify real cloud generation and independent account delivery.",
       "gate": "Replan against the actual course deadline and capacity. Keep native calendar commitments unchanged; select only reviewable tasks that fit the Sprint Goal."
     },
     {
@@ -2519,5 +2529,10 @@
       "title": "WIPO. Frequently Asked Questions: Patents, confidentiality and disclosure. Accessed 21 October 2026.",
       "url": "https://www.wipo.int/en/web/patents/faq_patents"
     }
+  ],
+  "nextActions": [
+    "Verify one actual Gemini response and both reviewers using the existing team.",
+    "Calibrate rubric separately, record prior exposure and freeze hybrid-handover/v4 before analysis.",
+    "Collect 18 natural originals and 36 independent pairwise reviews; audit failures, versions and denominators."
   ]
 }

@@ -1,0 +1,35 @@
+[1] Lee, J., Bagheri, B., & Kao, H.-A. (2015). A Cyber-Physical Systems architecture for Industry 4.0-based manufacturing systems. Manufacturing Letters, 3, 18–23.
+https://doi.org/10.1016/j.mfglet.2014.12.001
+
+[2] Lardner, R. (1999). Safe communication at shift handover: Setting and implementing standards. The Keil Centre; paper hosted by the UK Health and Safety Executive.
+https://www.hse.gov.uk/humanfactors/assets/docs/standards.pdf
+
+[3] Carlsson, A.-L., & Svensson Harari, N. (2023). The complexity of situated text design: A negotiation between standardization and spoken language in a manufacturing company. Frontiers in Communication, 8, 1062733.
+https://doi.org/10.3389/fcomm.2023.1062733
+
+[4] Clark, H. H., & Brennan, S. E. (1991). Grounding in communication. In Perspectives on socially shared cognition (pp. 127–149). American Psychological Association.
+https://doi.org/10.1037/10096-006
+
+[5] Kruger, J., Epley, N., Parker, J., & Ng, Z.-W. (2005). Egocentrism over e-mail: Can we communicate as well as we think? Journal of Personality and Social Psychology, 89(6), 925–936.
+https://doi.org/10.1037/0022-3514.89.6.925
+
+[6] Ziems, C., Held, W., Yang, J., Dhamala, J., Gupta, R., & Yang, D. (2023). Multi-VALUE: A framework for cross-dialectal English NLP. Proceedings of ACL, 744–768.
+https://aclanthology.org/2023.acl-long.44/
+
+[7] Freitag, M., Foster, G., Grangier, D., Ratnakar, V., Tan, Q., & Macherey, W. (2021). Experts, errors, and context: A large-scale study of human evaluation for machine translation. Transactions of the Association for Computational Linguistics, 9, 1460–1474.
+https://aclanthology.org/2021.tacl-1.87/
+
+[8] Song, Y., Riley, P., Deutsch, D., & Freitag, M. (2025). Enhancing human evaluation in machine translation with comparative judgement. Proceedings of ACL, 20536–20551.
+https://aclanthology.org/2025.acl-long.1002/
+
+[9] Yang, A., et al. (2025). Qwen3 technical report. arXiv:2505.09388.
+https://arxiv.org/abs/2505.09388
+
+[10] Google. Gemini 3.5 Flash-Lite model documentation. Accessed 7 December 2026.
+https://ai.google.dev/gemini-api/docs/models/gemini-3.5-flash-lite
+
+[11] ONNX Community. Qwen3-0.6B-ONNX, deployment artifact, revision 79346d370dfae34801d26993fda9ae2372900fd0. Accessed 7 December 2026.
+https://huggingface.co/onnx-community/Qwen3-0.6B-ONNX/tree/79346d370dfae34801d26993fda9ae2372900fd0
+
+[12] Google. Gemini Developer API pricing and data-use conditions. Accessed 7 December 2026.
+https://ai.google.dev/gemini-api/docs/pricing
