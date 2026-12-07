@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-07T14:50:17.856Z",
+  "syncedAt": "2026-12-07T14:50:32.032Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -130,13 +130,13 @@
         "toecm"
       ],
       "reviewer": null,
-      "updatedAt": "2026-12-07T14:50:16Z",
+      "updatedAt": "2026-12-07T14:50:18Z",
       "taskStatus": {
         "ENG1-T1": false,
         "ENG1-T2": false,
         "ENG1-T3": false
       },
-      "version": "e17d2222ca7c67eff967ec4ecdc80ad9658488e13c3d90e3656253bb2ed7f2d5",
+      "version": "dad3de58035fb38354bc4315a477cf237a14c5351ebc5df6edbf898c94143e10",
       "sprint": "S1",
       "milestoneNumber": 1,
       "tasks": {
