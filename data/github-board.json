@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-07T14:59:09.018Z",
+  "syncedAt": "2026-12-07T14:59:21.992Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -171,33 +171,41 @@
       "number": 4,
       "url": "https://github.com/toecm/factoryrelay/issues/4",
       "status": "Review",
-      "assignees": [],
-      "reviewer": null,
-      "updatedAt": "2026-12-07T14:58:48Z",
+      "assignees": [
+        "toecm"
+      ],
+      "reviewer": "Engrsamim7",
+      "updatedAt": "2026-12-07T14:59:11Z",
       "taskStatus": {
         "ENG2-T1": true,
         "ENG2-T2": false,
         "ENG2-T3": false
       },
-      "version": "a0f3ed1d6880d908b52cfe8f103e7761d17c37c65e91701c7a7c2eb21091176b",
+      "version": "b009bb479b1d3616f2a5ce9f4c22dde3150e21647cb9a89d3e01d6f41cf01e90",
       "sprint": "S1",
-      "milestoneNumber": null,
+      "milestoneNumber": 1,
       "tasks": {
         "ENG2-T1": {
           "status": "Done",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S1",
           "reviewer": null
         },
         "ENG2-T2": {
           "status": "Ready",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S1",
           "reviewer": null
         },
         "ENG2-T3": {
           "status": "Backlog",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S1",
           "reviewer": null
         }
@@ -1020,7 +1028,7 @@
       "title": "Activate team and accept the simple app",
       "endDate": null,
       "number": 1,
-      "version": "b9153f38f9768fcb10abe6537aabc6e341e38d65eb404c37f81bfffd8526e82a",
+      "version": "5d8eacd84704b73526604faec23683a45aa0bb89bce8bbaa29cf3a2531fd0c8b",
       "state": "open"
     },
     {
