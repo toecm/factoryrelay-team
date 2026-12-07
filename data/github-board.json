@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-07T15:32:46.980Z",
+  "syncedAt": "2026-12-07T15:33:01.662Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -130,13 +130,13 @@
         "toecm"
       ],
       "reviewer": "isongjosiah",
-      "updatedAt": "2026-12-07T15:32:31Z",
+      "updatedAt": "2026-12-07T15:32:52Z",
       "taskStatus": {
         "ENG1-T1": true,
-        "ENG1-T2": false,
-        "ENG1-T3": false
+        "ENG1-T2": true,
+        "ENG1-T3": true
       },
-      "version": "69163738d23a03574c00b5267c3979af79f66c12a60bafeb2cecd6d0f86e0f23",
+      "version": "44453aa5daa549323d4477b8bae17299a0fbdfd047610c55c0636c04e69eff76",
       "sprint": "S1",
       "milestoneNumber": 1,
       "tasks": {
@@ -149,7 +149,7 @@
           "reviewer": null
         },
         "ENG1-T2": {
-          "status": "Review",
+          "status": "Done",
           "assignees": [
             "toecm"
           ],
@@ -157,7 +157,7 @@
           "reviewer": null
         },
         "ENG1-T3": {
-          "status": "Review",
+          "status": "Done",
           "assignees": [
             "toecm"
           ],
