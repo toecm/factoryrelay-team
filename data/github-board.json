@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-07T14:49:43.510Z",
+  "syncedAt": "2026-12-07T14:50:17.856Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -125,18 +125,18 @@
       "id": "ENG1",
       "number": 3,
       "url": "https://github.com/toecm/factoryrelay/issues/3",
-      "status": "In progress",
+      "status": "Review",
       "assignees": [
         "toecm"
       ],
       "reviewer": null,
-      "updatedAt": "2026-12-07T05:23:04Z",
+      "updatedAt": "2026-12-07T14:50:16Z",
       "taskStatus": {
         "ENG1-T1": false,
         "ENG1-T2": false,
         "ENG1-T3": false
       },
-      "version": "2ac54e3369f4af6926a98a1f10e97cfbfb75ef506684815a3d9e49a200d565a7",
+      "version": "e17d2222ca7c67eff967ec4ecdc80ad9658488e13c3d90e3656253bb2ed7f2d5",
       "sprint": "S1",
       "milestoneNumber": 1,
       "tasks": {
@@ -533,18 +533,18 @@
         "toecm"
       ],
       "reviewer": "Engrsamim7",
-      "updatedAt": "2026-12-07T14:49:32Z",
+      "updatedAt": "2026-12-07T14:49:57Z",
       "taskStatus": {
-        "ENG6-T1": true,
+        "ENG6-T1": false,
         "ENG6-T2": false,
         "ENG6-T3": false
       },
-      "version": "e4126e5362f6ccc78d4425fe069258d75ace5490cb4aeba433c5a25b402580ad",
+      "version": "0885a1d319e712233dd5e18fbb19fe63f855f9657ddc8d4fa672f7ab22f56c0a",
       "sprint": "S4",
       "milestoneNumber": 3,
       "tasks": {
         "ENG6-T1": {
-          "status": "Done",
+          "status": "Review",
           "assignees": [
             "toecm"
           ],
