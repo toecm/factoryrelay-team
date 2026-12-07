@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-07T14:59:21.992Z",
+  "syncedAt": "2026-12-07T15:00:37.357Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -824,16 +824,16 @@
       "id": "ENG10",
       "number": 18,
       "url": "https://github.com/toecm/factoryrelay/issues/18",
-      "status": "Ready",
+      "status": "Review",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-12-07T05:22:40Z",
+      "updatedAt": "2026-12-07T15:00:23Z",
       "taskStatus": {
         "ENG10-T1": false,
         "ENG10-T2": false,
         "ENG10-T3": false
       },
-      "version": "86597c5194f806b093721673530ec9438130c721938eb891517f96348c76ce61",
+      "version": "fb7cfad2a52464f8fe9539d6b592a6fa30957deb1059740a2b4aa2bc87610b10",
       "sprint": "S6",
       "milestoneNumber": null,
       "tasks": {
