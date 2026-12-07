@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-07T15:07:33.439Z",
+  "syncedAt": "2026-12-07T15:08:16.698Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -431,10 +431,12 @@
       "id": "R04",
       "number": 9,
       "url": "https://github.com/toecm/factoryrelay/issues/9",
-      "status": "Ready",
-      "assignees": [],
+      "status": "In progress",
+      "assignees": [
+        "toecm"
+      ],
       "reviewer": null,
-      "updatedAt": "2026-12-07T05:22:54Z",
+      "updatedAt": "2026-12-07T15:08:05Z",
       "taskStatus": {
         "R04-T1": false,
         "R04-T2": false,
@@ -442,37 +444,47 @@
         "R04-T4": false,
         "R04-T5": false
       },
-      "version": "3b59e9675013edba91a6d277f117982ac9abba09bfb17826596a1eae2b2a0330",
+      "version": "5331054ad1a0d3d10403caca2a8118a7518fa10236f417c59a2efe74a5b2ff64",
       "sprint": "S3",
-      "milestoneNumber": null,
+      "milestoneNumber": 4,
       "tasks": {
         "R04-T1": {
           "status": "Review",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S3",
           "reviewer": null
         },
         "R04-T2": {
           "status": "Ready",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S3",
           "reviewer": null
         },
         "R04-T3": {
           "status": "Ready",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S3",
           "reviewer": null
         },
         "R04-T4": {
           "status": "Ready",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S3",
           "reviewer": null
         },
         "R04-T5": {
           "status": "Backlog",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S3",
           "reviewer": null
         }
@@ -1090,7 +1102,7 @@
       "title": "Reviewed scenarios and exports",
       "endDate": null,
       "number": 4,
-      "version": "2d3eb8995bf06391c464440e6e60d9cda5a2fc18b50b2c6aabce475a91750d03",
+      "version": "20e0e8aad5429617d651d28d4d8b0e530e8d43eb59a880e97034945939bc6e95",
       "state": "open"
     },
     {
