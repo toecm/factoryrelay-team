@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-04T13:57:01.741Z",
+  "syncedAt": "2026-12-07T05:22:45.825Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -642,7 +642,7 @@
       "status": "Ready",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-11-27T08:43:27Z",
+      "updatedAt": "2026-12-07T05:22:45Z",
       "taskStatus": {
         "R06-T1": false,
         "R06-T2": false,
@@ -650,7 +650,7 @@
         "R06-T4": false,
         "R06-T5": false
       },
-      "version": "45b521a4bd252eafb3bd91010de0b6e06aed34831d0101515c85912a03233e83",
+      "version": "9fbe845286d9dfeb95baf503d03d7ecb58da44b1d65b334fb888b5e7cb72b9e4",
       "sprint": "S5",
       "milestoneNumber": null,
       "tasks": {
@@ -693,7 +693,7 @@
       "status": "Ready",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-12-04T13:56:41Z",
+      "updatedAt": "2026-12-07T05:22:43Z",
       "taskStatus": {
         "R08-T1": false,
         "R08-T2": false,
@@ -701,7 +701,7 @@
         "R08-T4": false,
         "R08-T5": false
       },
-      "version": "90bf37e2062793f8466e5f71f2d092494f528fa59b0cc4f3a3b50674de725b2e",
+      "version": "a4b147ea80cff4235c518da850f64e4e1dcb7762c95dcafa2755565de55f180c",
       "sprint": "S5",
       "milestoneNumber": null,
       "tasks": {
@@ -744,7 +744,7 @@
       "status": "Backlog",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-11-27T08:43:24Z",
+      "updatedAt": "2026-12-07T05:22:41Z",
       "taskStatus": {
         "R09-T1": false,
         "R09-T2": false,
@@ -752,7 +752,7 @@
         "R09-T4": false,
         "R09-T5": false
       },
-      "version": "1a95e54e03803bacc9de1aea359a265a189f1c68663df165b52adf3e9e05888d",
+      "version": "514e7839636712ff2398533d97d6cf767d82d8686826db103c58fb77d720e18b",
       "sprint": "S6",
       "milestoneNumber": null,
       "tasks": {
@@ -795,13 +795,13 @@
       "status": "Ready",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-12-04T13:56:39Z",
+      "updatedAt": "2026-12-07T05:22:40Z",
       "taskStatus": {
         "ENG10-T1": false,
         "ENG10-T2": false,
         "ENG10-T3": false
       },
-      "version": "df18579b5d461fdddbef56884a04896db16c5f28d3ac6262fe0bdc0e0761964f",
+      "version": "86597c5194f806b093721673530ec9438130c721938eb891517f96348c76ce61",
       "sprint": "S6",
       "milestoneNumber": null,
       "tasks": {
@@ -832,7 +832,7 @@
       "status": "Backlog",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-12-04T13:56:37Z",
+      "updatedAt": "2026-12-07T05:22:38Z",
       "taskStatus": {
         "R10-T1": false,
         "R10-T2": false,
@@ -840,7 +840,7 @@
         "R10-T4": false,
         "R10-T5": false
       },
-      "version": "c63396833cc6029a9b78d38878b788aa675260614036fcafa548483f9589eaa2",
+      "version": "3ef40e303106685540ae0d82e8d4e76411a7e6a41cbf40c2812aae3e973f915c",
       "sprint": "S6",
       "milestoneNumber": null,
       "tasks": {
@@ -883,13 +883,13 @@
       "status": "Deferred",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-11-27T08:43:19Z",
+      "updatedAt": "2026-12-07T05:22:37Z",
       "taskStatus": {
         "R11-T1": false,
         "R11-T2": false,
         "R11-T3": false
       },
-      "version": "b26c1682d22be03f6a52c2bcc1fb812bb24b26826cf1beb1626c87654e7f043d",
+      "version": "fd755eb45bc97efb74d51a764ba244ee593ff750603ee41b0caec524d9afd211",
       "sprint": "Unscheduled",
       "milestoneNumber": null,
       "tasks": {
@@ -920,13 +920,13 @@
       "status": "In progress",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-11-27T08:43:17Z",
+      "updatedAt": "2026-12-07T05:22:35Z",
       "taskStatus": {
         "ENG11-T1": false,
         "ENG11-T2": false,
         "ENG11-T3": false
       },
-      "version": "1d95dbb8e673d174623d2d4f11aee2fe003f981783a451cde3e64c70a4b0c443",
+      "version": "73ae9d6e03c4896d50e4956c5b09e8c203d80d6bdb36d9b8f42eba261e1a6380",
       "sprint": "Stretch",
       "milestoneNumber": null,
       "tasks": {
@@ -957,13 +957,13 @@
       "status": "Deferred",
       "assignees": [],
       "reviewer": null,
-      "updatedAt": "2026-11-27T08:43:16Z",
+      "updatedAt": "2026-12-07T05:22:34Z",
       "taskStatus": {
         "ENG12-T1": false,
         "ENG12-T2": false,
         "ENG12-T3": false
       },
-      "version": "5a084a5c0bc3f697a3b6bde933525d2dd2a539d907d86d9a268c3598ba46dbcc",
+      "version": "2f3da847b68d52ce24f00b87dafc6373c9a4f89c49e503a059c5ac796cd9f84a",
       "sprint": "Unscheduled",
       "milestoneNumber": null,
       "tasks": {
