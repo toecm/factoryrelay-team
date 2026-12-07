@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-07T15:03:42.890Z",
+  "syncedAt": "2026-12-07T15:04:57.771Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -722,10 +722,12 @@
       "id": "R08",
       "number": 16,
       "url": "https://github.com/toecm/factoryrelay/issues/16",
-      "status": "Review",
-      "assignees": [],
+      "status": "In progress",
+      "assignees": [
+        "toecm"
+      ],
       "reviewer": null,
-      "updatedAt": "2026-12-07T15:03:28Z",
+      "updatedAt": "2026-12-07T15:04:48Z",
       "taskStatus": {
         "R08-T1": false,
         "R08-T2": false,
@@ -733,37 +735,47 @@
         "R08-T4": false,
         "R08-T5": false
       },
-      "version": "7a4795c2a54845414a0c27aa7c8b1e34d45c07f9073dfb42577181ea6a076995",
+      "version": "ab261619223e2556c07143a37cead041772f2c10bf5dd8e2075b60c082af53c8",
       "sprint": "S5",
-      "milestoneNumber": null,
+      "milestoneNumber": 5,
       "tasks": {
         "R08-T1": {
           "status": "Ready",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S5",
           "reviewer": null
         },
         "R08-T2": {
           "status": "Ready",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S5",
           "reviewer": null
         },
         "R08-T3": {
           "status": "Ready",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S5",
           "reviewer": null
         },
         "R08-T4": {
           "status": "Backlog",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S5",
           "reviewer": null
         },
         "R08-T5": {
           "status": "Backlog",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S5",
           "reviewer": null
         }
@@ -1059,6 +1071,16 @@
       "endDate": null,
       "number": 4,
       "version": "8eaaf3cfc2be1c761ef0206f763005be556e0e8d35651ecd739e4c6f70f6a0a4",
+      "state": "open"
+    },
+    {
+      "id": "S5",
+      "startDate": null,
+      "goal": "Collect the agreed held-out staged responses only after pilot, sharing and freeze gates.",
+      "title": "Frozen individual evaluation",
+      "endDate": null,
+      "number": 5,
+      "version": "9e38cc66a7c7e7ed78208cf6b59c1ca4194a21a31c6257c9f57eaea3adf4459b",
       "state": "open"
     }
   ]
