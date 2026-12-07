@@ -19,6 +19,25 @@ const DOCUMENT_LINKS = Object.freeze({
 export const WEBSITE_FILES = Object.freeze([
   '.nojekyll', 'README.md', 'index.html', 'app.js', 'styles.css', 'board-model.js', 'github-client.js', 'game-launch.js', 'assets/logo.svg',
   'data/documents-manifest.json', 'data/portal-data.json', 'data/github-board.json',
+  'assets/research/2026-12-07/Factory_Relay_Backlog.csv',
+  'assets/research/2026-12-07/Factory_Relay_Current_Status.csv',
+  'assets/research/2026-12-07/Factory_Relay_Hybrid_Research_Pack.zip',
+  'assets/research/2026-12-07/Factory_Relay_Scrum_Backlog.xlsx',
+  'assets/research/2026-12-07/Factory_Relay_Tasks.csv',
+  'assets/research/2026-12-07/README.txt',
+  'assets/research/2026-12-07/Results_Update_Template.csv',
+  'assets/research/2026-12-07/paper-source.txt',
+  'assets/research/2026-12-07/paper.docx',
+  'assets/research/2026-12-07/paper.pdf',
+  'assets/research/2026-12-07/references.txt',
+  'assets/research/2026-12-07/slides.pdf',
+  'assets/research/2026-12-07/slides.pptx',
+  'assets/research/2026-12-07/technical-report.docx',
+  'assets/research/2026-12-07/technical-report.pdf',
+  'assets/research/2026-12-07/technical-report.txt',
+  'assets/research/2026-12-07/user-manual.docx',
+  'assets/research/2026-12-07/user-manual.pdf',
+  'assets/research/2026-12-07/user-manual.txt',
 ]);
 
 const readJson = async file => JSON.parse((await readFile(file, 'utf8')).replace(/^\uFEFF/, ''));
@@ -109,8 +128,14 @@ export async function verify(rootPath = ROOT) {
     assert.equal(await realpath(current), current, `Asset escapes website root: ${name}`);
   }
   // Website subdirectories must contain only the allowlisted files.
-  for (const directory of ['assets', 'data']) {
-    const expected = WEBSITE_FILES.filter(name => name.startsWith(`${directory}/`)).map(name => name.slice(directory.length + 1)).sort();
+  const directories = new Set(['assets', 'data']);
+  for (const name of WEBSITE_FILES) {
+    if (!name.startsWith('assets/') && !name.startsWith('data/')) continue;
+    const parts = name.split('/');
+    for (let i = 1; i < parts.length; i++) directories.add(parts.slice(0, i).join('/'));
+  }
+  for (const directory of directories) {
+    const expected = [...new Set(WEBSITE_FILES.filter(name => name.startsWith(`${directory}/`)).map(name => name.slice(directory.length + 1).split('/')[0]))].sort();
     assert.deepEqual((await readdir(path.join(root, directory))).sort(), expected, `Unexpected files in ${directory}/`);
   }
   const data = await readJson(path.join(root, 'data/portal-data.json'));
