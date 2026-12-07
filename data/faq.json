@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "asOf": "2026-12-07",
+  "title": "Factory Relay help and frequently asked questions",
+  "items": [
+    {
+      "id": "google-503",
+      "category": "Errors and recovery",
+      "question": "Google returned HTTP 503. What should I do?",
+      "answer": "The request reached Google but no usable response was returned. Wait at least 90 seconds, then retry once. If it persists, work on another case and try later. Keep the saved Qwen output. No SQL reset or new model download is needed. A server-side request slot can be used even when the UI still shows 0/3 saved model attempts.",
+      "link": "https://ai.google.dev/gemini-api/docs/troubleshooting#retry-strategy"
+    },
+    {
+      "id": "google-429",
+      "category": "Errors and recovery",
+      "question": "What does a quota or request-limit message mean?",
+      "answer": "Google quotas, the shared 60-new-request UTC-day guard and the three cloud slots per source are different limits. Follow the displayed limit; do not repeatedly retry or silently change the model. A 429 is not a measured meaning error. Owner review is needed if this case exhausts its server slots.",
+      "link": ""
+    },
+    {
+      "id": "intent-sync",
+      "category": "Errors and recovery",
+      "question": "What does [hybrid_intent_sync] mean?",
+      "answer": "The server could not find this case's intended meaning with recorded Google consent. Open Settings > Research team > Refresh team messages. Do not rewrite the locked intent. The current client confirms both original and intent uploads before requesting Google.",
+      "link": ""
+    },
+    {
+      "id": "intent-whitespace",
+      "category": "Errors and recovery",
+      "question": "What does [hybrid_intent_whitespace] mean?",
+      "answer": "The older database validator rejected harmless whitespace at the edge of the original. The owner should run the complete workshop-v4-intent-sync-fix.sql once in the existing Supabase SQL Editor, then refresh team messages and retry. This patch does not delete or rewrite contributions.",
+      "link": "https://github.com/toecm/factoryrelay/blob/main/supabase/workshop-v4-intent-sync-fix.sql"
+    },
+    {
+      "id": "configured",
+      "category": "Errors and recovery",
+      "question": "Does configured:true prove that Gemini works?",
+      "answer": "No. It confirms that required environment variables are present. A real, accepted Google response is still required to verify credentials, model access and quota. Google sign-in is separate from the Gemini API key. Never post either API or service-role keys in chat or screenshots.",
+      "link": ""
+    },
+    {
+      "id": "database-errors",
+      "category": "Errors and recovery",
+      "question": "What do the other bracketed hybrid setup errors mean?",
+      "answer": "[hybrid_schema]: owner checks the full v4 migration/project. [hybrid_server_key]: owner verifies the matching server-only Supabase service_role key and redeploys. [hybrid_team_disabled]: owner enables the existing team. [hybrid_membership]: check signed-in account/team. [hybrid_original_sync] or [hybrid_intent_upload]: refresh team delivery. Keep the records; do not create a replacement team.",
+      "link": "https://github.com/toecm/factoryrelay/blob/main/GEMINI_SETUP.md"
+    },
+    {
+      "id": "model-loading",
+      "category": "Models and connectivity",
+      "question": "The download reached 100%, but AI is still working. Is it stuck?",
+      "answer": "Model initialization and interpretation may still be running after download reaches 100%. Keep the case open and the app in the foreground. Use Cancel model work if needed. Preparing Qwen does not interpret the handover or consume a study attempt.",
+      "link": ""
+    },
+    {
+      "id": "two-models",
+      "category": "Models and connectivity",
+      "question": "Must both models download to my phone?",
+      "answer": "No. The current v4 study downloads only Qwen3-0.6B (about 627 MB plus runtime). Gemini runs online. Earlier Qwen/SmolLM2 records and phone load failures remain in the separate v3 archive. They are not converted into v4 outcomes.",
+      "link": ""
+    },
+    {
+      "id": "weights-devices",
+      "category": "Models and connectivity",
+      "question": "Do model files move when I change devices?",
+      "answer": "No: model files are cached separately in each browser. Private checkpoints can move saved records after successful synchronization. Before pair lock, a new device may need to regenerate selected local Qwen output; a valid Google response can be reused with cache-hit provenance. A locked pair is not regenerated.",
+      "link": ""
+    },
+    {
+      "id": "offline",
+      "category": "Models and connectivity",
+      "question": "Can I work offline or at a different time from teammates?",
+      "answer": "Supported local drafts and Qwen work can continue after provisioning, but Google requests and shared team delivery need internet. Teammates do not need to be online together. A sleeping device cannot upload; other devices only receive the latest successfully synchronized checkpoint.",
+      "link": ""
+    },
+    {
+      "id": "different-cases",
+      "category": "Playing and reviewing",
+      "question": "Why am I reviewing a different scenario from the one I described?",
+      "answer": "Each researcher authors six assigned cases and reviews the other researchers' contributions. When a teammate reviews your message, they review that same case. An Incoming case authored by a teammate is a separate contribution for you to review. Do not describe it again as the sender.",
+      "link": ""
+    },
+    {
+      "id": "baseline",
+      "category": "Playing and reviewing",
+      "question": "How does a teammate reach my A/B review?",
+      "answer": "They sign in to the same team, open the incoming case under Your turn, and lock their understanding of the original without AI first. Then the anonymous A/B outputs and human intended-meaning reference unlock, once the pair is available. Reviewers do not need to run either model.",
+      "link": ""
+    },
+    {
+      "id": "exposure",
+      "category": "Playing and reviewing",
+      "question": "When should I check the detailed-observations exposure box?",
+      "answer": "Check it only if you already saw this exact case's detailed observations outside this handover, for example through testing, another account or a shared screenshot. Merely seeing the equipment illustration, the original message, or a similar different case does not count. Report prior exposure honestly.",
+      "link": ""
+    },
+    {
+      "id": "after-rating",
+      "category": "Playing and reviewing",
+      "question": "What comes after sending A/B results?",
+      "answer": "Read both sender-confirmed meanings after your independent A/B rating is locked and both confirmations are available. Write your final understanding in your own words and lock it. That finishes your review of this handover. It is fine if your understanding did not change.",
+      "link": ""
+    },
+    {
+      "id": "waiting",
+      "category": "Playing and reviewing",
+      "question": "Why is the game waiting for a teammate?",
+      "answer": "A source, initial pair or both sender confirmations may not yet have been shared, or your own preceding stage is not complete. Each reviewer has independent gates. Work on another Your turn item. Shared updates refresh while the app is open and online; autosave does not submit a reply for you.",
+      "link": ""
+    },
+    {
+      "id": "counts",
+      "category": "Playing and reviewing",
+      "question": "How many evaluations should each researcher complete?",
+      "answer": "With all three members joined, each has six sender cases and twelve incoming handovers. Each incoming handover needs an original-only response, one A/B rubric and a final response. The team plans 36 A/B reviews, not 36 participants. Use the signed-in Team progress panel for actual saved counts; waiting and completed A/B ratings are distinct from final responses.",
+      "link": ""
+    },
+    {
+      "id": "ai-rewrite",
+      "category": "Playing and reviewing",
+      "question": "The AI barely changed my original. Is that a problem?",
+      "answer": "Not necessarily: the original may already be clear. Judge fidelity, usefulness, unsupported additions and clarification independently. Cosmetic editing is not proof of meaning improvement. Do not use an external AI to write your unaided or final evaluation responses.",
+      "link": ""
+    },
+    {
+      "id": "pause",
+      "category": "Saving, privacy and PWA",
+      "question": "Why did my game pause?",
+      "answer": "Visible inactivity now pauses after ten minutes, with a warning during the final minute. Clicking, typing or scrolling resets it; Keep working extends it. Losing window focus alone does not pause. Hidden tabs and device suspension still checkpoint and pause timing. A pause is not sign-out or deletion.",
+      "link": ""
+    },
+    {
+      "id": "save-sync",
+      "category": "Saving, privacy and PWA",
+      "question": "Is Saved on this device the same as Synchronization succeeded?",
+      "answer": "No. Local save protects this browser's copy; successful private synchronization makes an encrypted checkpoint retrievable on your other device. Shared team messages use a separate upload path. Check Settings > Research team for delivery errors. Neither status means an unfinished reply was automatically submitted.",
+      "link": ""
+    },
+    {
+      "id": "update",
+      "category": "Saving, privacy and PWA",
+      "question": "My installed PWA still shows the old version. What next?",
+      "answer": "Accept Update app when offered and reopen it using the same browser profile. If necessary, open the main game with ?update=latest in that same profile. Preserve a private backup and do not clear app/site data just to update or retry a model. Installation and browser play use the same website.",
+      "link": "https://factoryrelay.vercel.app/?update=latest"
+    },
+    {
+      "id": "passphrase",
+      "category": "Saving, privacy and PWA",
+      "question": "I forgot the private sync passphrase. Will sign-in recover it?",
+      "answer": "No: Google/email sign-in does not decrypt the old private checkpoint. If a local workspace is still accessible, keep a private device backup. Use the explicit Forgot passphrase / reset private sync recovery flow in Settings and read its warnings; resetting starts fresh synchronization and cannot decrypt the old ciphertext.",
+      "link": ""
+    },
+    {
+      "id": "conflict",
+      "category": "Saving, privacy and PWA",
+      "question": "What does Conflicting record mean?",
+      "answer": "Two copies contain different content under the same immutable record ID. The system refuses to overwrite either version. Keep backups, use the same account/team and seek owner review of the conflict. Do not delete records, retype a locked stage or reset the team to hide it.",
+      "link": ""
+    },
+    {
+      "id": "old-data",
+      "category": "Saving, privacy and PWA",
+      "question": "Are my old contributions or corrections deleted or used to train models?",
+      "answer": "Earlier protocols remain archived separately. Local-only records require the original browser or backup. Saved confirmations are research records, not automatic weight training or learned personalization. Shared team rows are membership-protected, not end-to-end encrypted. Google receives the original/minimal context only with consent; free-tier content may be used for product improvement.",
+      "link": ""
+    }
+  ]
+}

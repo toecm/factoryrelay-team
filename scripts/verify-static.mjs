@@ -18,7 +18,7 @@ const DOCUMENT_LINKS = Object.freeze({
 });
 export const WEBSITE_FILES = Object.freeze([
   '.nojekyll', 'README.md', 'index.html', 'app.js', 'styles.css', 'board-model.js', 'github-client.js', 'game-launch.js', 'assets/logo.svg',
-  'data/documents-manifest.json', 'data/portal-data.json', 'data/github-board.json',
+  'data/documents-manifest.json', 'data/portal-data.json', 'data/github-board.json', 'data/faq.json',
   'assets/research/2026-12-07/Factory_Relay_Backlog.csv',
   'assets/research/2026-12-07/Factory_Relay_Current_Status.csv',
   'assets/research/2026-12-07/Factory_Relay_Hybrid_Research_Pack.zip',
