@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-07T15:33:01.662Z",
+  "syncedAt": "2026-12-07T15:33:53.348Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -125,18 +125,18 @@
       "id": "ENG1",
       "number": 3,
       "url": "https://github.com/toecm/factoryrelay/issues/3",
-      "status": "Review",
+      "status": "Done",
       "assignees": [
         "toecm"
       ],
       "reviewer": "isongjosiah",
-      "updatedAt": "2026-12-07T15:32:52Z",
+      "updatedAt": "2026-12-07T15:33:41Z",
       "taskStatus": {
         "ENG1-T1": true,
         "ENG1-T2": true,
         "ENG1-T3": true
       },
-      "version": "44453aa5daa549323d4477b8bae17299a0fbdfd047610c55c0636c04e69eff76",
+      "version": "51ca5318004ad1fe897e435b507541bf496452ec04b4a5b443a4f0416cb2b7ad",
       "sprint": "S1",
       "milestoneNumber": 1,
       "tasks": {
@@ -1080,7 +1080,7 @@
       "title": "Activate team and accept the simple app",
       "endDate": null,
       "number": 1,
-      "version": "5d8eacd84704b73526604faec23683a45aa0bb89bce8bbaa29cf3a2531fd0c8b",
+      "version": "fe632e23cadbc227160d6d2ecf9754ced986d12f494fa53ac0a364be03f949f1",
       "state": "open"
     },
     {
