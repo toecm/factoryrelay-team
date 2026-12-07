@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-07T14:55:13.581Z",
+  "syncedAt": "2026-12-07T14:56:48.488Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -455,33 +455,41 @@
       "number": 10,
       "url": "https://github.com/toecm/factoryrelay/issues/10",
       "status": "Review",
-      "assignees": [],
-      "reviewer": null,
-      "updatedAt": "2026-12-07T05:22:52Z",
+      "assignees": [
+        "toecm"
+      ],
+      "reviewer": "isongjosiah",
+      "updatedAt": "2026-12-07T14:56:41Z",
       "taskStatus": {
         "ENG5-T1": false,
         "ENG5-T2": false,
         "ENG5-T3": false
       },
-      "version": "fc1c1f93db4fdf4a6a732ae689efd2812d6a002eeda414a7171c97ce8bb0a5e7",
+      "version": "b9f7108f7964aac938c8d50c1a4f6dab053a7a270bfad0a6a9618f6faaf85e8f",
       "sprint": "S3",
-      "milestoneNumber": null,
+      "milestoneNumber": 4,
       "tasks": {
         "ENG5-T1": {
           "status": "Review",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S3",
           "reviewer": null
         },
         "ENG5-T2": {
           "status": "Review",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S3",
           "reviewer": null
         },
         "ENG5-T3": {
           "status": "Review",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S3",
           "reviewer": null
         }
@@ -1025,6 +1033,16 @@
       "endDate": null,
       "number": 3,
       "version": "7aee2b66f44a486da9790faf1f77e6fdee3756e55a5efab1ec316f1dc328514b",
+      "state": "open"
+    },
+    {
+      "id": "S3",
+      "startDate": null,
+      "goal": "Review six descriptions/illustrations and the agreed evaluation subset, then independently validate export summaries.",
+      "title": "Reviewed scenarios and exports",
+      "endDate": null,
+      "number": 4,
+      "version": "8eaaf3cfc2be1c761ef0206f763005be556e0e8d35651ecd739e4c6f70f6a0a4",
       "state": "open"
     }
   ]
