@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-08T03:48:02.885Z",
+  "syncedAt": "2026-12-08T03:48:46.502Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -278,12 +278,12 @@
       "id": "R03",
       "number": 6,
       "url": "https://github.com/toecm/factoryrelay/issues/6",
-      "status": "Review",
+      "status": "Done",
       "assignees": [
         "toecm"
       ],
       "reviewer": null,
-      "updatedAt": "2026-12-08T03:47:51Z",
+      "updatedAt": "2026-12-08T03:48:35Z",
       "taskStatus": {
         "R03-T1": true,
         "R03-T2": true,
@@ -291,7 +291,7 @@
         "R03-T4": true,
         "R03-T5": true
       },
-      "version": "422868ec9a3699511e908a3a69a9f99e23d007107691cf9d98828a6bd72a703e",
+      "version": "a1dd55a0e13c73d82ea682f8c6cc6b0044cda2bad8dea141ab7425c997716cad",
       "sprint": "S2",
       "milestoneNumber": 2,
       "tasks": {
@@ -1102,7 +1102,7 @@
       "title": "Review scenarios, protocol and the short pilot",
       "endDate": null,
       "number": 2,
-      "version": "0d7908b00964ae4a2e54499133aafe47a1a02f3cd6959927dc0e7dd3b17a9728",
+      "version": "d688101cdc8eb77b98eaf667ed695aa1381682a681fe6e0acca0bcdd450ba14f",
       "state": "open"
     },
     {
