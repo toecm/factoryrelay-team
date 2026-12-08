@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-08T09:14:57.608Z",
+  "syncedAt": "2026-12-08T09:15:27.682Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -879,9 +879,11 @@
       "number": 17,
       "url": "https://github.com/toecm/factoryrelay/issues/17",
       "status": "Done",
-      "assignees": [],
+      "assignees": [
+        "toecm"
+      ],
       "reviewer": null,
-      "updatedAt": "2026-12-08T09:14:33Z",
+      "updatedAt": "2026-12-08T09:15:13Z",
       "taskStatus": {
         "R09-T1": false,
         "R09-T2": false,
@@ -889,37 +891,47 @@
         "R09-T4": false,
         "R09-T5": false
       },
-      "version": "ec127f8616c3b7843e072a6741f9a94dfbd897991351e2c0cfd845af56081ed1",
+      "version": "72ffeb706e2cd79b5030195d2f6fa640607c9204774d8b24d1e3cbc8d6275d61",
       "sprint": "S6",
-      "milestoneNumber": null,
+      "milestoneNumber": 6,
       "tasks": {
         "R09-T1": {
           "status": "Backlog",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S6",
           "reviewer": null
         },
         "R09-T2": {
           "status": "Backlog",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S6",
           "reviewer": null
         },
         "R09-T3": {
           "status": "Backlog",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S6",
           "reviewer": null
         },
         "R09-T4": {
           "status": "Backlog",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S6",
           "reviewer": null
         },
         "R09-T5": {
           "status": "Backlog",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S6",
           "reviewer": null
         }
@@ -1207,7 +1219,7 @@
       "title": "Analysis and course delivery",
       "endDate": null,
       "number": 6,
-      "version": "6996b8761ea079cc4bba18b66a5a6854b8281c78f21f24d8b3ae8fdb5985a7c9",
+      "version": "e34da6e46ca1261f9b832d065d90eef228376d7ad188193001d96f4343b61c6f",
       "state": "open"
     }
   ]
