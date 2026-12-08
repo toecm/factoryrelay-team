@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-08T03:39:03.729Z",
+  "syncedAt": "2026-12-08T03:39:43.082Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -704,9 +704,11 @@
       "number": 15,
       "url": "https://github.com/toecm/factoryrelay/issues/15",
       "status": "Review",
-      "assignees": [],
-      "reviewer": null,
-      "updatedAt": "2026-12-07T15:03:38Z",
+      "assignees": [
+        "toecm"
+      ],
+      "reviewer": "Engrsamim7",
+      "updatedAt": "2026-12-08T03:39:33Z",
       "taskStatus": {
         "R06-T1": false,
         "R06-T2": false,
@@ -714,37 +716,47 @@
         "R06-T4": false,
         "R06-T5": false
       },
-      "version": "3b8985bfe6827fd08dfad9b41b2a83382a89f9663cdf6b44c80a4bec8229826a",
+      "version": "3c27b4fd769ba76bcdeafc4086899ffa977dc6a2162733fab82150a05fee0b54",
       "sprint": "S5",
-      "milestoneNumber": null,
+      "milestoneNumber": 5,
       "tasks": {
         "R06-T1": {
           "status": "Review",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S5",
           "reviewer": null
         },
         "R06-T2": {
           "status": "Review",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S5",
           "reviewer": null
         },
         "R06-T3": {
           "status": "Ready",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S5",
           "reviewer": null
         },
         "R06-T4": {
           "status": "Backlog",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S5",
           "reviewer": null
         },
         "R06-T5": {
           "status": "Backlog",
-          "assignees": [],
+          "assignees": [
+            "toecm"
+          ],
           "sprint": "S5",
           "reviewer": null
         }
@@ -1120,7 +1132,7 @@
       "title": "Frozen individual evaluation",
       "endDate": null,
       "number": 5,
-      "version": "9e38cc66a7c7e7ed78208cf6b59c1ca4194a21a31c6257c9f57eaea3adf4459b",
+      "version": "ee7d5d99d802f580c2367f9d779573687f6e38cad9a956fa34216f1401dede07",
       "state": "open"
     },
     {
