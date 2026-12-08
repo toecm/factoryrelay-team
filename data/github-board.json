@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-08T03:55:46.860Z",
+  "syncedAt": "2026-12-08T03:56:10.969Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -436,13 +436,13 @@
       "id": "R04",
       "number": 9,
       "url": "https://github.com/toecm/factoryrelay/issues/9",
-      "status": "Review",
+      "status": "Done",
       "assignees": [
         "toecm",
         "Engrsamim7"
       ],
       "reviewer": "isongjosiah",
-      "updatedAt": "2026-12-08T03:55:07Z",
+      "updatedAt": "2026-12-08T03:56:08Z",
       "taskStatus": {
         "R04-T1": true,
         "R04-T2": true,
@@ -450,7 +450,7 @@
         "R04-T4": true,
         "R04-T5": true
       },
-      "version": "280d3cacaca2236d1995980a77ef78ee18c716323bfd2b2b84c4619f32da8fab",
+      "version": "2b2495a888b34a7fee53ec2983fa95baff6dec9e1517ecaa53a41d018fab4dd1",
       "sprint": "S3",
       "milestoneNumber": 4,
       "tasks": {
@@ -601,23 +601,25 @@
       "url": "https://github.com/toecm/factoryrelay/issues/12",
       "status": "Review",
       "assignees": [
-        "toecm"
+        "toecm",
+        "Engrsamim7"
       ],
       "reviewer": "Engrsamim7",
-      "updatedAt": "2026-12-08T03:55:46Z",
+      "updatedAt": "2026-12-08T03:55:59Z",
       "taskStatus": {
         "ENG6-T1": true,
         "ENG6-T2": true,
         "ENG6-T3": true
       },
-      "version": "4b848c8221dea555f8a5afcbb90f262cba798563170f9dfa9458d5b0f04e068a",
+      "version": "0de7287c8a6f8ac6cf72fcd4546c791b6e8197dde6799653e7750e7c1a24304b",
       "sprint": "S4",
       "milestoneNumber": 3,
       "tasks": {
         "ENG6-T1": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S4",
           "reviewer": null
@@ -625,7 +627,8 @@
         "ENG6-T2": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S4",
           "reviewer": null
@@ -633,7 +636,8 @@
         "ENG6-T3": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S4",
           "reviewer": null
@@ -1137,7 +1141,7 @@
       "title": "Reviewed scenarios and exports",
       "endDate": null,
       "number": 4,
-      "version": "20e0e8aad5429617d651d28d4d8b0e530e8d43eb59a880e97034945939bc6e95",
+      "version": "cdc540260d37ffc26816b7255fc05b4c562e731c7c17599fd89cc800178eb54c",
       "state": "open"
     },
     {
