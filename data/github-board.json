@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-08T03:59:08.595Z",
+  "syncedAt": "2026-12-08T03:59:20.436Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -791,13 +791,13 @@
       "id": "R08",
       "number": 16,
       "url": "https://github.com/toecm/factoryrelay/issues/16",
-      "status": "Review",
+      "status": "Done",
       "assignees": [
         "toecm",
         "Engrsamim7"
       ],
       "reviewer": "Engrsamim7",
-      "updatedAt": "2026-12-08T03:58:08Z",
+      "updatedAt": "2026-12-08T03:59:18Z",
       "taskStatus": {
         "R08-T1": true,
         "R08-T2": true,
@@ -805,7 +805,7 @@
         "R08-T4": true,
         "R08-T5": true
       },
-      "version": "143397f9abc5c2c9a7d58ccf6ee5fc16c9c72724d4d106d527d6cf6e177ba09b",
+      "version": "519dae0d78a1b767122b653ed9623381dc9492ce1465edd1ecbd3b8034d6e948",
       "sprint": "S5",
       "milestoneNumber": 5,
       "tasks": {
@@ -1167,7 +1167,7 @@
       "title": "Frozen individual evaluation",
       "endDate": null,
       "number": 5,
-      "version": "316667f4e5b257638e0d83b959439177d6781c1dc4167b8a777d7f70e93970a8",
+      "version": "3227ef865a66a16481b6acdad8a2f72a8c849d7fe6d4f168a746b25114a5190f",
       "state": "open"
     },
     {
