@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-08T03:59:34.226Z",
+  "syncedAt": "2026-12-08T04:00:20.535Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -177,23 +177,25 @@
       "url": "https://github.com/toecm/factoryrelay/issues/4",
       "status": "Done",
       "assignees": [
-        "toecm"
+        "toecm",
+        "Engrsamim7"
       ],
       "reviewer": "Engrsamim7",
-      "updatedAt": "2026-12-08T03:46:40Z",
+      "updatedAt": "2026-12-08T04:00:06Z",
       "taskStatus": {
         "ENG2-T1": true,
         "ENG2-T2": true,
         "ENG2-T3": true
       },
-      "version": "0512217ba39c21570751726b8100e019e2a8566022ea556cd1b865cff24f23b9",
+      "version": "73e776dbfa1fc2992d1f7a721d277e383d24d0f4f39d9329a18b1acac6d095cb",
       "sprint": "S1",
       "milestoneNumber": 1,
       "tasks": {
         "ENG2-T1": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S1",
           "reviewer": null
@@ -201,7 +203,8 @@
         "ENG2-T2": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S1",
           "reviewer": null
@@ -209,7 +212,8 @@
         "ENG2-T3": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S1",
           "reviewer": null
@@ -285,10 +289,11 @@
       "url": "https://github.com/toecm/factoryrelay/issues/6",
       "status": "Done",
       "assignees": [
-        "toecm"
+        "toecm",
+        "Engrsamim7"
       ],
       "reviewer": null,
-      "updatedAt": "2026-12-08T03:48:35Z",
+      "updatedAt": "2026-12-08T04:00:18Z",
       "taskStatus": {
         "R03-T1": true,
         "R03-T2": true,
@@ -296,14 +301,15 @@
         "R03-T4": true,
         "R03-T5": true
       },
-      "version": "a1dd55a0e13c73d82ea682f8c6cc6b0044cda2bad8dea141ab7425c997716cad",
+      "version": "65c342cf3fb3201a00aed98c7e1adb1b6ec5489a47e71b6ca75a0bceaf1a6941",
       "sprint": "S2",
       "milestoneNumber": 2,
       "tasks": {
         "R03-T1": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S2",
           "reviewer": null
@@ -311,7 +317,8 @@
         "R03-T2": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S2",
           "reviewer": null
@@ -319,7 +326,8 @@
         "R03-T3": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S2",
           "reviewer": null
@@ -327,7 +335,8 @@
         "R03-T4": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S2",
           "reviewer": null
@@ -335,7 +344,8 @@
         "R03-T5": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S2",
           "reviewer": null
