@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-08T09:15:27.682Z",
+  "syncedAt": "2026-12-08T09:15:41.722Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -572,18 +572,18 @@
       "id": "ENG9",
       "number": 11,
       "url": "https://github.com/toecm/factoryrelay/issues/11",
-      "status": "In progress",
+      "status": "Done",
       "assignees": [
         "toecm"
       ],
       "reviewer": null,
-      "updatedAt": "2026-12-07T15:05:31Z",
+      "updatedAt": "2026-12-08T09:15:38Z",
       "taskStatus": {
         "ENG9-T1": false,
         "ENG9-T2": false,
         "ENG9-T3": false
       },
-      "version": "77e33cdffa2f21a5e407c189c9408c3ed96c720052d86f55c73dbaeb5c4b1d14",
+      "version": "a377ff3a4fb2225421dbf9efbfd7f1e6769b0b2be786e84ed6e3c6a5180f92bf",
       "sprint": "S3",
       "milestoneNumber": 4,
       "tasks": {
@@ -1199,7 +1199,7 @@
       "title": "Reviewed scenarios and exports",
       "endDate": null,
       "number": 4,
-      "version": "806fe9768167207bf5dfd3f346318d3aa950667bf55660722dd161c73bd37ec2",
+      "version": "d7c25146acbd051e642640370ed431e091a73f9cd6ecb94a95c9d317f23e55be",
       "state": "open"
     },
     {
