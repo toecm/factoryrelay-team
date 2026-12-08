@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-08T09:15:41.722Z",
+  "syncedAt": "2026-12-08T09:15:56.648Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -64,12 +64,12 @@
       "id": "R01",
       "number": 2,
       "url": "https://github.com/toecm/factoryrelay/issues/2",
-      "status": "In progress",
+      "status": "Done",
       "assignees": [
         "isongjosiah"
       ],
       "reviewer": "toecm",
-      "updatedAt": "2026-12-07T05:23:06Z",
+      "updatedAt": "2026-12-08T09:15:50Z",
       "taskStatus": {
         "R01-T1": false,
         "R01-T2": false,
@@ -77,7 +77,7 @@
         "R01-T4": false,
         "R01-T5": false
       },
-      "version": "5b0752c864c71639c994a4746862e0787605b6a7787715f64dc848ead4c16d3e",
+      "version": "8d5529da4c534da98d533bc817ec3d9d3d7b919282184675976b2cd2aca69902",
       "sprint": "S1",
       "milestoneNumber": 1,
       "tasks": {
@@ -224,12 +224,12 @@
       "id": "R02",
       "number": 5,
       "url": "https://github.com/toecm/factoryrelay/issues/5",
-      "status": "In progress",
+      "status": "Done",
       "assignees": [
         "isongjosiah"
       ],
       "reviewer": null,
-      "updatedAt": "2026-12-07T05:23:00Z",
+      "updatedAt": "2026-12-08T09:15:44Z",
       "taskStatus": {
         "R02-T1": false,
         "R02-T2": false,
@@ -237,7 +237,7 @@
         "R02-T4": false,
         "R02-T5": false
       },
-      "version": "a49386216aa52db405b1b12b80689166ac8995dae0fa0b45e138146613de613d",
+      "version": "609ff5d9aed3c4e211a40d49f685fe970e9a6f455ebbaaddde51395a5f49012c",
       "sprint": "S2",
       "milestoneNumber": 2,
       "tasks": {
@@ -1169,7 +1169,7 @@
       "title": "Activate team and accept the simple app",
       "endDate": null,
       "number": 1,
-      "version": "5de5659debd6c54524eb8886bd150ee564db3c76b9d7bd9a168e1fbec06446fd",
+      "version": "8a37cf73f000d932e2adc98b628a24960452efb2b636f8354bbb4c95528e56b7",
       "state": "open"
     },
     {
@@ -1179,7 +1179,7 @@
       "title": "Review scenarios, protocol and the short pilot",
       "endDate": null,
       "number": 2,
-      "version": "eb8a3671ac3d08d3fb2f9235d9345785d431fe8d1c43275e45657d66c12cf6d3",
+      "version": "e431a6e4c33a301f08615b5c4f9bf56e20afe708f2673321552bd35395688bd3",
       "state": "open"
     },
     {
