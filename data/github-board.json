@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-08T03:49:16.436Z",
+  "syncedAt": "2026-12-08T03:49:42.912Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -341,18 +341,18 @@
       "id": "ENG4",
       "number": 7,
       "url": "https://github.com/toecm/factoryrelay/issues/7",
-      "status": "Review",
+      "status": "Done",
       "assignees": [
         "toecm"
       ],
       "reviewer": "isongjosiah",
-      "updatedAt": "2026-12-08T03:49:06Z",
+      "updatedAt": "2026-12-08T03:49:33Z",
       "taskStatus": {
         "ENG4-T1": true,
         "ENG4-T2": true,
         "ENG4-T3": true
       },
-      "version": "0cb0e9b8583df71a1230c5289e97f01fd9d5ba13e32cfdcc88df087456688573",
+      "version": "98c143de336274ff555e0d41f2a7e20b589d7fa832ac6aed2cff82d5e6fc6e17",
       "sprint": "S2",
       "milestoneNumber": 2,
       "tasks": {
@@ -766,12 +766,12 @@
       "id": "R08",
       "number": 16,
       "url": "https://github.com/toecm/factoryrelay/issues/16",
-      "status": "In progress",
+      "status": "Review",
       "assignees": [
         "toecm"
       ],
-      "reviewer": null,
-      "updatedAt": "2026-12-07T15:04:48Z",
+      "reviewer": "Engrsamim7",
+      "updatedAt": "2026-12-08T03:49:36Z",
       "taskStatus": {
         "R08-T1": false,
         "R08-T2": false,
@@ -779,7 +779,7 @@
         "R08-T4": false,
         "R08-T5": false
       },
-      "version": "ab261619223e2556c07143a37cead041772f2c10bf5dd8e2075b60c082af53c8",
+      "version": "9511a753d6f5f74599d2469030c02d59fa24fc3f5d5b6b996f2dc0e9d0cf9308",
       "sprint": "S5",
       "milestoneNumber": 5,
       "tasks": {
@@ -1102,7 +1102,7 @@
       "title": "Review scenarios, protocol and the short pilot",
       "endDate": null,
       "number": 2,
-      "version": "d688101cdc8eb77b98eaf667ed695aa1381682a681fe6e0acca0bcdd450ba14f",
+      "version": "cbe517ccd231079dc07eeaa798b239f407be01754802e626c08ffca287239f26",
       "state": "open"
     },
     {
