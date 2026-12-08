@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-08T03:59:20.436Z",
+  "syncedAt": "2026-12-08T03:59:34.226Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -911,19 +911,19 @@
       "id": "ENG10",
       "number": 18,
       "url": "https://github.com/toecm/factoryrelay/issues/18",
-      "status": "Review",
+      "status": "Done",
       "assignees": [
         "toecm",
         "Engrsamim7"
       ],
       "reviewer": "isongjosiah",
-      "updatedAt": "2026-12-08T03:58:47Z",
+      "updatedAt": "2026-12-08T03:59:29Z",
       "taskStatus": {
         "ENG10-T1": true,
         "ENG10-T2": true,
         "ENG10-T3": true
       },
-      "version": "f2a35407fc4ff72e32bef2b688da14c5b92bf8abb95bd60dfae7e0686c65f0f7",
+      "version": "80134f4482e45731b6fe016ce8f7d998f227169e175903f305fcd6c94c454351",
       "sprint": "S6",
       "milestoneNumber": 6,
       "tasks": {
@@ -1177,7 +1177,7 @@
       "title": "Analysis and course delivery",
       "endDate": null,
       "number": 6,
-      "version": "bbd1f20764cf78ef06bed429e519e7c9ef4bb3d80c80de5f0e470685523a0428",
+      "version": "510526b1c0f8f1aae90a84e6ef152ca0474b8cded84bb2dc239c157fd549bade",
       "state": "open"
     }
   ]
