@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-08T03:58:01.291Z",
+  "syncedAt": "2026-12-08T03:58:12.953Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -793,10 +793,11 @@
       "url": "https://github.com/toecm/factoryrelay/issues/16",
       "status": "Review",
       "assignees": [
-        "toecm"
+        "toecm",
+        "Engrsamim7"
       ],
       "reviewer": "Engrsamim7",
-      "updatedAt": "2026-12-08T03:57:56Z",
+      "updatedAt": "2026-12-08T03:58:08Z",
       "taskStatus": {
         "R08-T1": true,
         "R08-T2": true,
@@ -804,14 +805,15 @@
         "R08-T4": true,
         "R08-T5": true
       },
-      "version": "9bfd6cde4532b9e1665b967163818ad135c3822116e6ba9eaea06d1348e8d9e3",
+      "version": "143397f9abc5c2c9a7d58ccf6ee5fc16c9c72724d4d106d527d6cf6e177ba09b",
       "sprint": "S5",
       "milestoneNumber": 5,
       "tasks": {
         "R08-T1": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S5",
           "reviewer": null
@@ -819,7 +821,8 @@
         "R08-T2": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S5",
           "reviewer": null
@@ -827,7 +830,8 @@
         "R08-T3": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S5",
           "reviewer": null
@@ -835,7 +839,8 @@
         "R08-T4": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S5",
           "reviewer": null
@@ -843,7 +848,8 @@
         "R08-T5": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S5",
           "reviewer": null
