@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-08T03:57:16.318Z",
+  "syncedAt": "2026-12-08T03:57:28.100Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -724,25 +724,27 @@
       "url": "https://github.com/toecm/factoryrelay/issues/15",
       "status": "Review",
       "assignees": [
-        "toecm"
+        "toecm",
+        "Engrsamim7"
       ],
       "reviewer": "Engrsamim7",
-      "updatedAt": "2026-12-08T03:57:15Z",
+      "updatedAt": "2026-12-08T03:57:24Z",
       "taskStatus": {
         "R06-T1": true,
         "R06-T2": true,
         "R06-T3": true,
         "R06-T4": true,
-        "R06-T5": false
+        "R06-T5": true
       },
-      "version": "cc104b80d480ec4ee39fbd2eea5437ecf4a7eeaf779f03f9bc7c47be56c08d56",
+      "version": "a6c517cd4b89fcedf51efb37986eb0f0d0b40a13618a976fb8057509aad51ced",
       "sprint": "S5",
       "milestoneNumber": 5,
       "tasks": {
         "R06-T1": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S5",
           "reviewer": null
@@ -750,7 +752,8 @@
         "R06-T2": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S5",
           "reviewer": null
@@ -758,7 +761,8 @@
         "R06-T3": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S5",
           "reviewer": null
@@ -766,15 +770,17 @@
         "R06-T4": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S5",
           "reviewer": null
         },
         "R06-T5": {
-          "status": "Backlog",
+          "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S5",
           "reviewer": null
