@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-08T03:53:45.205Z",
+  "syncedAt": "2026-12-08T03:53:58.354Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -129,23 +129,25 @@
       "url": "https://github.com/toecm/factoryrelay/issues/3",
       "status": "Done",
       "assignees": [
-        "toecm"
+        "toecm",
+        "Engrsamim7"
       ],
       "reviewer": "isongjosiah",
-      "updatedAt": "2026-12-07T15:33:41Z",
+      "updatedAt": "2026-12-08T03:53:46Z",
       "taskStatus": {
         "ENG1-T1": true,
         "ENG1-T2": true,
         "ENG1-T3": true
       },
-      "version": "51ca5318004ad1fe897e435b507541bf496452ec04b4a5b443a4f0416cb2b7ad",
+      "version": "9d50aed83a2e51abf00d862a69e51d7185382107fb37d4e09f0852f3884e0a0c",
       "sprint": "S1",
       "milestoneNumber": 1,
       "tasks": {
         "ENG1-T1": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S1",
           "reviewer": null
@@ -153,7 +155,8 @@
         "ENG1-T2": {
           "status": "Done",
           "assignees": [
-            "toecm"
+            "toecm",
+            "Engrsamim7"
           ],
           "sprint": "S1",
           "reviewer": null
