@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-08T03:57:01.846Z",
+  "syncedAt": "2026-12-08T03:57:16.318Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -727,20 +727,20 @@
         "toecm"
       ],
       "reviewer": "Engrsamim7",
-      "updatedAt": "2026-12-08T03:39:33Z",
+      "updatedAt": "2026-12-08T03:57:15Z",
       "taskStatus": {
-        "R06-T1": false,
-        "R06-T2": false,
-        "R06-T3": false,
-        "R06-T4": false,
+        "R06-T1": true,
+        "R06-T2": true,
+        "R06-T3": true,
+        "R06-T4": true,
         "R06-T5": false
       },
-      "version": "3c27b4fd769ba76bcdeafc4086899ffa977dc6a2162733fab82150a05fee0b54",
+      "version": "cc104b80d480ec4ee39fbd2eea5437ecf4a7eeaf779f03f9bc7c47be56c08d56",
       "sprint": "S5",
       "milestoneNumber": 5,
       "tasks": {
         "R06-T1": {
-          "status": "Review",
+          "status": "Done",
           "assignees": [
             "toecm"
           ],
@@ -748,7 +748,7 @@
           "reviewer": null
         },
         "R06-T2": {
-          "status": "Review",
+          "status": "Done",
           "assignees": [
             "toecm"
           ],
@@ -756,7 +756,7 @@
           "reviewer": null
         },
         "R06-T3": {
-          "status": "Ready",
+          "status": "Done",
           "assignees": [
             "toecm"
           ],
@@ -764,7 +764,7 @@
           "reviewer": null
         },
         "R06-T4": {
-          "status": "Backlog",
+          "status": "Done",
           "assignees": [
             "toecm"
           ],
