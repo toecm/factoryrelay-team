@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-08T03:56:48.007Z",
+  "syncedAt": "2026-12-08T03:57:01.846Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -599,19 +599,19 @@
       "id": "ENG6",
       "number": 12,
       "url": "https://github.com/toecm/factoryrelay/issues/12",
-      "status": "Review",
+      "status": "Done",
       "assignees": [
         "toecm",
         "Engrsamim7"
       ],
       "reviewer": "Engrsamim7",
-      "updatedAt": "2026-12-08T03:55:59Z",
+      "updatedAt": "2026-12-08T03:56:52Z",
       "taskStatus": {
         "ENG6-T1": true,
         "ENG6-T2": true,
         "ENG6-T3": true
       },
-      "version": "0de7287c8a6f8ac6cf72fcd4546c791b6e8197dde6799653e7750e7c1a24304b",
+      "version": "080de4cd023abafc20d134909ad3c88b1a284c11f4db1212f39bd1a5ff739fac",
       "sprint": "S4",
       "milestoneNumber": 3,
       "tasks": {
@@ -1131,7 +1131,7 @@
       "title": "Development pilot and profile freeze",
       "endDate": null,
       "number": 3,
-      "version": "7aee2b66f44a486da9790faf1f77e6fdee3756e55a5efab1ec316f1dc328514b",
+      "version": "4fdc1de61c35850361ed6aaa0316a8b162cb7b54165fa0f8e0dc05e7563f056f",
       "state": "open"
     },
     {
