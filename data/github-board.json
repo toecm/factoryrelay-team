@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "syncedAt": "2026-12-08T03:56:10.969Z",
+  "syncedAt": "2026-12-08T03:56:48.007Z",
   "repo": "toecm/factoryrelay",
   "items": [
     {
@@ -505,19 +505,19 @@
       "id": "ENG5",
       "number": 10,
       "url": "https://github.com/toecm/factoryrelay/issues/10",
-      "status": "Review",
+      "status": "Done",
       "assignees": [
         "toecm",
         "Engrsamim7"
       ],
       "reviewer": "isongjosiah",
-      "updatedAt": "2026-12-08T03:55:23Z",
+      "updatedAt": "2026-12-08T03:56:37Z",
       "taskStatus": {
         "ENG5-T1": true,
         "ENG5-T2": true,
         "ENG5-T3": true
       },
-      "version": "924257b216cbef5a1071a20680873d397370f629412fca9722873cc1758a1048",
+      "version": "40b15f5ccf0a90ca42c920c8e71f4199e1ef6665fcb547950462f8f4661aa4e8",
       "sprint": "S3",
       "milestoneNumber": 4,
       "tasks": {
@@ -1141,7 +1141,7 @@
       "title": "Reviewed scenarios and exports",
       "endDate": null,
       "number": 4,
-      "version": "cdc540260d37ffc26816b7255fc05b4c562e731c7c17599fd89cc800178eb54c",
+      "version": "806fe9768167207bf5dfd3f346318d3aa950667bf55660722dd161c73bd37ec2",
       "state": "open"
     },
     {
